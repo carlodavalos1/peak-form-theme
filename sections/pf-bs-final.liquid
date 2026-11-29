@@ -1,0 +1,41 @@
+{%- comment -%} Peak Form Black Seed: final call to action + disclaimer. {%- endcomment -%}
+{% render 'pf-bs-assets' %}
+{%- assign s = section.settings -%}
+<div class="pfb pfb-band pfb-band--{{ s.bg }}">
+  <div class="pfb-in">
+    <div class="pfb-final">
+      <div class="pfb-copy">
+        {%- if s.eyebrow != blank -%}<span class="pfb-eyebrow">{{ s.eyebrow }}</span>{%- endif -%}
+        <h2 class="pfb-h2">{{ s.heading }}</h2>
+        {{ s.text }}
+        <div class="pfb-cta">
+          <a class="pfb-btn" href="{{ s.button_url | default: '#order' }}">{{ s.button }}{% render 'pf-bs-icon', name: 'arrow' %}</a>
+          {%- if s.guarantee_line != blank -%}<span class="pfb-gline"><span class="pfb-dot">{% render 'pf-bs-icon', name: 'check-circle' %}</span>{{ s.guarantee_line }}</span>{%- endif -%}
+        </div>
+      </div>
+      <div class="pfb-final__m"><img src="{{ s.image | default: 'pf-bs-gallery-1.webp' | asset_url }}" alt="{{ s.image_alt | escape }}" width="1200" height="1200" loading="lazy"></div>
+    </div>
+    {%- if s.disclaimer != blank -%}<p class="pfb-disc">{{ s.disclaimer }}</p>{%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "PF Black Seed final CTA",
+  "tag": "section",
+  "class": "pf-bs-section",
+  "settings": [
+    { "type": "select", "id": "bg", "label": "Background", "default": "white", "options": [ { "value": "cream", "label": "Cream" }, { "value": "soft", "label": "Soft" }, { "value": "white", "label": "White" } ] },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+    { "type": "text", "id": "heading", "label": "Heading" },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "text", "id": "button", "label": "Button", "default": "Start my ritual" },
+    { "type": "text", "id": "button_url", "label": "Button link", "default": "#order" },
+    { "type": "text", "id": "guarantee_line", "label": "Guarantee line", "default": "60-day money-back guarantee" },
+    { "type": "text", "id": "image", "label": "Image (theme asset)", "default": "pf-bs-gallery-1.webp" },
+    { "type": "text", "id": "image_alt", "label": "Image alt" },
+    { "type": "textarea", "id": "disclaimer", "label": "Disclaimer" }
+  ],
+  "presets": [ { "name": "PF Black Seed final CTA" } ]
+}
+{% endschema %}

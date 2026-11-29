@@ -1,0 +1,102 @@
+{%- comment -%} Peak Form Black Seed: symptom router (zone tabs + body map + symptom tiles). {%- endcomment -%}
+{% render 'pf-bs-assets' %}
+{%- liquid
+  assign s = section.settings
+  assign zones = section.blocks | where: 'type', 'zone'
+  assign syms = section.blocks | where: 'type', 'symptom'
+-%}
+<div class="pfb pfb-band pfb-band--{{ s.bg }}">
+  <div class="pfb-in" data-pfb-router>
+    <div class="pfb-head">
+      {%- if s.eyebrow != blank -%}<span class="pfb-eyebrow">{{ s.eyebrow }}</span>{%- endif -%}
+      <h2 class="pfb-h2">{{ s.heading }}</h2>
+      {%- if s.lead != blank -%}<p class="pfb-lead">{{ s.lead }}</p>{%- endif -%}
+    </div>
+
+    <div class="pfb-zones" role="tablist">
+      {%- for z in zones -%}
+        <button type="button" class="pfb-zone{% if forloop.first %} is-on{% endif %}" role="tab" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" data-pfb-zone="{{ z.settings.key }}" {{ z.shopify_attributes }}>{% render 'pf-bs-icon', name: z.settings.icon %}{{ z.settings.label }}</button>
+      {%- endfor -%}
+    </div>
+
+    <div class="pfb-router">
+      <div class="pfb-map">
+        <svg class="pfb-body" viewBox="0 0 220 512" aria-hidden="true">
+          <defs><linearGradient id="pfbSkin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EBDCC9"/><stop offset="1" stop-color="#E2CFB8"/></linearGradient></defs>
+          <g fill="url(#pfbSkin)" stroke="#CDB79C" stroke-width="1.5">
+            <ellipse cx="110" cy="46" rx="30" ry="36"/>
+            <path d="M97 78h26l3 22H94z"/>
+            <path d="M58 104c14-8 34-12 52-12s38 4 52 12c10 6 14 16 16 28l10 92c2 14-2 24-6 30l-10-4-10-86-6 54c-2 16 0 28 8 46 6 14 8 30 4 48l-6 112c-1 8-6 12-12 12h-10c-6 0-9-5-9-11l-2-130h-6l-2 130c0 6-3 11-9 11h-10c-6 0-11-4-12-12l-6-112c-4-18-2-34 4-48 8-18 10-30 8-46l-6-54-10 86-10 4c-4-6-8-16-6-30l10-92c2-12 6-22 16-28z"/>
+          </g>
+          <path d="M100 112c4 4 8 6 10 6s6-2 10-6" fill="none" stroke="#B08A63" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        {%- for z in zones -%}
+          <button type="button" class="pfb-hot{% if z.settings.side == 'left' %} pfb-hot--l{% endif %}{% if forloop.first %} is-on{% endif %}" style="left:{{ z.settings.x }}%;top:{{ z.settings.y }}%" data-pfb-hot="{{ z.settings.key }}" aria-label="{{ z.settings.label | escape }}"><span class="pfb-hot__dot"></span><span class="pfb-hot__lbl">{{ z.settings.label }}</span></button>
+        {%- endfor -%}
+      </div>
+
+      <div>
+        {%- for z in zones -%}
+          <div class="pfb-panel{% if forloop.first %} is-on{% endif %}" data-pfb-panel="{{ z.settings.key }}" role="tabpanel">
+            {%- if z.settings.panel_heading != blank -%}<h3 class="pfb-panel__h">{{ z.settings.panel_heading }}</h3>{%- endif -%}
+            {%- assign zi = 0 -%}
+            {%- for b in syms -%}
+              {%- if b.settings.zone == z.settings.key -%}
+                <details class="pfb-tile" {{ b.shopify_attributes }}{% if zi == 0 %} open{% endif %}>
+                  <summary><span class="pfb-x">{% render 'pf-bs-icon', name: 'x' %}</span>{{ b.settings.title }}<span class="pfb-pm">{% render 'pf-bs-icon', name: 'plus' %}</span></summary>
+                  <div class="pfb-tile__body">
+                    {%- if b.settings.quote != blank -%}<q>“{{ b.settings.quote }}”</q>{%- endif -%}
+                    <p>{{ b.settings.text }}</p>
+                  </div>
+                </details>
+                {%- assign zi = zi | plus: 1 -%}
+              {%- endif -%}
+            {%- endfor -%}
+          </div>
+        {%- endfor -%}
+      </div>
+    </div>
+
+    <div class="pfb-rsum">
+      {%- if s.summary != blank -%}<p class="pfb-rsum__line">{{ s.summary }}</p>{%- endif -%}
+      {%- if s.safety != blank -%}<p class="pfb-safe">{% render 'pf-bs-icon', name: 'info' %}<span>{{ s.safety }}</span></p>{%- endif -%}
+      {%- if s.link_text != blank -%}<a class="pfb-link" href="{{ s.link_url | default: '#order' }}">{{ s.link_text }}</a>{%- endif -%}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "PF Black Seed symptom map",
+  "tag": "section",
+  "class": "pf-bs-section",
+  "settings": [
+    { "type": "select", "id": "bg", "label": "Background", "default": "cream", "options": [ { "value": "cream", "label": "Cream" }, { "value": "soft", "label": "Soft" }, { "value": "white", "label": "White" } ] },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Where do you feel it most?" },
+    { "type": "textarea", "id": "lead", "label": "Lead" },
+    { "type": "textarea", "id": "summary", "label": "Summary line" },
+    { "type": "textarea", "id": "safety", "label": "Safety note" },
+    { "type": "text", "id": "link_text", "label": "Link text" },
+    { "type": "text", "id": "link_url", "label": "Link url", "default": "#order" }
+  ],
+  "blocks": [
+    { "type": "zone", "name": "Zone", "settings": [
+      { "type": "text", "id": "key", "label": "Key (one word)", "default": "energy" },
+      { "type": "text", "id": "label", "label": "Label", "default": "Energy" },
+      { "type": "text", "id": "icon", "label": "Icon", "default": "zap" },
+      { "type": "text", "id": "panel_heading", "label": "Panel heading" },
+      { "type": "number", "id": "x", "label": "Dot left (%)", "default": 50 },
+      { "type": "number", "id": "y", "label": "Dot top (%)", "default": 50 },
+      { "type": "select", "id": "side", "label": "Label side", "default": "right", "options": [ { "value": "right", "label": "Right" }, { "value": "left", "label": "Left" } ] }
+    ] },
+    { "type": "symptom", "name": "Symptom", "settings": [
+      { "type": "text", "id": "zone", "label": "Zone key", "default": "energy" },
+      { "type": "text", "id": "title", "label": "Title" },
+      { "type": "text", "id": "quote", "label": "Real quote (optional)" },
+      { "type": "textarea", "id": "text", "label": "Text" }
+    ] }
+  ],
+  "presets": [ { "name": "PF Black Seed symptom map" } ]
+}
+{% endschema %}

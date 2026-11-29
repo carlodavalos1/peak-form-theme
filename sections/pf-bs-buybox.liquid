@@ -1,0 +1,363 @@
+{%- comment -%} Peak Form: Black Seed buy box (long-form PDP layout). Bundle, subscription, add-to-cart and shipping protection run on pf-md.js. {%- endcomment -%}
+{% render 'pf-bs-assets' %}
+{%- liquid
+  assign s = section.settings
+  assign cv = product.selected_or_first_available_variant
+  assign sp_group = product.selling_plan_groups.first
+  assign plan = sp_group.selling_plans.first
+  assign sub_off = 0
+  if plan
+    assign adj = plan.price_adjustments.first
+    if adj.value_type == 'percentage'
+      assign sub_off = adj.value
+    endif
+  endif
+  assign tier_blocks = section.blocks | where: 'type', 'tier'
+  assign first_tier = tier_blocks.first
+  for b in tier_blocks
+    if b.settings.selected
+      assign first_tier = b
+    endif
+  endfor
+  assign sub_mode = s.sub_mode | default: 'optional'
+  assign sub_start = s.subscription_default
+  if sub_mode == 'always'
+    assign sub_start = true
+  endif
+
+  assign unit_price = product.variants.first.price
+  for b in tier_blocks
+    if b.settings.bottles == 1
+      assign vi = b.settings.variant_position | minus: 1
+      if product.variants[vi]
+        assign unit_price = product.variants[vi].price
+      endif
+    endif
+  endfor
+  assign now = cv.price
+  assign was = cv.compare_at_price | default: 0
+  assign sub_pct = sub_off
+  if first_tier
+    assign vi = first_tier.settings.variant_position | minus: 1
+    assign tv = product.variants[vi]
+    if tv
+      assign cv = tv
+      assign now = tv.price
+      assign was = unit_price | times: first_tier.settings.bottles
+      if tv.compare_at_price > was
+        assign was = tv.compare_at_price
+      endif
+      if first_tier.settings.compare_price != blank
+        assign was = first_tier.settings.compare_price | times: 100 | round
+      endif
+      assign sub_pct = 0
+      assign alloc = tv.selling_plan_allocations.first
+      if alloc and tv.price > 0
+        assign sub_pct = tv.price | minus: alloc.price | times: 100 | divided_by: tv.price
+      endif
+      if sub_start and alloc
+        assign now = alloc.price
+      endif
+    endif
+  endif
+  assign gal = s.gallery_assets | strip | split: ','
+  assign img_count = gal.size
+-%}
+<style>
+  {%- comment -%} Cart drawer takes this product's colors while the shopper is on its page. {%- endcomment -%}
+  body #CartDrawer { --pf-brand: #1C1714; --cart-drawer-checkout-button-bg: #1C1714; --cart-drawer-accent-color: #7A5634; --cart-drawer-secondary-text: #7A5634; --cart-drawer-checkout-button-background: #1C1714; --cart-drawer-item-saving-color: #7A5634; --cart-drawer-active-icon-color: #7A5634; --cart-drawer-shipping-protection-text-color: #7A5634; --cart-drawer-shipping-protection-background: #F3EADF; }
+  body .cart-drawer .discount-banner { background: linear-gradient(90deg, #3B2A20, #7A5634) !important; }
+  body .cart-drawer .social-proof-bar { background-color: #3B2A20 !important; }
+</style>
+{%- if s.anchor != blank -%}<span id="{{ s.anchor | handle }}"></span>{%- endif -%}
+<div class="pfb pfb-bb pfm-bb" id="pfb-bb-{{ section.id }}">
+  <script type="application/json" data-pfm-product>
+    {
+      "fmt": {{ shop.money_format | json }},
+      "selected": {{ cv.id | json }},
+      "plan": {{ plan.id | json }},
+      "subOff": {{ sub_off | json }},
+      "bundle": true,
+      "unit": {{ unit_price | json }},
+      "variants": [
+        {%- for v in product.variants -%}
+          {"id": {{ v.id }}, "price": {{ v.price }}, "compare_at_price": {{ v.compare_at_price | default: 0 }}, "available": {{ v.available }}, "image_index": null{% assign al = v.selling_plan_allocations.first %}{% if al %}, "plan": {{ al.selling_plan.id | json }}, "plan_price": {{ al.price | json }}{% endif %}}{% unless forloop.last %},{% endunless %}
+        {%- endfor -%}
+      ]
+    }
+  </script>
+
+  <div class="pfb-bb__grid">
+    <div class="pfb-bb__left">
+      <div class="pfm-gal">
+        <div class="pfm-gal__main" data-pfm-slider>
+          <div class="pfm-track">
+            {%- for a in gal -%}
+              {%- assign an = a | strip -%}
+              <div><img src="{{ an | asset_url }}" alt="{{ s.title | default: product.title | escape }} image {{ forloop.index }}" width="1200" height="1200" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}"{% if forloop.first %} fetchpriority="high"{% endif %}></div>
+            {%- endfor -%}
+          </div>
+          {%- if img_count > 1 -%}
+            <button type="button" class="pfm-gal__arrow pfm-gal__arrow--prev" data-pfm-prev aria-label="Previous image">{% render 'pf-bs-icon', name: 'left' %}</button>
+            <button type="button" class="pfm-gal__arrow pfm-gal__arrow--next" data-pfm-next aria-label="Next image">{% render 'pf-bs-icon', name: 'right' %}</button>
+          {%- endif -%}
+        </div>
+        {%- if img_count > 1 -%}
+          <div class="pfm-gal__thumbs">
+            {%- for a in gal -%}
+              {%- assign an = a | strip -%}
+              <button type="button" class="pfm-gal__thumb{% if forloop.first %} is-on{% endif %}" aria-label="Show image {{ forloop.index }}"><img src="{{ an | asset_url }}" alt="" loading="lazy" width="160" height="160"></button>
+            {%- endfor -%}
+          </div>
+        {%- endif -%}
+      </div>
+    </div>
+
+    <div class="pfb-bb__info pfm-bb__info">
+      {%- if s.rating_text != blank -%}
+        <div class="pfb-rating"><span class="pfb-stars">{% for i in (1..5) %}{% render 'pf-bs-icon', name: 'star' %}{% endfor %}</span><span>{{ s.rating_text }}</span></div>
+      {%- endif -%}
+      {%- if s.compact -%}
+        <h2 class="pfb-title">{{ s.title | default: product.title }}</h2>
+      {%- else -%}
+        <h1 class="pfb-title">{{ s.title | default: product.title }}</h1>
+      {%- endif -%}
+      {%- if s.subtitle != blank -%}<p class="pfb-sub">{{ s.subtitle }}</p>{%- endif -%}
+
+      {%- assign feats = section.blocks | where: 'type', 'feature' -%}
+      {%- if feats.size > 0 and s.compact == false -%}
+        <ul class="pfb-feats">
+          {%- for b in feats -%}
+            <li {{ b.shopify_attributes }}><span>{% render 'pf-bs-icon', name: b.settings.icon %}</span><span>{{ b.settings.text }}{% if b.settings.note != blank %}<small>{{ b.settings.note }}</small>{% endif %}</span></li>
+          {%- endfor -%}
+        </ul>
+      {%- endif -%}
+
+      {%- if s.sale_end != blank -%}
+        <div class="pfb-timer" data-pfb-timer data-end="{{ s.sale_end | escape }}">{{ s.sale_text }} <strong></strong></div>
+      {%- endif -%}
+
+      {%- if tier_blocks.size > 0 -%}
+        <div class="pfb-sel">
+          {%- if s.selector_heading != blank -%}<p class="pfb-sel__h">{{ s.selector_heading }}</p>{%- endif -%}
+          {%- for b in tier_blocks -%}
+            {%- liquid
+              assign vi = b.settings.variant_position | minus: 1
+              assign tvar = product.variants[vi]
+              assign missing = false
+              if b.settings.variant_position == 0 or tvar == nil
+                assign missing = true
+              endif
+              assign tnow = tvar.price
+              assign twas = unit_price | times: b.settings.bottles
+              if tvar.compare_at_price > twas
+                assign twas = tvar.compare_at_price
+              endif
+              if b.settings.compare_price != blank
+                assign twas = b.settings.compare_price | times: 100 | round
+              endif
+              assign tal = tvar.selling_plan_allocations.first
+              if sub_start and tal
+                assign tnow = tal.price
+              endif
+              assign tpct = 0
+              if twas > tnow
+                assign tpct = twas | minus: tnow | times: 100 | divided_by: twas
+              endif
+              assign on = false
+              if b.id == first_tier.id
+                assign on = true
+              endif
+            -%}
+            {%- if missing -%}
+              {%- if request.design_mode -%}<div class="pfb-ph" {{ b.shopify_attributes }}>"{{ b.settings.name }}" is hidden: this product has no variant number {{ b.settings.variant_position }} yet. Create the 1, 2 and 3 bottle variants in Shopify.</div>{%- endif -%}
+              {%- continue -%}
+            {%- endif -%}
+            <label class="pfm-tier{% if on %} is-on{% endif %}" data-qty="1" data-off="0" data-variant="{{ tvar.id }}" data-bottles="{{ b.settings.bottles }}"{% if b.settings.refill_text != blank %} data-refill="{{ b.settings.refill_text | escape }}"{% endif %}{% if b.settings.compare_price != blank %} data-compare="{{ b.settings.compare_price | times: 100 | round }}"{% endif %} {{ b.shopify_attributes }}>
+              <input type="radio" name="pfb-tier-{{ section.id }}" value="{{ b.settings.bottles }}"{% if on %} checked{% endif %}>
+              <span class="pfb-radio"></span>
+              <img class="pfb-tier__img" src="{{ b.settings.asset | default: 'pf-bs-pouch-cut.webp' | asset_url }}" alt="" loading="lazy" width="58" height="58">
+              <span class="pfb-tier__txt">
+                <span class="pfb-tier__name">{{ b.settings.name }}</span>
+                {%- if b.settings.sub != blank -%}<span class="pfb-tier__per">{{ b.settings.sub }}</span>{%- endif -%}
+                <span class="pfm-tier__save"{% if tpct == 0 %} style="display:none"{% endif %}>{{ s.save_word }} <span data-pfm-save>{{ tpct }}%</span></span>
+              </span>
+              <span class="pfb-tier__px">
+                <span class="pfm-tier__now">{{ tnow | money }}</span>
+                <span class="pfm-tier__was">{% if twas > tnow %}{{ twas | money }}{% endif %}</span>
+              </span>
+              {%- if b.settings.badge != blank -%}<span class="pfb-tier__badge{% if b.settings.badge_dark %} is-dark{% endif %}">{{ b.settings.badge }}</span>{%- endif -%}
+            </label>
+          {%- endfor -%}
+
+          {%- if plan and sub_mode == 'always' -%}
+            <div class="pfm-sub is-on" data-pfm-always hidden aria-hidden="true"></div>
+          {%- elsif plan and sub_mode != 'off' -%}
+            <label class="pfm-sub{% if sub_start %} is-on{% endif %}"{% if sub_pct == 0 %} style="display:none"{% endif %}>
+              <input type="checkbox"{% if sub_start %} checked{% endif %}>
+              <span class="pfm-sub__box">{% render 'pf-bs-icon', name: 'check' %}</span>
+              <span><strong data-pfm-subh="{{ s.sub_heading | escape }}">{{ s.sub_heading | replace: '[x]', sub_pct }}</strong><small>{{ s.sub_text }}</small></span>
+            </label>
+          {%- endif -%}
+        </div>
+      {%- endif -%}
+
+      {%- assign gifts = section.blocks | where: 'type', 'gift' -%}
+      {%- if gifts.size > 0 -%}
+        <div class="pfb-gifts">
+          {%- if s.gifts_heading != blank -%}<p class="pfb-gifts__h">{{ s.gifts_heading }}</p>{%- endif -%}
+          <div class="pfb-gifts__row">
+            {%- for b in gifts -%}
+              <div class="pfb-gift" {{ b.shopify_attributes }}>{%- if b.settings.image != blank -%}{{ b.settings.image | image_url: width: 200 | image_tag: loading: 'lazy', alt: '' }}{%- endif -%}{{ b.settings.label }}</div>
+            {%- endfor -%}
+          </div>
+        </div>
+      {%- endif -%}
+
+      {%- if s.show_delivery -%}
+        <p class="pfb-deliv" data-pfb-deliv data-min="{{ s.ship_min }}" data-max="{{ s.ship_max }}">{% render 'pf-bs-icon', name: 'truck' %}<span>{{ s.delivery_text }}</span><mark>&nbsp;</mark></p>
+      {%- endif -%}
+
+      <button type="button" class="pfm-atc" data-pfm-atc data-label="{{ s.atc_label | escape }}" data-soldout="{{ s.soldout_label | escape }}"{% unless cv.available %} disabled{% endunless %}>
+        <span><span class="pfm-atc__label">{% if cv.available %}{{ s.atc_label }}{% else %}{{ s.soldout_label }}{% endif %}</span> &bull; <span data-pfm-now>{{ now | money }}</span> <s data-pfm-was>{% if was > now %}{{ was | money }}{% endif %}</s></span>
+      </button>
+
+      {%- if s.refill_text != blank -%}
+        <p class="pfb-refill"{% if s.refill_sub_only %} data-pfm-subonly{% unless sub_start and plan %} style="display:none"{% endunless %}{% endif %}><span data-pfm-refill data-default="{{ s.refill_text | escape }}">{{ first_tier.settings.refill_text | default: s.refill_text }}</span></p>
+      {%- endif -%}
+      {%- if s.guarantee_line != blank -%}
+        <p class="pfb-gline" style="justify-content:center"><span class="pfb-dot">{% render 'pf-bs-icon', name: 'check-circle' %}</span>{{ s.guarantee_line }}</p>
+      {%- endif -%}
+
+      {%- if s.show_payment -%}
+        <div class="pfb-pay">{%- for type in shop.enabled_payment_types -%}{{ type | payment_type_svg_tag }}{%- endfor -%}</div>
+      {%- endif -%}
+
+      {%- assign rcs = section.blocks | where: 'type', 'review' -%}
+      {%- for b in rcs -%}
+        <div class="pfb-rcard" {{ b.shopify_attributes }}>
+          <span class="pfb-stars">{% for i in (1..5) %}{% render 'pf-bs-icon', name: 'star' %}{% endfor %}</span>
+          <q>{{ b.settings.text }}</q>
+          <span class="pfb-rcard__who">{{ b.settings.name }}{% if b.settings.verified %} · Verified buyer{% endif %}</span>
+        </div>
+      {%- endfor -%}
+
+      {%- assign accs = section.blocks | where: 'type', 'accordion' -%}
+      {%- assign steps = section.blocks | where: 'type', 'how_step' -%}
+      {%- if accs.size > 0 and s.compact == false -%}
+        <div class="pfb-accs">
+          {%- for b in accs -%}
+            <details class="pfb-acc" {{ b.shopify_attributes }}{% if b.settings.open %} open{% endif %}>
+              <summary><span>{% render 'pf-bs-icon', name: b.settings.icon %}</span>{{ b.settings.heading }}<span class="pfb-chev">{% render 'pf-bs-icon', name: 'chevron' %}</span></summary>
+              <div class="pfb-acc__body">
+                {{ b.settings.body }}
+                {%- if b.settings.show_steps and steps.size > 0 -%}
+                  <div class="pfb-steps">
+                    {%- for st in steps -%}
+                      <div class="pfb-step" {{ st.shopify_attributes }}><img src="{{ st.settings.asset | asset_url }}" alt="" loading="lazy" width="56" height="56"><div><strong>{{ st.settings.title }}</strong><span>{{ st.settings.text }}</span></div></div>
+                    {%- endfor -%}
+                  </div>
+                {%- endif -%}
+              </div>
+            </details>
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+
+      {%- if s.disclaimer != blank -%}<p class="pfb-note">{{ s.disclaimer }}</p>{%- endif -%}
+    </div>
+  </div>
+
+  {%- if s.show_sticky -%}
+    <div class="pfm-sticky">
+      <div class="pfm-sticky__in">
+        <img src="{{ 'pf-bs-pouch-cut.webp' | asset_url }}" alt="" width="48" height="48" loading="lazy">
+        <div class="pfm-sticky__name"><strong>{{ s.sticky_title | default: s.title | default: product.title }}</strong><span data-pfm-now>{{ now | money }}</span></div>
+        <button type="button" class="pfm-atc" data-pfm-atc data-label="{{ s.atc_label | escape }}" data-soldout="{{ s.soldout_label | escape }}"{% unless cv.available %} disabled{% endunless %}>
+          <span class="pfm-atc__label">{% if cv.available %}{{ s.atc_label }}{% else %}{{ s.soldout_label }}{% endif %}</span>
+        </button>
+      </div>
+    </div>
+  {%- endif -%}
+</div>
+
+{% schema %}
+{
+  "name": "PF Black Seed buy box",
+  "tag": "section",
+  "class": "pf-bs-section",
+  "settings": [
+    { "type": "text", "id": "anchor", "label": "Anchor id", "info": "Buttons further down the page scroll here, e.g. #order." },
+    { "type": "checkbox", "id": "compact", "label": "Compact repeat (no bullets or accordions)", "default": false },
+    { "type": "text", "id": "gallery_assets", "label": "Gallery images (theme asset file names, comma separated)", "default": "pf-bs-gallery-1.webp,pf-bs-gallery-2.webp,pf-bs-gallery-3.webp,pf-bs-gallery-4.webp,pf-bs-gallery-5.webp,pf-bs-gallery-6.webp,pf-bs-gallery-7.webp,pf-bs-gallery-8.webp,pf-bs-gallery-9.webp,pf-bs-gallery-10.webp" },
+    { "type": "text", "id": "rating_text", "label": "Rating line", "info": "Leave empty until you have real reviews. Shows 5 stars and this text." },
+    { "type": "text", "id": "title", "label": "Title (defaults to product title)" },
+    { "type": "text", "id": "subtitle", "label": "Subtitle" },
+    { "type": "text", "id": "sale_end", "label": "Sale ends (date and time)", "info": "Real end date only, e.g. 2026-12-02T23:59:00-08:00. The timer hides itself when the sale ends. Leave empty for no timer." },
+    { "type": "text", "id": "sale_text", "label": "Timer text", "default": "Sale ends in" },
+    { "type": "text", "id": "selector_heading", "label": "Bundle heading", "default": "Choose your supply" },
+    { "type": "text", "id": "save_word", "label": "Save word", "default": "Save" },
+    { "type": "select", "id": "sub_mode", "label": "Subscription", "default": "optional", "options": [ { "value": "off", "label": "Off" }, { "value": "optional", "label": "Optional checkbox" }, { "value": "always", "label": "Always on (every bundle subscribes)" } ] },
+    { "type": "checkbox", "id": "subscription_default", "label": "Subscription ticked by default", "default": true },
+    { "type": "text", "id": "sub_heading", "label": "Subscription heading", "default": "Subscribe & save an extra [x]%" },
+    { "type": "text", "id": "sub_text", "label": "Subscription text", "default": "Ships on your schedule. Skip or cancel anytime." },
+    { "type": "text", "id": "gifts_heading", "label": "Gifts heading", "default": "Free with your order" },
+    { "type": "checkbox", "id": "show_delivery", "label": "Show estimated delivery", "default": true },
+    { "type": "text", "id": "delivery_text", "label": "Delivery text", "default": "Order today, arrives" },
+    { "type": "number", "id": "ship_min", "label": "Business days, earliest", "default": 3 },
+    { "type": "number", "id": "ship_max", "label": "Business days, latest", "default": 6 },
+    { "type": "text", "id": "atc_label", "label": "Button label", "default": "Add to cart" },
+    { "type": "text", "id": "soldout_label", "label": "Sold out label", "default": "Sold out" },
+    { "type": "text", "id": "refill_text", "label": "Refill line (default)", "default": "Refills every 30 days. Skip or cancel anytime." },
+    { "type": "checkbox", "id": "refill_sub_only", "label": "Refill line only when subscribed", "default": true },
+    { "type": "text", "id": "guarantee_line", "label": "Guarantee line", "default": "60-day money-back guarantee" },
+    { "type": "checkbox", "id": "show_payment", "label": "Show payment icons", "default": true },
+    { "type": "text", "id": "disclaimer", "label": "Small print" },
+    { "type": "checkbox", "id": "show_sticky", "label": "Sticky add to cart on mobile", "default": true },
+    { "type": "text", "id": "sticky_title", "label": "Sticky bar title" }
+  ],
+  "blocks": [
+    { "type": "feature", "name": "Bullet", "settings": [
+      { "type": "text", "id": "icon", "label": "Icon", "default": "check" },
+      { "type": "text", "id": "text", "label": "Text" },
+      { "type": "text", "id": "note", "label": "Small note" }
+    ] },
+    { "type": "tier", "name": "Bundle", "limit": 4, "settings": [
+      { "type": "paragraph", "content": "Each bundle adds one product variant. Variant 1 = 1 bottle, 2 = 2 bottles, 3 = 3 bottles. Prices and the Loop plan come from that variant." },
+      { "type": "number", "id": "variant_position", "label": "Variant number", "default": 1 },
+      { "type": "number", "id": "bottles", "label": "Bottles in this bundle", "default": 1 },
+      { "type": "text", "id": "name", "label": "Name", "default": "1 Bottle" },
+      { "type": "text", "id": "sub", "label": "Line under the name", "default": "30-day supply" },
+      { "type": "text", "id": "compare_price", "label": "Compare-at price override (e.g. 98)" },
+      { "type": "text", "id": "badge", "label": "Badge" },
+      { "type": "checkbox", "id": "badge_dark", "label": "Dark badge", "default": false },
+      { "type": "text", "id": "refill_text", "label": "Refill line for this bundle" },
+      { "type": "text", "id": "asset", "label": "Image (theme asset)", "default": "pf-bs-pouch-cut.webp" },
+      { "type": "checkbox", "id": "selected", "label": "Selected by default", "default": false }
+    ] },
+    { "type": "gift", "name": "Gift", "settings": [
+      { "type": "image_picker", "id": "image", "label": "Image" },
+      { "type": "text", "id": "label", "label": "Label" }
+    ] },
+    { "type": "review", "name": "Review card", "settings": [
+      { "type": "paragraph", "content": "Real customer reviews only, with their permission." },
+      { "type": "textarea", "id": "text", "label": "Review" },
+      { "type": "text", "id": "name", "label": "Name" },
+      { "type": "checkbox", "id": "verified", "label": "Verified buyer", "default": true }
+    ] },
+    { "type": "accordion", "name": "Accordion", "settings": [
+      { "type": "text", "id": "icon", "label": "Icon", "default": "flask" },
+      { "type": "text", "id": "heading", "label": "Heading" },
+      { "type": "richtext", "id": "body", "label": "Text" },
+      { "type": "checkbox", "id": "show_steps", "label": "Show 'how it works' steps", "default": false },
+      { "type": "checkbox", "id": "open", "label": "Open by default", "default": false }
+    ] },
+    { "type": "how_step", "name": "How it works step", "settings": [
+      { "type": "text", "id": "asset", "label": "Image (theme asset)" },
+      { "type": "text", "id": "title", "label": "Title" },
+      { "type": "text", "id": "text", "label": "Text" }
+    ] }
+  ],
+  "presets": [ { "name": "PF Black Seed buy box" } ]
+}
+{% endschema %}

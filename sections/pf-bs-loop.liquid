@@ -1,0 +1,78 @@
+{%- comment -%} Peak Form Black Seed: everyday triggers + the loop graphic + copy. {%- endcomment -%}
+{% render 'pf-bs-assets' %}
+{%- liquid
+  assign s = section.settings
+  assign trigs = section.blocks | where: 'type', 'trigger'
+  assign nodes = section.blocks | where: 'type', 'node'
+-%}
+<div class="pfb pfb-band pfb-band--{{ s.bg }}">
+  <div class="pfb-in">
+    <div class="pfb-head">
+      {%- if s.eyebrow != blank -%}<span class="pfb-eyebrow">{{ s.eyebrow }}</span>{%- endif -%}
+      <h2 class="pfb-h2">{{ s.heading }}</h2>
+      {%- if s.lead != blank -%}<p class="pfb-lead">{{ s.lead }}</p>{%- endif -%}
+    </div>
+    {%- if trigs.size > 0 -%}
+      <div class="pfb-trigs">
+        {%- for b in trigs -%}
+          <div class="pfb-trig" {{ b.shopify_attributes }}>
+            <img src="{{ b.settings.asset | asset_url }}" alt="" width="900" height="678" loading="lazy">
+            <div class="pfb-trig__b"><h3>{{ b.settings.title }}</h3><p>{{ b.settings.text }}</p></div>
+          </div>
+        {%- endfor -%}
+      </div>
+    {%- endif -%}
+
+    <div class="pfb-loop">
+      <div class="pfb-ring" aria-hidden="true">
+        <svg class="pfb-ring__arc" viewBox="0 0 420 420">
+          <defs><marker id="pfbArr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B23A2B"/></marker></defs>
+          <circle cx="210" cy="210" r="150" fill="none" stroke="#E6DBCB" stroke-width="2"/>
+          <path d="M268 72 A150 150 0 0 1 348 152" fill="none" stroke="#B23A2B" stroke-width="2.5" marker-end="url(#pfbArr)"/>
+          <path d="M348 268 A150 150 0 0 1 268 348" fill="none" stroke="#B23A2B" stroke-width="2.5" marker-end="url(#pfbArr)"/>
+          <path d="M152 348 A150 150 0 0 1 72 268" fill="none" stroke="#B23A2B" stroke-width="2.5" marker-end="url(#pfbArr)"/>
+          <path d="M72 152 A150 150 0 0 1 152 72" fill="none" stroke="#B23A2B" stroke-width="2.5" marker-end="url(#pfbArr)"/>
+        </svg>
+        {%- assign pos = '50:14,86:50,50:86,14:50' | split: ',' -%}
+        {%- for b in nodes limit: 4 -%}
+          {%- assign xy = pos[forloop.index0] | split: ':' -%}
+          <div class="pfb-ring__node" style="left:{{ xy[0] }}%;top:{{ xy[1] }}%" {{ b.shopify_attributes }}><b>{{ b.settings.label }}</b>{{ b.settings.text }}</div>
+        {%- endfor -%}
+        <div class="pfb-ring__mid">{{ s.ring_center }}</div>
+      </div>
+      <div class="pfb-copy">
+        {%- if s.copy_heading != blank -%}<h2 class="pfb-h2 pfb-h2--sm">{{ s.copy_heading }}</h2>{%- endif -%}
+        {{ s.copy }}
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "PF Black Seed loop",
+  "tag": "section",
+  "class": "pf-bs-section",
+  "settings": [
+    { "type": "select", "id": "bg", "label": "Background", "default": "cream", "options": [ { "value": "cream", "label": "Cream" }, { "value": "soft", "label": "Soft" }, { "value": "white", "label": "White" } ] },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+    { "type": "text", "id": "heading", "label": "Heading" },
+    { "type": "textarea", "id": "lead", "label": "Lead" },
+    { "type": "text", "id": "ring_center", "label": "Loop center text" },
+    { "type": "text", "id": "copy_heading", "label": "Copy heading" },
+    { "type": "richtext", "id": "copy", "label": "Copy" }
+  ],
+  "blocks": [
+    { "type": "trigger", "name": "Trigger card", "limit": 4, "settings": [
+      { "type": "text", "id": "asset", "label": "Image (theme asset)" },
+      { "type": "text", "id": "title", "label": "Title" },
+      { "type": "textarea", "id": "text", "label": "Text" }
+    ] },
+    { "type": "node", "name": "Loop step", "limit": 4, "settings": [
+      { "type": "text", "id": "label", "label": "Label" },
+      { "type": "text", "id": "text", "label": "Text" }
+    ] }
+  ],
+  "presets": [ { "name": "PF Black Seed loop" } ]
+}
+{% endschema %}
