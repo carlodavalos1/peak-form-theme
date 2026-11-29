@@ -71,7 +71,8 @@
             "badge_1": "Most Popular",
             "badge_2": "",
             "selected": true,
-            "plan_match": "2 month"
+            "plan_match": "2 month",
+            "cart_price": "64.99"
           }
         },
         "tier3": {
@@ -90,7 +91,8 @@
             "badge_1": "Best Value",
             "badge_2": "",
             "selected": false,
-            "plan_match": "3 month"
+            "plan_match": "3 month",
+            "cart_price": "89.99"
           }
         },
         "acc1": {
