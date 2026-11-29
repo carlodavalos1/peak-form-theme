@@ -1,0 +1,64 @@
+{%- comment -%} Peak Form Black Seed: comparison table. Cell values: yes / no / mid, or any short text. {%- endcomment -%}
+{% render 'pf-bs-assets' %}
+{%- assign s = section.settings -%}
+<div class="pfb pfb-band pfb-band--{{ s.bg }}">
+  <div class="pfb-in">
+    <div class="pfb-head">
+      {%- if s.eyebrow != blank -%}<span class="pfb-eyebrow">{{ s.eyebrow }}</span>{%- endif -%}
+      <h2 class="pfb-h2">{{ s.heading }}</h2>
+      {%- if s.lead != blank -%}<p class="pfb-lead">{{ s.lead }}</p>{%- endif -%}
+    </div>
+    <div class="pfb-cmp">
+      <table>
+        <thead><tr><th></th><th class="is-us"><img src="{{ 'pf-bs-pouch.webp' | asset_url }}" alt="" width="64" height="64" loading="lazy">{{ s.col_us }}</th><th>{{ s.col_a }}</th><th>{{ s.col_b }}</th></tr></thead>
+        <tbody>
+          {%- for b in section.blocks -%}
+            <tr {{ b.shopify_attributes }}>
+              <td>{{ b.settings.row }}{% if b.settings.note != blank %}<small>{{ b.settings.note }}</small>{% endif %}</td>
+              {%- assign cells = b.settings.us | append: '|' | append: b.settings.a | append: '|' | append: b.settings.b | split: '|' -%}
+              {%- for c in cells -%}
+                <td{% if forloop.first %} class="is-us"{% endif %}>
+                  {%- case c -%}
+                    {%- when 'yes' -%}<span class="pfb-yes" aria-label="Yes">{% render 'pf-bs-icon', name: 'check' %}</span>
+                    {%- when 'no' -%}<span class="pfb-no" aria-label="No">{% render 'pf-bs-icon', name: 'x' %}</span>
+                    {%- when 'mid' -%}<span class="pfb-mid" aria-label="Sometimes">{% render 'pf-bs-icon', name: 'dash' %}</span>
+                    {%- else -%}{{ c }}
+                  {%- endcase -%}
+                </td>
+              {%- endfor -%}
+            </tr>
+          {%- endfor -%}
+        </tbody>
+      </table>
+    </div>
+    {%- if s.legend != blank -%}<p class="pfb-small" style="text-align:center;max-width:820px">{{ s.legend }}</p>{%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "PF Black Seed comparison",
+  "tag": "section",
+  "class": "pf-bs-section",
+  "settings": [
+    { "type": "select", "id": "bg", "label": "Background", "default": "cream", "options": [ { "value": "cream", "label": "Cream" }, { "value": "soft", "label": "Soft" }, { "value": "white", "label": "White" } ] },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+    { "type": "text", "id": "heading", "label": "Heading" },
+    { "type": "textarea", "id": "lead", "label": "Lead" },
+    { "type": "text", "id": "col_us", "label": "Our column", "default": "Peak Form Black Seed" },
+    { "type": "text", "id": "col_a", "label": "Column 2", "default": "Black seed oil" },
+    { "type": "text", "id": "col_b", "label": "Column 3", "default": "Typical thyroid blend" },
+    { "type": "textarea", "id": "legend", "label": "Note under the table" }
+  ],
+  "blocks": [
+    { "type": "row", "name": "Row", "settings": [
+      { "type": "text", "id": "row", "label": "Row" },
+      { "type": "text", "id": "note", "label": "Small note" },
+      { "type": "text", "id": "us", "label": "Ours (yes / no / mid / text)", "default": "yes" },
+      { "type": "text", "id": "a", "label": "Column 2", "default": "no" },
+      { "type": "text", "id": "b", "label": "Column 3", "default": "no" }
+    ] }
+  ],
+  "presets": [ { "name": "PF Black Seed comparison" } ]
+}
+{% endschema %}

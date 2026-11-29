@@ -142,11 +142,21 @@
             "color": "#FFFFFF",
             "top_line": "#5A1214"
           }
+        },
+        "black_seed": {
+          "type": "page_colors",
+          "settings": {
+            "page": "black-seed",
+            "bg": "#1C1714",
+            "color": "#F4F0E8",
+            "top_line": "#3B2A20"
+          }
         }
       },
       "block_order": [
         "macudrops",
-        "heart"
+        "heart",
+        "black_seed"
       ]
     }
   },

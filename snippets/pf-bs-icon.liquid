@@ -1,0 +1,36 @@
+{%- comment -%} Usage: render 'pf-bs-icon', name: 'check' {%- endcomment -%}
+{%- capture a -%}xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"{%- endcapture -%}
+{%- case name -%}
+  {%- when 'check' -%}<svg {{ a }} stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg>
+  {%- when 'check-circle' -%}<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  {%- when 'x' -%}<svg {{ a }} stroke-width="2.6"><path d="M18 6L6 18M6 6l12 12"/></svg>
+  {%- when 'dash' -%}<svg {{ a }} stroke-width="2.6"><path d="M6 12h12"/></svg>
+  {%- when 'plus' -%}<svg {{ a }}><path d="M12 5v14M5 12h14"/></svg>
+  {%- when 'minus' -%}<svg {{ a }}><path d="M5 12h14"/></svg>
+  {%- when 'arrow' -%}<svg {{ a }}><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  {%- when 'chevron' -%}<svg {{ a }}><path d="M6 9l6 6 6-6"/></svg>
+  {%- when 'left' -%}<svg {{ a }}><path d="M15 18l-6-6 6-6"/></svg>
+  {%- when 'right' -%}<svg {{ a }}><path d="M9 18l6-6-6-6"/></svg>
+  {%- when 'info' -%}<svg {{ a }}><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+  {%- when 'shield' -%}<svg {{ a }}><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+  {%- when 'truck' -%}<svg {{ a }}><path d="M1 4h14v12H1zM15 8h4l4 4v4h-8"/><circle cx="6" cy="18.5" r="2"/><circle cx="18" cy="18.5" r="2"/></svg>
+  {%- when 'leaf' -%}<svg {{ a }}><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6"/></svg>
+  {%- when 'flask' -%}<svg {{ a }}><path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/><path d="M7 15h10"/></svg>
+  {%- when 'capsule' -%}<svg {{ a }}><rect x="2.5" y="8" width="19" height="8" rx="4" transform="rotate(-35 12 12)"/><path d="M9.2 7.9l5.6 8.2"/></svg>
+  {%- when 'calendar' -%}<svg {{ a }}><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+  {%- when 'globe' -%}<svg {{ a }}><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+  {%- when 'list' -%}<svg {{ a }}><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+  {%- when 'refresh' -%}<svg {{ a }}><path d="M23 4v6h-6M1 20v-6h6"/><path d="M3.5 9a9 9 0 0 1 14.9-3.4L23 10M1 14l4.6 4.4A9 9 0 0 0 20.5 15"/></svg>
+  {%- when 'warning' -%}<svg {{ a }}><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg>
+  {%- when 'seed' -%}<svg {{ a }}><path d="M12 3c4 3 6 7 6 10a6 6 0 0 1-12 0c0-3 2-7 6-10z"/></svg>
+  {%- when 'drop' -%}<svg {{ a }}><path d="M12 2.7l5.7 5.6a8 8 0 1 1-11.3 0z"/></svg>
+  {%- when 'zap' -%}<svg {{ a }}><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+  {%- when 'brain' -%}<svg {{ a }}><path d="M9.5 2A2.5 2.5 0 0 0 7 4.5v.2A3 3 0 0 0 4.5 8a3 3 0 0 0 .5 5.5A3 3 0 0 0 7.5 18 2.5 2.5 0 0 0 12 19.5V4.5A2.5 2.5 0 0 0 9.5 2zM14.5 2A2.5 2.5 0 0 1 17 4.5v.2A3 3 0 0 1 19.5 8a3 3 0 0 1-.5 5.5 3 3 0 0 1-2.5 4.5A2.5 2.5 0 0 1 12 19.5"/></svg>
+  {%- when 'scale' -%}<svg {{ a }}><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 8.5a5 5 0 0 1 8 0L13 11"/></svg>
+  {%- when 'body' -%}<svg {{ a }}><circle cx="12" cy="4.5" r="2.5"/><path d="M12 7v7M8 22l4-8 4 8M6 10h12"/></svg>
+  {%- when 'thermo' -%}<svg {{ a }}><path d="M14 14.8V4a2 2 0 0 0-4 0v10.8a4 4 0 1 0 4 0z"/></svg>
+  {%- when 'sparkle' -%}<svg {{ a }}><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg>
+  {%- when 'play' -%}<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="rgba(255,255,255,.92)"/><path d="M18 14l12 8-12 8z" fill="#1C1714"/></svg>
+  {%- when 'star' -%}<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+  {%- else -%}<svg {{ a }}><circle cx="12" cy="12" r="9"/></svg>
+{%- endcase -%}
