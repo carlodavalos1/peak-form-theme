@@ -341,9 +341,31 @@
                     endif
                   endfor
                 endif
+                assign tb = b.settings.bottles
+                assign tfallback = false
+                if tv and b.settings.plan_match != blank and tplan == blank
+                  for ov in product.variants
+                    for al in ov.selling_plan_allocations
+                      assign aln = al.selling_plan.name | downcase
+                      if aln contains pm
+                        assign tplan = al.selling_plan.id
+                        assign tplan_price = al.price
+                        assign tb = q
+                        assign tv = ov
+                        assign tvid = ov.id
+                        assign q = 1
+                        assign tfallback = true
+                        break
+                      endif
+                    endfor
+                    if tfallback
+                      break
+                    endif
+                  endfor
+                endif
                 if tv
                   assign tnow = tv.price | times: q
-                  assign twas = unit_price | times: b.settings.bottles | times: q
+                  assign twas = unit_price | times: tb | times: q
                   assign tcmp = tv.compare_at_price | times: q
                   if tcmp > twas
                     assign twas = tcmp
@@ -365,12 +387,12 @@
                   assign tpct = twas | minus: tnow | times: 100 | divided_by: twas
                 endif
               -%}
-              {%- if b.settings.plan_match != blank and tplan == blank and request.design_mode -%}<div class="pfm-ph" {{ b.shopify_attributes }}>"{{ b.settings.name }}": no Loop plan containing "{{ b.settings.plan_match }}" is on variant {{ b.settings.variant_position }} yet, so it uses the variant's first plan.</div>{%- endif -%}
+              {%- if b.settings.plan_match != blank and request.design_mode -%}{%- if tfallback -%}<div class="pfm-ph" {{ b.shopify_attributes }}>"{{ b.settings.name }}": variant {{ b.settings.variant_position }} has no Loop plan containing "{{ b.settings.plan_match }}" yet, so this tier adds 1 x "{{ tv.title }}" for now. Add that plan to variant {{ b.settings.variant_position }} and it switches to {{ b.settings.qty }} units.</div>{%- elsif tplan == blank -%}<div class="pfm-ph" {{ b.shopify_attributes }}>"{{ b.settings.name }}": no Loop plan containing "{{ b.settings.plan_match }}" was found, so it uses the variant's first plan.</div>{%- endif -%}{%- endif -%}
               {%- if missing -%}
                 {%- if request.design_mode -%}<div class="pfm-ph" {{ b.shopify_attributes }}>"{{ b.settings.name }}" is hidden: this product has no variant number {{ b.settings.variant_position }} yet. Create the bundle variants in Shopify (see the block's info text).</div>{%- endif -%}
                 {%- continue -%}
               {%- endif -%}
-              <label class="pfm-tier{% if on %} is-on{% endif %}" data-qty="{{ q }}" data-off="{{ b.settings.discount }}" data-variant="{{ tvid }}" data-bottles="{{ b.settings.bottles }}"{% if tplan != blank %} data-plan="{{ tplan }}" data-plan-price="{{ tplan_price }}"{% endif %}{% if b.settings.refill_text != blank %} data-refill="{{ b.settings.refill_text | escape }}"{% endif %}{% if b.settings.compare_price != blank %} data-compare="{{ b.settings.compare_price | times: 100 | round }}"{% endif %} {{ b.shopify_attributes }}>
+              <label class="pfm-tier{% if on %} is-on{% endif %}" data-qty="{{ q }}" data-off="{{ b.settings.discount }}" data-variant="{{ tvid }}" data-bottles="{{ tb }}"{% if tplan != blank %} data-plan="{{ tplan }}" data-plan-price="{{ tplan_price }}"{% endif %}{% if b.settings.refill_text != blank %} data-refill="{{ b.settings.refill_text | escape }}"{% endif %}{% if b.settings.compare_price != blank %} data-compare="{{ b.settings.compare_price | times: 100 | round }}"{% endif %} {{ b.shopify_attributes }}>
                 <input type="radio" name="pfm-tier-{{ section.id }}" value="{{ q }}"{% if on %} checked{% endif %}>
                 {%- if b.settings.image != blank -%}
                   {{ b.settings.image | image_url: width: 160 | image_tag: class: 'pfm-tier__img', loading: 'lazy', alt: '' }}
