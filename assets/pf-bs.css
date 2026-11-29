@@ -515,3 +515,10 @@ html body .pfb .pfb-rev h3 { font-family: inherit !important; font-weight: 700; 
 }
 .pfb-hrate { display: inline-flex; align-items: center; gap: 10px; font-size: 16px; color: var(--bs-body); }
 .pfb-hrate .pfb-stars svg { width: 20px; height: 20px; }
+
+/* Buy box refill line: one grey row, "icon text | icon text" */
+html body .pfm-bb .pfm-refill{flex-wrap:nowrap;gap:0;color:#5f5f5f;font-size:15px;white-space:nowrap}
+html body .pfm-bb .pfm-refill svg{color:#5f5f5f;width:16px;height:16px}
+html body .pfm-bb .pfm-refill>span+span::before{content:"";width:1px;height:16px;background:#bdbdbd;margin:0 14px}
+@media (max-width:520px){html body .pfm-bb .pfm-refill{font-size:min(15px,2.9vw)}html body .pfm-bb .pfm-refill svg{width:14px;height:14px}html body .pfm-bb .pfm-refill>span+span::before{margin:0 8px;height:14px}}
+@media (max-width:380px){html body .pfm-bb .pfm-refill>span+span::before{margin:0 5px}html body .pfm-bb .pfm-refill span{gap:4px}}
