@@ -51,7 +51,8 @@
             "asset": "pf-bs-bundle-1.webp",
             "badge_1": "",
             "badge_2": "",
-            "selected": false
+            "selected": false,
+            "plan_match": "4 week"
           }
         },
         "tier2": {
@@ -59,17 +60,18 @@
           "settings": {
             "name": "Buy 2 Get 1 FREE",
             "sub": "",
-            "qty": 1,
+            "qty": 3,
             "discount": 0,
-            "variant_position": 2,
-            "bottles": 3,
+            "variant_position": 1,
+            "bottles": 1,
             "compare_price": "",
             "ship_text": "FREE Shipping",
             "refill_text": "Refills Ship Every 2 Months",
             "asset": "pf-bs-bundle-3.webp",
             "badge_1": "Most Popular",
             "badge_2": "",
-            "selected": true
+            "selected": true,
+            "plan_match": "2 month"
           }
         },
         "tier3": {
@@ -77,17 +79,18 @@
           "settings": {
             "name": "Buy 3 Get 2 FREE",
             "sub": "",
-            "qty": 1,
+            "qty": 5,
             "discount": 0,
-            "variant_position": 3,
-            "bottles": 5,
+            "variant_position": 1,
+            "bottles": 1,
             "compare_price": "",
             "ship_text": "FREE Shipping",
             "refill_text": "Refills Ship Every 3 Months",
             "asset": "pf-bs-bundle-5.webp",
             "badge_1": "Best Value",
             "badge_2": "",
-            "selected": false
+            "selected": false,
+            "plan_match": "3 month"
           }
         },
         "acc1": {
