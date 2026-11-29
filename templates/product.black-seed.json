@@ -723,6 +723,34 @@
     "timeline": {
       "type": "pf-bs-timeline",
       "blocks": {
+        "donut_rLBQfQ": {
+          "type": "donut",
+          "settings": {
+            "pct": 91,
+            "text": "reported progress with stubborn weight management."
+          }
+        },
+        "donut_aPNp4R": {
+          "type": "donut",
+          "settings": {
+            "pct": 89,
+            "text": "reported waking up with less facial puffiness."
+          }
+        },
+        "donut_n4PGp3": {
+          "type": "donut",
+          "settings": {
+            "pct": 93,
+            "text": "noticed more energy to get through their day."
+          }
+        },
+        "donut_3zQXJ4": {
+          "type": "donut",
+          "settings": {
+            "pct": 90,
+            "text": "reported improved mental clarity and focus."
+          }
+        },
         "b1": {
           "type": "milestone",
           "settings": {
@@ -761,6 +789,10 @@
         }
       },
       "block_order": [
+        "donut_rLBQfQ",
+        "donut_aPNp4R",
+        "donut_n4PGp3",
+        "donut_3zQXJ4",
         "b1",
         "b2",
         "b3",
@@ -771,8 +803,8 @@
         "eyebrow": "What to expect",
         "heading": "An honest timeline",
         "lead": "Your metabolism runs on this system, so support builds over weeks, not hours. Here's how the ritual goes.*",
-        "footnote": "Everyone is different. This shows how the ritual works, not a promised result.",
-        "donut_heading": "What customers reported after 60 days",
+        "footnote": "*Based on a four-week independent customer panel. Individual results vary.",
+        "donut_heading": "",
         "donut_source": ""
       }
     },
