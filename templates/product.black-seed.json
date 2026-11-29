@@ -10,202 +10,179 @@
 {
   "sections": {
     "main": {
-      "type": "pf-bs-buybox",
+      "type": "pf-md-buybox",
       "blocks": {
-        "b1": {
-          "type": "feature",
+        "bul1": {
+          "type": "bullet",
           "settings": {
-            "icon": "seed",
-            "text": "20mg thymoquinone in every serving*",
-            "note": "Ethiopian Nigella sativa extract, standardized to 5%"
+            "text": "20mg thymoquinone in every serving*"
           }
         },
-        "b2": {
-          "type": "feature",
+        "bul2": {
+          "type": "bullet",
           "settings": {
-            "icon": "shield",
-            "text": "Helps calm oxidative stress*",
-            "note": ""
+            "text": "Helps calm oxidative stress*"
           }
         },
-        "b3": {
-          "type": "feature",
+        "bul3": {
+          "type": "bullet",
           "settings": {
-            "icon": "refresh",
-            "text": "Supports healthy T4 to T3 conversion*",
-            "note": "With 200mcg selenium"
+            "text": "Supports healthy T4 to T3 conversion with selenium*"
           }
         },
-        "b4": {
-          "type": "feature",
+        "bul4": {
+          "type": "bullet",
           "settings": {
-            "icon": "zap",
-            "text": "Supports energy and a healthy metabolism*",
-            "note": ""
+            "text": "Supports energy and a healthy metabolism*"
           }
         },
-        "b5": {
-          "type": "feature",
-          "settings": {
-            "icon": "leaf",
-            "text": "No iodine. No ashwagandha. 2 capsules a day.",
-            "note": ""
-          }
-        },
-        "b6": {
+        "tier1": {
           "type": "tier",
           "settings": {
+            "name": "Buy 1 Pouch",
+            "sub": "",
+            "qty": 1,
+            "discount": 0,
             "variant_position": 1,
             "bottles": 1,
-            "name": "1 Bottle",
-            "sub": "30-day supply",
             "compare_price": "",
-            "badge": "",
-            "badge_dark": false,
-            "refill_text": "Refills every 30 days. Skip or cancel anytime.",
-            "asset": "pf-bs-pouch-cut.webp",
+            "ship_text": "",
+            "refill_text": "Refills Ship Every 4 Weeks",
+            "asset": "pf-bs-bundle-1.webp",
+            "badge_1": "",
+            "badge_2": "",
             "selected": false
           }
         },
-        "b7": {
+        "tier2": {
           "type": "tier",
           "settings": {
+            "name": "Buy 2 Get 1 FREE",
+            "sub": "",
+            "qty": 1,
+            "discount": 0,
             "variant_position": 2,
-            "bottles": 2,
-            "name": "2 Bottles",
-            "sub": "60-day supply · covers the full guarantee",
+            "bottles": 3,
             "compare_price": "",
-            "badge": "Most popular",
-            "badge_dark": false,
-            "refill_text": "Refills every 60 days. Skip or cancel anytime.",
-            "asset": "pf-bs-pouch-cut.webp",
+            "ship_text": "FREE Shipping",
+            "refill_text": "Refills Ship Every 3 Months",
+            "asset": "pf-bs-bundle-3.webp",
+            "badge_1": "Most Popular",
+            "badge_2": "",
             "selected": true
           }
         },
-        "b8": {
+        "tier3": {
           "type": "tier",
           "settings": {
+            "name": "Buy 3 Get 2 FREE",
+            "sub": "",
+            "qty": 1,
+            "discount": 0,
             "variant_position": 3,
-            "bottles": 3,
-            "name": "3 Bottles",
-            "sub": "90-day supply",
+            "bottles": 5,
             "compare_price": "",
-            "badge": "Best value",
-            "badge_dark": true,
-            "refill_text": "Refills every 90 days. Skip or cancel anytime.",
-            "asset": "pf-bs-pouch-cut.webp",
+            "ship_text": "FREE Shipping",
+            "refill_text": "Refills Ship Every 5 Months",
+            "asset": "pf-bs-bundle-5.webp",
+            "badge_1": "Best Value",
+            "badge_2": "",
             "selected": false
           }
         },
-        "b9": {
+        "acc1": {
           "type": "accordion",
           "settings": {
-            "icon": "flask",
-            "heading": "What's inside",
+            "asset": "pf-bs-ph-bowl.webp",
+            "icon": "shield",
+            "heading": "What’s Inside",
             "body": "<p>Per 2 capsules:</p><ul><li><strong>Ethiopian black seed</strong> (Nigella sativa) extract 400mg, standardized to 5% thymoquinone (20mg)</li><li><strong>NAC</strong> (N-acetyl cysteine) 600mg</li><li><strong>Selenium</strong> (as selenomethionine) 200mcg</li><li><strong>Cayenne</strong> (capsaicin) extract 50mg</li></ul><p>No iodine, no kelp, no ashwagandha. 60 capsules per bottle.</p>",
-            "show_steps": false,
             "open": false
           }
         },
-        "b10": {
+        "acc2": {
           "type": "accordion",
           "settings": {
-            "icon": "list",
-            "heading": "How does it actually work?",
-            "body": "<p>Four ingredients, one job each:</p>",
-            "show_steps": true,
+            "asset": "pf-bs-ph-palm.webp",
+            "icon": "shield",
+            "heading": "How to Take",
+            "body": "<p>Take 2 capsules a day with water, ideally with breakfast. One pouch is 60 capsules, a 30-day supply. Powder capsules, so no oily aftertaste. Reseal the zip to keep them fresh.</p>",
             "open": false
           }
         },
-        "b11": {
+        "acc3": {
           "type": "accordion",
           "settings": {
-            "icon": "truck",
-            "heading": "Shipping and returns",
+            "asset": "pf-bs-ph-flower.webp",
+            "icon": "shield",
+            "heading": "How It Works",
+            "body": "<p>Four ingredients, one job each. <strong>Ethiopian black seed</strong>, standardized to 5% thymoquinone, helps calm oxidative stress. <strong>NAC</strong> helps your body refill glutathione, its main antioxidant. <strong>Selenium</strong> supports the enzymes that turn T4 into active T3. <strong>Cayenne</strong> supports a healthy metabolism.*</p>",
+            "open": false
+          }
+        },
+        "acc4": {
+          "type": "accordion",
+          "settings": {
+            "asset": "pf-bs-ph-ship.webp",
+            "icon": "shield",
+            "heading": "Shipping and Returns",
             "body": "<p>Every order ships with tracking, and you'll get an email as soon as it's on its way. Try it for 60 days. If it's not right for you, email us for a full refund.</p>",
-            "show_steps": false,
             "open": false
-          }
-        },
-        "b12": {
-          "type": "how_step",
-          "settings": {
-            "asset": "pf-bs-ing-seed.webp",
-            "title": "Black seed, 5% TQ",
-            "text": "Calms oxidative stress*"
-          }
-        },
-        "b13": {
-          "type": "how_step",
-          "settings": {
-            "asset": "pf-bs-ing-nac.webp",
-            "title": "NAC",
-            "text": "Refills glutathione*"
-          }
-        },
-        "b14": {
-          "type": "how_step",
-          "settings": {
-            "asset": "pf-bs-ing-selenium.webp",
-            "title": "Selenium",
-            "text": "Supports T4 to T3 conversion*"
-          }
-        },
-        "b15": {
-          "type": "how_step",
-          "settings": {
-            "asset": "pf-bs-ing-cayenne.webp",
-            "title": "Cayenne",
-            "text": "Supports a healthy metabolism*"
           }
         }
       },
       "block_order": [
-        "b1",
-        "b2",
-        "b3",
-        "b4",
-        "b5",
-        "b6",
-        "b7",
-        "b8",
-        "b9",
-        "b10",
-        "b11",
-        "b12",
-        "b13",
-        "b14",
-        "b15"
+        "bul1",
+        "bul2",
+        "bul3",
+        "bul4",
+        "tier1",
+        "tier2",
+        "tier3",
+        "acc1",
+        "acc2",
+        "acc3",
+        "acc4"
       ],
       "settings": {
-        "anchor": "order",
-        "compact": false,
-        "gallery_assets": "pf-bs-gallery-1.webp,pf-bs-gallery-2.webp,pf-bs-gallery-3.webp,pf-bs-gallery-4.webp,pf-bs-gallery-5.webp,pf-bs-gallery-6.webp,pf-bs-gallery-7.webp,pf-bs-gallery-8.webp,pf-bs-gallery-9.webp,pf-bs-gallery-10.webp",
+        "accent": "#3b2a20",
+        "gold": "#b08a63",
+        "selected_bg": "#f3eadf",
+        "gallery_assets": "pf-bs-gallery-1.webp, pf-bs-gallery-2.webp, pf-bs-gallery-3.webp, pf-bs-gallery-4.webp, pf-bs-gallery-5.webp, pf-bs-gallery-6.webp, pf-bs-gallery-7.webp, pf-bs-gallery-8.webp, pf-bs-gallery-9.webp, pf-bs-gallery-10.webp",
         "rating_text": "",
-        "title": "Ethiopian Black Seed",
-        "subtitle": "5% Thymoquinone Complex with NAC, Selenium & Cayenne",
-        "sale_end": "",
-        "sale_text": "Sale ends in",
-        "selector_heading": "Choose your supply",
-        "save_word": "Save",
-        "sub_mode": "optional",
+        "title_override": "Ethiopian Black Seed",
+        "subtitle": "<p>Four ingredients for your thyroid and metabolism, <strong>in just two capsules a day</strong>.*</p>",
+        "show_stock": false,
+        "batch_size": 500,
+        "stock_label": "Current batch",
+        "low_stock_threshold": 50,
+        "low_stock_text": "Low Stock - Only [n] Left",
+        "tiers_heading": "LIMITED TIME OFFER",
+        "badge_text": "Black Friday - Save [x]%",
+        "save_word": "You save",
+        "sub_mode": "always",
         "subscription_default": true,
-        "sub_heading": "Subscribe & save an extra [x]%",
-        "sub_text": "Ships on your schedule. Skip or cancel anytime.",
-        "gifts_heading": "Free with your order",
-        "show_delivery": true,
-        "delivery_text": "Order today, arrives",
-        "ship_min": 3,
-        "ship_max": 6,
+        "sub_heading": "Save 25% Extra with Automatic Refills",
+        "sub_text": "Zero Commitment | Cancel Anytime",
         "atc_label": "Add to cart",
         "soldout_label": "Sold out",
-        "refill_text": "Refills every 30 days. Skip or cancel anytime.",
+        "atc_subline": "60-Day Money-Back Guarantee",
+        "refill_1": "Refills Ship Every 4 Weeks",
+        "refill_1_icon": "truck",
+        "refill_2": "Auto-Refill Subscription. Cancel Anytime",
+        "refill_2_icon": "clock",
         "refill_sub_only": true,
-        "guarantee_line": "60-day money-back guarantee",
-        "show_payment": true,
-        "disclaimer": "*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.",
-        "show_sticky": true,
-        "sticky_title": "Ethiopian Black Seed"
+        "guarantee_days": 60,
+        "guarantee_title": "60-Day Money-Back Guarantee",
+        "guarantee_text": "Take Black Seed daily for up to 60 days. If you’re not happy, contact us for a full refund.",
+        "notice_title": "-",
+        "notice_text": "",
+        "disclaimer": "-",
+        "trust_heading": "Why Trust Peak Form Black Seed?",
+        "trust_overlay_a": "#1c1714",
+        "trust_overlay_b": "#3b2a20",
+        "videos_heading": "What our customers are saying:",
+        "show_sticky": true
       }
     },
     "router": {
@@ -218,9 +195,10 @@
             "label": "Energy",
             "icon": "zap",
             "panel_heading": "Running on empty",
-            "x": 51,
-            "y": 27,
-            "side": "right"
+            "x": 55,
+            "y": 42,
+            "side": "right",
+            "asset": "pf-bs-z-energy.webp"
           }
         },
         "b2": {
@@ -231,8 +209,9 @@
             "icon": "scale",
             "panel_heading": "The scale won't move",
             "x": 50,
-            "y": 42,
-            "side": "right"
+            "y": 59,
+            "side": "right",
+            "asset": "pf-bs-z-weight.webp"
           }
         },
         "b3": {
@@ -242,9 +221,10 @@
             "label": "Focus & mood",
             "icon": "brain",
             "panel_heading": "The fog that never lifts",
-            "x": 55,
-            "y": 11,
-            "side": "right"
+            "x": 50,
+            "y": 12,
+            "side": "right",
+            "asset": "pf-bs-z-mind.webp"
           }
         },
         "b4": {
@@ -254,9 +234,10 @@
             "label": "Temperature",
             "icon": "thermo",
             "panel_heading": "Never the right temperature",
-            "x": 34,
-            "y": 49,
-            "side": "left"
+            "x": 43,
+            "y": 85,
+            "side": "left",
+            "asset": "pf-bs-z-temp.webp"
           }
         },
         "b5": {
@@ -266,9 +247,10 @@
             "label": "Hair & skin",
             "icon": "sparkle",
             "panel_heading": "Changes you can see",
-            "x": 45,
-            "y": 6,
-            "side": "left"
+            "x": 37,
+            "y": 24,
+            "side": "left",
+            "asset": "pf-bs-z-hair.webp"
           }
         },
         "b6": {
@@ -377,7 +359,9 @@
         "summary": "If three or more of these sound like you, you're not lazy and it's not in your head.",
         "safety": "This isn't a diagnosis. These signs have many causes. If you have them, ask your doctor for a full thyroid panel (TSH, free T4, free T3 and antibodies), and keep taking anything you've been prescribed.",
         "link_text": "See how the 4-step reset works",
-        "link_url": "#reset"
+        "link_url": "#pfm-top",
+        "map_image": "pf-bs-map.webp",
+        "map_alt": "Woman in a cream sweater"
       }
     },
     "system": {
@@ -389,7 +373,8 @@
             "icon": "body",
             "number": "1 in 8",
             "text": "women will develop a thyroid problem in her lifetime",
-            "source": "American Thyroid Association"
+            "source": "American Thyroid Association",
+            "asset": "pf-bs-ph-friends.webp"
           }
         },
         "b2": {
@@ -398,7 +383,8 @@
             "icon": "refresh",
             "number": "~80%",
             "text": "of your active thyroid hormone (T3) is made outside the thyroid, by converting T4",
-            "source": "Bianco et al., Endocrine Reviews, 2002"
+            "source": "Bianco et al., Endocrine Reviews, 2002",
+            "asset": "pf-bs-ph-stretch.webp"
           }
         },
         "b3": {
@@ -407,7 +393,8 @@
             "icon": "shield",
             "number": "#1",
             "text": "The thyroid holds more selenium per gram than any other organ",
-            "source": "Ventura et al., Int J Endocrinology, 2017"
+            "source": "Ventura et al., Int J Endocrinology, 2017",
+            "asset": "pf-bs-ing-selenium.webp"
           }
         },
         "b4": {
@@ -416,7 +403,8 @@
             "icon": "seed",
             "number": "20mg",
             "text": "thymoquinone in every 2-capsule serving",
-            "source": "Extract standardized to 5%"
+            "source": "Extract standardized to 5%",
+            "asset": "pf-bs-ing-seed.webp"
           }
         },
         "b5": {
@@ -628,7 +616,7 @@
         "lead": "",
         "closing": "It was never about willpower. It's about giving your body what this system runs on.",
         "button": "Try Peak Form Black Seed",
-        "button_url": "#order",
+        "button_url": "#pfm-top",
         "guarantee_line": "60-day money-back guarantee"
       }
     },
@@ -728,7 +716,7 @@
         "promo_heading": "What we left out matters too",
         "promo_text": "Many thyroid formulas lean on iodine, kelp and ashwagandha. Those aren't right for everyone, so we kept them out.",
         "button": "Start my 4-step reset",
-        "button_url": "#order",
+        "button_url": "#pfm-top",
         "guarantee_line": "60-day money-back guarantee"
       }
     },
@@ -987,92 +975,6 @@
         "legend": "Thymoquinone in black seed oils varies a lot and most labels don't state it. “Typical thyroid blend” describes common formulas on the market, not a specific brand."
       }
     },
-    "main_bottom": {
-      "type": "pf-bs-buybox",
-      "blocks": {
-        "b1": {
-          "type": "tier",
-          "settings": {
-            "variant_position": 1,
-            "bottles": 1,
-            "name": "1 Bottle",
-            "sub": "30-day supply",
-            "compare_price": "",
-            "badge": "",
-            "badge_dark": false,
-            "refill_text": "Refills every 30 days. Skip or cancel anytime.",
-            "asset": "pf-bs-pouch-cut.webp",
-            "selected": false
-          }
-        },
-        "b2": {
-          "type": "tier",
-          "settings": {
-            "variant_position": 2,
-            "bottles": 2,
-            "name": "2 Bottles",
-            "sub": "60-day supply · covers the full guarantee",
-            "compare_price": "",
-            "badge": "Most popular",
-            "badge_dark": false,
-            "refill_text": "Refills every 60 days. Skip or cancel anytime.",
-            "asset": "pf-bs-pouch-cut.webp",
-            "selected": true
-          }
-        },
-        "b3": {
-          "type": "tier",
-          "settings": {
-            "variant_position": 3,
-            "bottles": 3,
-            "name": "3 Bottles",
-            "sub": "90-day supply",
-            "compare_price": "",
-            "badge": "Best value",
-            "badge_dark": true,
-            "refill_text": "Refills every 90 days. Skip or cancel anytime.",
-            "asset": "pf-bs-pouch-cut.webp",
-            "selected": false
-          }
-        }
-      },
-      "block_order": [
-        "b1",
-        "b2",
-        "b3"
-      ],
-      "disabled": true,
-      "settings": {
-        "anchor": "",
-        "compact": true,
-        "gallery_assets": "pf-bs-gallery-1.webp,pf-bs-gallery-4.webp,pf-bs-gallery-6.webp,pf-bs-gallery-9.webp,pf-bs-gallery-10.webp",
-        "rating_text": "",
-        "title": "Ethiopian Black Seed",
-        "subtitle": "Start your 60-day ritual today",
-        "sale_end": "",
-        "sale_text": "Sale ends in",
-        "selector_heading": "Choose your supply",
-        "save_word": "Save",
-        "sub_mode": "optional",
-        "subscription_default": true,
-        "sub_heading": "Subscribe & save an extra [x]%",
-        "sub_text": "Ships on your schedule. Skip or cancel anytime.",
-        "gifts_heading": "Free with your order",
-        "show_delivery": true,
-        "delivery_text": "Order today, arrives",
-        "ship_min": 3,
-        "ship_max": 6,
-        "atc_label": "Add to cart",
-        "soldout_label": "Sold out",
-        "refill_text": "Refills every 30 days. Skip or cancel anytime.",
-        "refill_sub_only": true,
-        "guarantee_line": "60-day money-back guarantee",
-        "show_payment": true,
-        "disclaimer": "",
-        "show_sticky": false,
-        "sticky_title": ""
-      }
-    },
     "guarantee": {
       "type": "pf-bs-guarantee",
       "blocks": {
@@ -1123,7 +1025,8 @@
           "settings": {
             "icon": "shield",
             "title": "60-day guarantee",
-            "text": "A full refund within 60 days. Just email us."
+            "text": "A full refund within 60 days. Just email us.",
+            "asset": "pf-bs-hold-1.webp"
           }
         },
         "b8": {
@@ -1131,7 +1034,8 @@
           "settings": {
             "icon": "leaf",
             "title": "Ethiopian black seed",
-            "text": "Nigella sativa from Ethiopia, standardized to 5% thymoquinone."
+            "text": "Nigella sativa from Ethiopia, standardized to 5% thymoquinone.",
+            "asset": "pf-bs-ph-flower.webp"
           }
         },
         "b9": {
@@ -1139,7 +1043,8 @@
           "settings": {
             "icon": "list",
             "title": "Every dose on the label",
-            "text": "No proprietary blends. You see exactly what you take."
+            "text": "No proprietary blends. You see exactly what you take.",
+            "asset": "pf-bs-ph-bowl.webp"
           }
         },
         "b10": {
@@ -1147,7 +1052,8 @@
           "settings": {
             "icon": "drop",
             "title": "Iodine-free",
-            "text": "No iodine, no kelp and no ashwagandha."
+            "text": "No iodine, no kelp and no ashwagandha.",
+            "asset": "pf-bs-ing-seed.webp"
           }
         },
         "b11": {
@@ -1155,7 +1061,8 @@
           "settings": {
             "icon": "capsule",
             "title": "Simple daily ritual",
-            "text": "2 capsules a day. 60 capsules per bottle."
+            "text": "2 capsules a day. 60 capsules per bottle.",
+            "asset": "pf-bs-ph-palm.webp"
           }
         },
         "b12": {
@@ -1163,7 +1070,8 @@
           "settings": {
             "icon": "calendar",
             "title": "Skip or cancel anytime",
-            "text": "Subscriptions ship on your schedule. No contracts."
+            "text": "Subscriptions ship on your schedule. No contracts.",
+            "asset": "pf-bs-ph-ship.webp"
           }
         }
       },
@@ -1188,7 +1096,7 @@
         "lead": "If it's not right for you, email us within 60 days for a full refund. No hoops.",
         "quality": "",
         "button": "Start my ritual",
-        "button_url": "#order"
+        "button_url": "#pfm-top"
       }
     },
     "faq": {
@@ -1299,11 +1207,11 @@
         "heading": "Give your body what this system runs on.",
         "text": "<p>Ethiopian black seed standardized to 5% thymoquinone, NAC, selenium and cayenne. One simple ritual, two capsules a day.*</p>",
         "button": "Start my ritual",
-        "button_url": "#order",
+        "button_url": "#pfm-top",
         "guarantee_line": "60-day money-back guarantee",
         "image": "pf-bs-gallery-1.webp",
         "image_alt": "Peak Form Black Seed daily ritual",
-        "disclaimer": "*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease."
+        "disclaimer": ""
       }
     }
   },
@@ -1317,7 +1225,6 @@
     "timeline",
     "reviews",
     "compare",
-    "main_bottom",
     "guarantee",
     "faq",
     "final"

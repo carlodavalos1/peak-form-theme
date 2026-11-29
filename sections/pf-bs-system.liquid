@@ -16,7 +16,7 @@
       <div class="pfb-stats">
         {%- for b in stats -%}
           <div class="pfb-stat" {{ b.shopify_attributes }}>
-            <div class="pfb-stat__panel">{% render 'pf-bs-icon', name: b.settings.icon %}</div>
+            <div class="pfb-stat__panel{% if b.settings.asset != blank %} pfb-stat__panel--img{% endif %}">{%- if b.settings.asset != blank -%}<img src="{{ b.settings.asset | asset_url }}" alt="" width="600" height="600" loading="lazy">{%- else -%}{% render 'pf-bs-icon', name: b.settings.icon %}{%- endif -%}</div>
             <div class="pfb-stat__body">
               <span class="pfb-stat__n">{{ b.settings.number }}</span>
               <p class="pfb-stat__t">{{ b.settings.text }}</p>
@@ -64,6 +64,7 @@
   ],
   "blocks": [
     { "type": "stat", "name": "Stat", "limit": 4, "settings": [
+      { "type": "text", "id": "asset", "label": "Photo (theme asset, replaces the icon)" },
       { "type": "text", "id": "icon", "label": "Icon", "default": "sparkle" },
       { "type": "text", "id": "number", "label": "Number" },
       { "type": "textarea", "id": "text", "label": "Text" },

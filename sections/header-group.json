@@ -122,7 +122,8 @@
       "settings": {
         "bg": "#111111",
         "color": "#FFFFFF",
-        "top_line": "#000000"
+        "top_line": "#000000",
+        "end": "2026-12-02T23:59:59-08:00"
       },
       "blocks": {
         "macudrops": {

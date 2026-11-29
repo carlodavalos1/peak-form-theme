@@ -23,7 +23,7 @@
     {%- if tiles.size > 0 -%}
       <div class="pfb-tiles">
         {%- for b in tiles -%}
-          <div class="pfb-ttile" {{ b.shopify_attributes }}><span>{% render 'pf-bs-icon', name: b.settings.icon %}</span><div><strong>{{ b.settings.title }}</strong><p>{{ b.settings.text }}</p></div></div>
+          <div class="pfb-ttile" {{ b.shopify_attributes }}>{%- if b.settings.asset != blank -%}<img class="pfb-ttile__img" src="{{ b.settings.asset | asset_url }}" alt="" width="600" height="600" loading="lazy">{%- else -%}<span>{% render 'pf-bs-icon', name: b.settings.icon %}</span>{%- endif -%}<div><strong>{{ b.settings.title }}</strong><p>{{ b.settings.text }}</p></div></div>
         {%- endfor -%}
       </div>
     {%- endif -%}
@@ -51,6 +51,7 @@
       { "type": "text", "id": "alt", "label": "Image description" }
     ] },
     { "type": "tile", "name": "Trust tile", "limit": 6, "settings": [
+      { "type": "text", "id": "asset", "label": "Photo (theme asset, replaces the icon)" },
       { "type": "text", "id": "icon", "label": "Icon", "default": "shield" },
       { "type": "text", "id": "title", "label": "Title" },
       { "type": "textarea", "id": "text", "label": "Text" }
