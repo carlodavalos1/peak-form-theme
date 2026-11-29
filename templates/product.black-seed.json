@@ -149,7 +149,7 @@
         "gold": "#b08a63",
         "selected_bg": "#f3eadf",
         "gallery_assets": "pf-bs-gallery-1.webp, pf-bs-gallery-2.webp, pf-bs-gallery-3.webp, pf-bs-gallery-4.webp, pf-bs-gallery-5.webp, pf-bs-gallery-6.webp, pf-bs-gallery-7.webp, pf-bs-gallery-8.webp, pf-bs-gallery-9.webp, pf-bs-gallery-10.webp",
-        "rating_text": "",
+        "rating_text": "Rated 4.8/5.0 | 'Excellent'",
         "title_override": "Ethiopian Black Seed",
         "subtitle": "<p>Four ingredients for your thyroid and metabolism, <strong>in just two capsules a day</strong>.*</p>",
         "show_stock": false,
@@ -193,12 +193,12 @@
           "settings": {
             "key": "energy",
             "label": "Energy",
+            "asset": "pf-bs-z-energy.webp",
             "icon": "zap",
             "panel_heading": "Running on empty",
             "x": 55,
             "y": 42,
-            "side": "right",
-            "asset": "pf-bs-z-energy.webp"
+            "side": "right"
           }
         },
         "b2": {
@@ -206,12 +206,12 @@
           "settings": {
             "key": "weight",
             "label": "Weight",
+            "asset": "pf-bs-z-weight.webp",
             "icon": "scale",
             "panel_heading": "The scale won't move",
             "x": 50,
             "y": 59,
-            "side": "right",
-            "asset": "pf-bs-z-weight.webp"
+            "side": "right"
           }
         },
         "b3": {
@@ -219,12 +219,12 @@
           "settings": {
             "key": "mind",
             "label": "Focus & mood",
+            "asset": "pf-bs-z-mind.webp",
             "icon": "brain",
             "panel_heading": "The fog that never lifts",
             "x": 50,
             "y": 12,
-            "side": "right",
-            "asset": "pf-bs-z-mind.webp"
+            "side": "right"
           }
         },
         "b4": {
@@ -232,12 +232,12 @@
           "settings": {
             "key": "temp",
             "label": "Temperature",
+            "asset": "pf-bs-z-temp.webp",
             "icon": "thermo",
             "panel_heading": "Never the right temperature",
             "x": 43,
             "y": 85,
-            "side": "left",
-            "asset": "pf-bs-z-temp.webp"
+            "side": "left"
           }
         },
         "b5": {
@@ -245,12 +245,12 @@
           "settings": {
             "key": "hair",
             "label": "Hair & skin",
+            "asset": "pf-bs-z-hair.webp",
             "icon": "sparkle",
             "panel_heading": "Changes you can see",
             "x": 37,
             "y": 24,
-            "side": "left",
-            "asset": "pf-bs-z-hair.webp"
+            "side": "left"
           }
         },
         "b6": {
@@ -352,6 +352,8 @@
         "b14"
       ],
       "settings": {
+        "map_image": "pf-bs-map.webp",
+        "map_alt": "Woman in a cream sweater",
         "bg": "cream",
         "eyebrow": "Sound familiar?",
         "heading": "“Your labs are normal.” So why don't you feel normal?",
@@ -359,9 +361,7 @@
         "summary": "If three or more of these sound like you, you're not lazy and it's not in your head.",
         "safety": "This isn't a diagnosis. These signs have many causes. If you have them, ask your doctor for a full thyroid panel (TSH, free T4, free T3 and antibodies), and keep taking anything you've been prescribed.",
         "link_text": "See how the 4-step reset works",
-        "link_url": "#pfm-top",
-        "map_image": "pf-bs-map.webp",
-        "map_alt": "Woman in a cream sweater"
+        "link_url": "#pfm-top"
       }
     },
     "system": {
@@ -370,41 +370,41 @@
         "b1": {
           "type": "stat",
           "settings": {
+            "asset": "pf-bs-ph-friends.webp",
             "icon": "body",
             "number": "1 in 8",
             "text": "women will develop a thyroid problem in her lifetime",
-            "source": "American Thyroid Association",
-            "asset": "pf-bs-ph-friends.webp"
+            "source": "American Thyroid Association"
           }
         },
         "b2": {
           "type": "stat",
           "settings": {
+            "asset": "pf-bs-ph-stretch.webp",
             "icon": "refresh",
             "number": "~80%",
             "text": "of your active thyroid hormone (T3) is made outside the thyroid, by converting T4",
-            "source": "Bianco et al., Endocrine Reviews, 2002",
-            "asset": "pf-bs-ph-stretch.webp"
+            "source": "Bianco et al., Endocrine Reviews, 2002"
           }
         },
         "b3": {
           "type": "stat",
           "settings": {
+            "asset": "pf-bs-ing-selenium.webp",
             "icon": "shield",
             "number": "#1",
             "text": "The thyroid holds more selenium per gram than any other organ",
-            "source": "Ventura et al., Int J Endocrinology, 2017",
-            "asset": "pf-bs-ing-selenium.webp"
+            "source": "Ventura et al., Int J Endocrinology, 2017"
           }
         },
         "b4": {
           "type": "stat",
           "settings": {
+            "asset": "pf-bs-ing-seed.webp",
             "icon": "seed",
             "number": "20mg",
             "text": "thymoquinone in every 2-capsule serving",
-            "source": "Extract standardized to 5%",
-            "asset": "pf-bs-ing-seed.webp"
+            "source": "Extract standardized to 5%"
           }
         },
         "b5": {
@@ -779,6 +779,116 @@
     "reviews": {
       "type": "pf-bs-reviews",
       "blocks": {
+        "story1": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "My Labs Were Normal",
+            "text": "I've been on levothyroxine for years and every time I go back to my doctor I'm told my numbers look good. Meanwhile I'm gaining weight, losing hair and barely making it through the workday without wanting a nap. I started looking into thyroid support because I couldn't understand how everything could supposedly be fine when I felt so awful.",
+            "name": "Jennifer M.",
+            "tag": "Whole body",
+            "verified": false
+          }
+        },
+        "story2": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "Nothing Fit Anymore",
+            "text": "I used to lift weights five days a week and never really struggled with my weight. Then my thyroid issues started and suddenly none of my clothes fit. I was still eating the same and going to the gym. I couldn't understand what had changed.",
+            "name": "Stephanie R.",
+            "tag": "Weight",
+            "verified": false
+          }
+        },
+        "story3": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "Tired Of Dieting",
+            "text": "I've done keto, gluten free, intermittent fasting, you name it. My husband would eat whatever he wanted and somehow maintain his weight while I was constantly worrying about mine. I was exhausted from having to think about food all the time.",
+            "name": "Melissa T.",
+            "tag": "Weight",
+            "verified": false
+          }
+        },
+        "story4": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "I Missed Myself",
+            "text": "The weight gain was one thing but losing my hair on top of it was really hard. I didn't feel like the same woman anymore. Getting ready in the morning used to be something I enjoyed and eventually it became something I dreaded.",
+            "name": "Amanda K.",
+            "tag": "Hair & skin",
+            "verified": false
+          }
+        },
+        "story5": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "Nobody Was Listening",
+            "text": "I actually brought my food diary to my doctor's appointment because I was tired of being told to eat less. I'd been tracking everything for months. I left that appointment feeling more discouraged than when I walked in.",
+            "name": "Rachel B.",
+            "tag": "Weight",
+            "verified": false
+          }
+        },
+        "story6": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "Exhausted By Lunch",
+            "text": "I'd get a full night's sleep and still wake up feeling like I'd barely slept. By lunchtime at work I was struggling to concentrate and when I got home I had absolutely nothing left for my family. I just wanted enough energy to have a normal day.",
+            "name": "Michelle D.",
+            "tag": "Energy",
+            "verified": false
+          }
+        },
+        "story7": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "My Puffy Face",
+            "text": "It wasn't even the number on the scale that bothered me the most. My face looked so different in pictures, especially around my eyes and cheeks. I'd look at pictures from a couple of years ago and wonder how much had changed in such a short time.",
+            "name": "Laura S.",
+            "tag": "Hair & skin",
+            "verified": false
+          }
+        },
+        "story8": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "Skeptical At First",
+            "text": "I've spent an embarrassing amount of money on thyroid supplements over the years. Selenium, vitamins, different herbal blends. When I started researching Peak Form, I wanted to know exactly what was in it because I wasn't interested in buying another bottle just for the sake of it.",
+            "name": "Christine W.",
+            "tag": "Whole body",
+            "verified": false
+          }
+        },
+        "story9": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "More Than Weight",
+            "text": "People think thyroid problems just mean you're tired and gain a little weight. For me it was forgetting words in the middle of conversations, aching joints, feeling cold all the time and struggling to get through a normal day. The weight was only one part of it.",
+            "name": "Heather L.",
+            "tag": "Focus & mood",
+            "verified": false
+          }
+        },
+        "story10": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "My Husband Understood",
+            "text": "My husband has been incredibly patient through all of this. Some nights he'd come home from work and make dinner, do the laundry and get the kids ready for bed because I was completely drained. I appreciated him so much but hated feeling like I couldn't contribute the way I used to.",
+            "name": "Jessica P.",
+            "tag": "Energy",
+            "verified": false
+          }
+        },
         "b1": {
           "type": "photo",
           "settings": {
@@ -848,116 +958,6 @@
             "asset": "pf-bs-hold-6.webp",
             "alt": "Woman holding Peak Form Black Seed"
           }
-        },
-        "story1": {
-          "type": "review",
-          "settings": {
-            "stars": 0,
-            "title": "My Labs Were Normal",
-            "text": "I've been on levothyroxine for years and every time I go back to my doctor I'm told my numbers look good. Meanwhile I'm gaining weight, losing hair and barely making it through the workday without wanting a nap. I started looking into thyroid support because I couldn't understand how everything could supposedly be fine when I felt so awful.",
-            "name": "Jennifer M.",
-            "verified": false,
-            "tag": "Whole body"
-          }
-        },
-        "story2": {
-          "type": "review",
-          "settings": {
-            "stars": 0,
-            "title": "Nothing Fit Anymore",
-            "text": "I used to lift weights five days a week and never really struggled with my weight. Then my thyroid issues started and suddenly none of my clothes fit. I was still eating the same and going to the gym. I couldn't understand what had changed.",
-            "name": "Stephanie R.",
-            "verified": false,
-            "tag": "Weight"
-          }
-        },
-        "story3": {
-          "type": "review",
-          "settings": {
-            "stars": 0,
-            "title": "Tired Of Dieting",
-            "text": "I've done keto, gluten free, intermittent fasting, you name it. My husband would eat whatever he wanted and somehow maintain his weight while I was constantly worrying about mine. I was exhausted from having to think about food all the time.",
-            "name": "Melissa T.",
-            "verified": false,
-            "tag": "Weight"
-          }
-        },
-        "story4": {
-          "type": "review",
-          "settings": {
-            "stars": 0,
-            "title": "I Missed Myself",
-            "text": "The weight gain was one thing but losing my hair on top of it was really hard. I didn't feel like the same woman anymore. Getting ready in the morning used to be something I enjoyed and eventually it became something I dreaded.",
-            "name": "Amanda K.",
-            "verified": false,
-            "tag": "Hair & skin"
-          }
-        },
-        "story5": {
-          "type": "review",
-          "settings": {
-            "stars": 0,
-            "title": "Nobody Was Listening",
-            "text": "I actually brought my food diary to my doctor's appointment because I was tired of being told to eat less. I'd been tracking everything for months. I left that appointment feeling more discouraged than when I walked in.",
-            "name": "Rachel B.",
-            "verified": false,
-            "tag": "Weight"
-          }
-        },
-        "story6": {
-          "type": "review",
-          "settings": {
-            "stars": 0,
-            "title": "Exhausted By Lunch",
-            "text": "I'd get a full night's sleep and still wake up feeling like I'd barely slept. By lunchtime at work I was struggling to concentrate and when I got home I had absolutely nothing left for my family. I just wanted enough energy to have a normal day.",
-            "name": "Michelle D.",
-            "verified": false,
-            "tag": "Energy"
-          }
-        },
-        "story7": {
-          "type": "review",
-          "settings": {
-            "stars": 0,
-            "title": "My Puffy Face",
-            "text": "It wasn't even the number on the scale that bothered me the most. My face looked so different in pictures, especially around my eyes and cheeks. I'd look at pictures from a couple of years ago and wonder how much had changed in such a short time.",
-            "name": "Laura S.",
-            "verified": false,
-            "tag": "Hair & skin"
-          }
-        },
-        "story8": {
-          "type": "review",
-          "settings": {
-            "stars": 0,
-            "title": "Skeptical At First",
-            "text": "I've spent an embarrassing amount of money on thyroid supplements over the years. Selenium, vitamins, different herbal blends. When I started researching Peak Form, I wanted to know exactly what was in it because I wasn't interested in buying another bottle just for the sake of it.",
-            "name": "Christine W.",
-            "verified": false,
-            "tag": "Whole body"
-          }
-        },
-        "story9": {
-          "type": "review",
-          "settings": {
-            "stars": 0,
-            "title": "More Than Weight",
-            "text": "People think thyroid problems just mean you're tired and gain a little weight. For me it was forgetting words in the middle of conversations, aching joints, feeling cold all the time and struggling to get through a normal day. The weight was only one part of it.",
-            "name": "Heather L.",
-            "verified": false,
-            "tag": "Focus & mood"
-          }
-        },
-        "story10": {
-          "type": "review",
-          "settings": {
-            "stars": 0,
-            "title": "My Husband Understood",
-            "text": "My husband has been incredibly patient through all of this. Some nights he'd come home from work and make dinner, do the laundry and get the kids ready for bed because I was completely drained. I appreciated him so much but hated feeling like I couldn't contribute the way I used to.",
-            "name": "Jessica P.",
-            "verified": false,
-            "tag": "Energy"
-          }
         }
       },
       "block_order": [
@@ -984,6 +984,8 @@
       ],
       "settings": {
         "bg": "cream",
+        "rating_text": "",
+        "rating_stars": 5,
         "eyebrow": "In their own words",
         "heading": "You're not the only one who feels this way",
         "lead": "",
@@ -1148,55 +1150,55 @@
         "b7": {
           "type": "tile",
           "settings": {
+            "asset": "pf-bs-hold-1.webp",
             "icon": "shield",
             "title": "60-day guarantee",
-            "text": "A full refund within 60 days. Just email us.",
-            "asset": "pf-bs-hold-1.webp"
+            "text": "A full refund within 60 days. Just email us."
           }
         },
         "b8": {
           "type": "tile",
           "settings": {
+            "asset": "pf-bs-ph-flower.webp",
             "icon": "leaf",
             "title": "Ethiopian black seed",
-            "text": "Nigella sativa from Ethiopia, standardized to 5% thymoquinone.",
-            "asset": "pf-bs-ph-flower.webp"
+            "text": "Nigella sativa from Ethiopia, standardized to 5% thymoquinone."
           }
         },
         "b9": {
           "type": "tile",
           "settings": {
+            "asset": "pf-bs-ph-bowl.webp",
             "icon": "list",
             "title": "Every dose on the label",
-            "text": "No proprietary blends. You see exactly what you take.",
-            "asset": "pf-bs-ph-bowl.webp"
+            "text": "No proprietary blends. You see exactly what you take."
           }
         },
         "b10": {
           "type": "tile",
           "settings": {
+            "asset": "pf-bs-ing-seed.webp",
             "icon": "drop",
             "title": "Iodine-free",
-            "text": "No iodine, no kelp and no ashwagandha.",
-            "asset": "pf-bs-ing-seed.webp"
+            "text": "No iodine, no kelp and no ashwagandha."
           }
         },
         "b11": {
           "type": "tile",
           "settings": {
+            "asset": "pf-bs-ph-palm.webp",
             "icon": "capsule",
             "title": "Simple daily ritual",
-            "text": "2 capsules a day. 60 capsules per bottle.",
-            "asset": "pf-bs-ph-palm.webp"
+            "text": "2 capsules a day. 60 capsules per bottle."
           }
         },
         "b12": {
           "type": "tile",
           "settings": {
+            "asset": "pf-bs-ph-ship.webp",
             "icon": "calendar",
             "title": "Skip or cancel anytime",
-            "text": "Subscriptions ship on your schedule. No contracts.",
-            "asset": "pf-bs-ph-ship.webp"
+            "text": "Subscriptions ship on your schedule. No contracts."
           }
         }
       },
