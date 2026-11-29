@@ -14,16 +14,20 @@
       {%- if s.lead != blank -%}<p class="pfb-lead">{{ s.lead }}</p>{%- endif -%}
     </div>
     {%- if revs.size > 0 -%}
-      <div class="pfb-revs">
+      {%- assign show_n = s.show_count | default: 4 -%}
+      <div class="pfb-revs{% if revs.size > show_n %} is-collapsed{% endif %}" data-pfb-revs>
         {%- for b in revs -%}
-          <div class="pfb-rev" {{ b.shopify_attributes }}>
-            <span class="pfb-stars">{% for i in (1..b.settings.stars) %}{% render 'pf-bs-icon', name: 'star' %}{% endfor %}</span>
+          <div class="pfb-rev{% if forloop.index > show_n %} pfb-rev--more{% endif %}" {{ b.shopify_attributes }}>
+            {%- if b.settings.stars > 0 -%}<span class="pfb-stars">{% for i in (1..b.settings.stars) %}{% render 'pf-bs-icon', name: 'star' %}{% endfor %}</span>{%- endif -%}
             {%- if b.settings.title != blank -%}<h3>{{ b.settings.title }}</h3>{%- endif -%}
             <p>{{ b.settings.text }}</p>
             <span class="pfb-rev__who">{{ b.settings.name }}{% if b.settings.verified %} {% render 'pf-bs-icon', name: 'check-circle' %} Verified buyer{% endif %}</span>
           </div>
         {%- endfor -%}
       </div>
+      {%- if revs.size > show_n -%}
+        <button type="button" class="pfb-more" data-pfb-more aria-expanded="false" data-less="{{ s.less_label | escape }}">{{ s.more_label }}</button>
+      {%- endif -%}
     {%- elsif request.design_mode -%}
       <p class="pfb-ph">Only you can see this. Add real customer reviews (with their permission) as "Review" blocks and the review grid appears here.</p>
     {%- endif -%}
@@ -52,7 +56,10 @@
     { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
     { "type": "text", "id": "heading", "label": "Heading", "default": "Part of their daily ritual" },
     { "type": "textarea", "id": "lead", "label": "Lead" },
-    { "type": "range", "id": "speed", "label": "Carousel speed (seconds per loop)", "min": 20, "max": 120, "step": 5, "default": 60 }
+    { "type": "range", "id": "speed", "label": "Carousel speed (seconds per loop)", "min": 20, "max": 120, "step": 5, "default": 60 },
+    { "type": "range", "id": "show_count", "label": "Reviews shown before the button", "min": 2, "max": 10, "step": 1, "default": 4 },
+    { "type": "text", "id": "more_label", "label": "Show more button", "default": "Read more stories" },
+    { "type": "text", "id": "less_label", "label": "Show less button", "default": "Show fewer" }
   ],
   "blocks": [
     { "type": "photo", "name": "Carousel photo", "settings": [
@@ -61,7 +68,7 @@
     ] },
     { "type": "review", "name": "Review", "settings": [
       { "type": "paragraph", "content": "Real customer reviews only, with their permission." },
-      { "type": "range", "id": "stars", "label": "Stars", "min": 1, "max": 5, "step": 1, "default": 5 },
+      { "type": "range", "id": "stars", "label": "Stars (0 hides them)", "min": 0, "max": 5, "step": 1, "default": 5 },
       { "type": "text", "id": "title", "label": "Title" },
       { "type": "textarea", "id": "text", "label": "Review" },
       { "type": "text", "id": "name", "label": "Name" },

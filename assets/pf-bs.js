@@ -60,6 +60,16 @@
     qa('[data-pfb-pills],[data-pfb-reveal]', root).forEach(function (el) { if (io) io.observe(el); else el.classList.add('is-in', 'is-good'); });
     qa('[data-pfb-deliv]', root).forEach(initDeliv);
     qa('[data-pfb-timer]', root).forEach(initTimer);
+    qa('[data-pfb-more]', root).forEach(function (btn) {
+      if (btn.__pfb) return; btn.__pfb = true;
+      var grid = btn.previousElementSibling, more = btn.textContent;
+      btn.addEventListener('click', function () {
+        var open = grid.classList.toggle('is-collapsed') === false;
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.textContent = open ? (btn.getAttribute('data-less') || more) : more;
+        if (!open) grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { init(); });
   else init();
