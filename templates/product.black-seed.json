@@ -984,10 +984,10 @@
       ],
       "settings": {
         "bg": "cream",
-        "rating_text": "",
+        "rating_text": "Rated 4.8/5.0 | 'Excellent'",
         "rating_stars": 5,
-        "eyebrow": "In their own words",
-        "heading": "You're not the only one who feels this way",
+        "eyebrow": "",
+        "heading": "200,000+ Customers. They found what they were looking for",
         "lead": "",
         "speed": 60,
         "show_count": 4,
