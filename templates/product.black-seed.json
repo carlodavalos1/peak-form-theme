@@ -79,7 +79,7 @@
             "badge": "",
             "badge_dark": false,
             "refill_text": "Refills every 30 days. Skip or cancel anytime.",
-            "asset": "pf-bs-pouch.webp",
+            "asset": "pf-bs-pouch-cut.webp",
             "selected": false
           }
         },
@@ -93,7 +93,7 @@
             "badge": "Most popular",
             "badge_dark": false,
             "refill_text": "Refills every 60 days. Skip or cancel anytime.",
-            "asset": "pf-bs-pouch.webp",
+            "asset": "pf-bs-pouch-cut.webp",
             "selected": true
           }
         },
@@ -107,7 +107,7 @@
             "badge": "Best value",
             "badge_dark": true,
             "refill_text": "Refills every 90 days. Skip or cancel anytime.",
-            "asset": "pf-bs-pouch.webp",
+            "asset": "pf-bs-pouch-cut.webp",
             "selected": false
           }
         },
@@ -593,9 +593,9 @@
         "b5": {
           "type": "card",
           "settings": {
-            "asset": "pf-bs-tried-coffee.webp",
-            "title": "More coffee",
-            "text": "Borrowed energy that crashes by 3pm."
+            "asset": "pf-bs-tried-oil.webp",
+            "title": "Black seed oil",
+            "text": "Oily spoonfuls with no stated thymoquinone, so you never know your dose."
           }
         },
         "b6": {
@@ -722,7 +722,7 @@
         "bg": "white",
         "eyebrow": "What to expect",
         "heading": "An honest timeline",
-        "lead": "Nutrients like selenium and NAC work over weeks, not hours. Here's how the ritual goes.*",
+        "lead": "Your metabolism runs on this system, so support builds over weeks, not hours. Here's how the ritual goes.*",
         "footnote": "Everyone is different. This shows how the ritual works, not a promised result."
       },
       "blocks": {
@@ -748,8 +748,8 @@
           "type": "milestone",
           "settings": {
             "when": "Weeks 4 to 8",
-            "title": "Check in with yourself",
-            "text": "Keep a simple note of your energy, focus and mood so you can see the trend.",
+            "title": "Metabolism support",
+            "text": "Cayenne and selenium support a healthy metabolism and weight management.* Track your energy and the scale trend, not day-to-day swings.",
             "highlight": false
           }
         },
@@ -774,9 +774,95 @@
       "type": "pf-bs-reviews",
       "settings": {
         "bg": "cream",
-        "heading": "What customers say",
-        "lead": ""
-      }
+        "eyebrow": "Two capsules, every morning",
+        "heading": "Part of their daily ritual",
+        "lead": "",
+        "speed": 60
+      },
+      "blocks": {
+        "b1": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-bs-hold-1.webp",
+            "alt": "Woman holding Peak Form Black Seed"
+          }
+        },
+        "b2": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-bs-hold-m1.webp",
+            "alt": "Man holding Peak Form Black Seed"
+          }
+        },
+        "b3": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-bs-hold-2.webp",
+            "alt": "Woman holding Peak Form Black Seed"
+          }
+        },
+        "b4": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-bs-hold-m2.webp",
+            "alt": "Man holding Peak Form Black Seed"
+          }
+        },
+        "b5": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-bs-hold-3.webp",
+            "alt": "Woman holding Peak Form Black Seed"
+          }
+        },
+        "b6": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-bs-hold-m3.webp",
+            "alt": "Man holding Peak Form Black Seed"
+          }
+        },
+        "b7": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-bs-hold-4.webp",
+            "alt": "Woman holding Peak Form Black Seed"
+          }
+        },
+        "b8": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-bs-hold-m4.webp",
+            "alt": "Man holding Peak Form Black Seed"
+          }
+        },
+        "b9": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-bs-hold-5.webp",
+            "alt": "Woman holding Peak Form Black Seed"
+          }
+        },
+        "b10": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-bs-hold-6.webp",
+            "alt": "Woman holding Peak Form Black Seed"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "b9",
+        "b10"
+      ]
     },
     "compare": {
       "type": "pf-bs-compare",
@@ -883,65 +969,6 @@
         "b8"
       ]
     },
-    "research": {
-      "type": "pf-bs-research",
-      "settings": {
-        "bg": "white",
-        "eyebrow": "Built on published research",
-        "heading": "We show our work",
-        "text": "<p>Every ingredient is here for a reason you can look up. No proprietary blends, no hidden doses and no promises we can't back.</p><p>Bring this list to your doctor if you want a second opinion.</p>",
-        "card_heading": "The research behind the formula"
-      },
-      "blocks": {
-        "b1": {
-          "type": "cite",
-          "settings": {
-            "title": "Thymoquinone as an antioxidant",
-            "finding": "Reviews thymoquinone, black seed's main active compound, and its antioxidant activity.",
-            "source": "Darakhshan et al., Pharmacological Research, 2015"
-          }
-        },
-        "b2": {
-          "type": "cite",
-          "settings": {
-            "title": "NAC and glutathione",
-            "finding": "NAC supplies cysteine, the limiting building block of glutathione.",
-            "source": "Rushworth & Megson, Pharmacology & Therapeutics, 2014"
-          }
-        },
-        "b3": {
-          "type": "cite",
-          "settings": {
-            "title": "Selenium and the thyroid",
-            "finding": "Selenium enzymes activate thyroid hormone and protect the gland from hydrogen peroxide.",
-            "source": "Ventura, Melo & Carrilho, Int J Endocrinology, 2017"
-          }
-        },
-        "b4": {
-          "type": "cite",
-          "settings": {
-            "title": "Where T3 is made",
-            "finding": "Most active T3 is made outside the thyroid by deiodinase enzymes.",
-            "source": "Bianco et al., Endocrine Reviews, 2002"
-          }
-        },
-        "b5": {
-          "type": "cite",
-          "settings": {
-            "title": "Capsaicin and energy use",
-            "finding": "Meta-analysis: capsaicinoids modestly raise energy expenditure.",
-            "source": "Ludy, Moore & Mattes, Chemical Senses, 2012"
-          }
-        }
-      },
-      "block_order": [
-        "b1",
-        "b2",
-        "b3",
-        "b4",
-        "b5"
-      ]
-    },
     "main_bottom": {
       "type": "pf-bs-buybox",
       "settings": {
@@ -980,7 +1007,7 @@
             "badge": "",
             "badge_dark": false,
             "refill_text": "Refills every 30 days. Skip or cancel anytime.",
-            "asset": "pf-bs-pouch.webp",
+            "asset": "pf-bs-pouch-cut.webp",
             "selected": false
           }
         },
@@ -994,7 +1021,7 @@
             "badge": "Most popular",
             "badge_dark": false,
             "refill_text": "Refills every 60 days. Skip or cancel anytime.",
-            "asset": "pf-bs-pouch.webp",
+            "asset": "pf-bs-pouch-cut.webp",
             "selected": true
           }
         },
@@ -1008,7 +1035,7 @@
             "badge": "Best value",
             "badge_dark": true,
             "refill_text": "Refills every 90 days. Skip or cancel anytime.",
-            "asset": "pf-bs-pouch.webp",
+            "asset": "pf-bs-pouch-cut.webp",
             "selected": false
           }
         }
@@ -1032,6 +1059,48 @@
       },
       "blocks": {
         "b1": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-bs-hold-1.webp",
+            "alt": "Woman holding Peak Form Black Seed"
+          }
+        },
+        "b2": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-bs-hold-2.webp",
+            "alt": "Woman holding Peak Form Black Seed"
+          }
+        },
+        "b3": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-bs-hold-3.webp",
+            "alt": "Woman holding Peak Form Black Seed"
+          }
+        },
+        "b4": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-bs-hold-4.webp",
+            "alt": "Woman holding Peak Form Black Seed"
+          }
+        },
+        "b5": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-bs-hold-5.webp",
+            "alt": "Woman holding Peak Form Black Seed"
+          }
+        },
+        "b6": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-bs-hold-6.webp",
+            "alt": "Woman holding Peak Form Black Seed"
+          }
+        },
+        "b7": {
           "type": "tile",
           "settings": {
             "icon": "shield",
@@ -1039,7 +1108,7 @@
             "text": "A full refund within 60 days. Just email us."
           }
         },
-        "b2": {
+        "b8": {
           "type": "tile",
           "settings": {
             "icon": "leaf",
@@ -1047,7 +1116,7 @@
             "text": "Nigella sativa from Ethiopia, standardized to 5% thymoquinone."
           }
         },
-        "b3": {
+        "b9": {
           "type": "tile",
           "settings": {
             "icon": "list",
@@ -1055,7 +1124,7 @@
             "text": "No proprietary blends. You see exactly what you take."
           }
         },
-        "b4": {
+        "b10": {
           "type": "tile",
           "settings": {
             "icon": "drop",
@@ -1063,7 +1132,7 @@
             "text": "No iodine, no kelp and no ashwagandha."
           }
         },
-        "b5": {
+        "b11": {
           "type": "tile",
           "settings": {
             "icon": "capsule",
@@ -1071,7 +1140,7 @@
             "text": "2 capsules a day. 60 capsules per bottle."
           }
         },
-        "b6": {
+        "b12": {
           "type": "tile",
           "settings": {
             "icon": "calendar",
@@ -1086,7 +1155,13 @@
         "b3",
         "b4",
         "b5",
-        "b6"
+        "b6",
+        "b7",
+        "b8",
+        "b9",
+        "b10",
+        "b11",
+        "b12"
       ]
     },
     "faq": {
@@ -1215,7 +1290,6 @@
     "timeline",
     "reviews",
     "compare",
-    "research",
     "main_bottom",
     "guarantee",
     "faq",

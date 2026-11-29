@@ -176,7 +176,7 @@
             <label class="pfm-tier{% if on %} is-on{% endif %}" data-qty="1" data-off="0" data-variant="{{ tvar.id }}" data-bottles="{{ b.settings.bottles }}"{% if b.settings.refill_text != blank %} data-refill="{{ b.settings.refill_text | escape }}"{% endif %}{% if b.settings.compare_price != blank %} data-compare="{{ b.settings.compare_price | times: 100 | round }}"{% endif %} {{ b.shopify_attributes }}>
               <input type="radio" name="pfb-tier-{{ section.id }}" value="{{ b.settings.bottles }}"{% if on %} checked{% endif %}>
               <span class="pfb-radio"></span>
-              <img class="pfb-tier__img" src="{{ b.settings.asset | default: 'pf-bs-pouch.webp' | asset_url }}" alt="" loading="lazy" width="58" height="58">
+              <img class="pfb-tier__img" src="{{ b.settings.asset | default: 'pf-bs-pouch-cut.webp' | asset_url }}" alt="" loading="lazy" width="58" height="58">
               <span class="pfb-tier__txt">
                 <span class="pfb-tier__name">{{ b.settings.name }}</span>
                 {%- if b.settings.sub != blank -%}<span class="pfb-tier__per">{{ b.settings.sub }}</span>{%- endif -%}
@@ -271,7 +271,7 @@
   {%- if s.show_sticky -%}
     <div class="pfm-sticky">
       <div class="pfm-sticky__in">
-        <img src="{{ 'pf-bs-pouch.webp' | asset_url }}" alt="" width="48" height="48" loading="lazy">
+        <img src="{{ 'pf-bs-pouch-cut.webp' | asset_url }}" alt="" width="48" height="48" loading="lazy">
         <div class="pfm-sticky__name"><strong>{{ s.sticky_title | default: s.title | default: product.title }}</strong><span data-pfm-now>{{ now | money }}</span></div>
         <button type="button" class="pfm-atc" data-pfm-atc data-label="{{ s.atc_label | escape }}" data-soldout="{{ s.soldout_label | escape }}"{% unless cv.available %} disabled{% endunless %}>
           <span class="pfm-atc__label">{% if cv.available %}{{ s.atc_label }}{% else %}{{ s.soldout_label }}{% endif %}</span>
@@ -332,7 +332,7 @@
       { "type": "text", "id": "badge", "label": "Badge" },
       { "type": "checkbox", "id": "badge_dark", "label": "Dark badge", "default": false },
       { "type": "text", "id": "refill_text", "label": "Refill line for this bundle" },
-      { "type": "text", "id": "asset", "label": "Image (theme asset)", "default": "pf-bs-pouch.webp" },
+      { "type": "text", "id": "asset", "label": "Image (theme asset)", "default": "pf-bs-pouch-cut.webp" },
       { "type": "checkbox", "id": "selected", "label": "Selected by default", "default": false }
     ] },
     { "type": "gift", "name": "Gift", "settings": [
