@@ -219,6 +219,8 @@
         var was = Math.max((data.unit || v.price) * bottles * q, (v.compare_at_price || 0) * q);
         var cmp = parseInt(el.getAttribute('data-compare'), 10);
         if (cmp > 0) was = cmp * q;
+        var ct = parseInt(el.getAttribute('data-cart'), 10);
+        if (ct > 0) { subp = ct; return { now: ct, one: one, sub: ct, was: was, v: v, plan: tp ? parseInt(tp, 10) : (v.plan || null) }; }
         return { now: useSub && subp != null ? subp : one, one: one, sub: subp, was: was, v: v, plan: tp ? parseInt(tp, 10) : (v.plan || null) };
       }
       var off = parseFloat(el.getAttribute('data-off')) || 0;
