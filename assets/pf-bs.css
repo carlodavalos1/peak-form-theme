@@ -495,3 +495,7 @@ html body .pfb .pfb-promo h3, html body .pfb.pfb-band--dark h2, html body .pfb.p
   .pfb-ttile__img { width: 52px; height: 52px; flex-basis: 52px; }
   .pfb-zone__img { width: 32px; height: 32px; flex-basis: 32px; }
 }
+.pfb-revs.is-collapsed .pfb-rev--more { display: none; }
+.pfb .pfb-more { margin: 8px auto 0; display: inline-flex; align-items: center; justify-content: center; height: 52px; padding: 0 32px; border-radius: 10px; border: 1.5px solid var(--bs-ink); background: transparent; color: var(--bs-ink); font: 600 17px/1 'Nunito', sans-serif; cursor: pointer; transition: background .2s, color .2s; }
+.pfb .pfb-more:hover { background: var(--bs-ink); color: #fff; }
+.pfb-rev h3 { font-weight: 500; }
