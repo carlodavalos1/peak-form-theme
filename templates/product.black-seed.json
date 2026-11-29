@@ -72,7 +72,7 @@
             "badge_2": "",
             "selected": true,
             "plan_match": "2 month",
-            "cart_price": "64.99"
+            "cart_price": ""
           }
         },
         "tier3": {
@@ -92,7 +92,7 @@
             "badge_2": "",
             "selected": false,
             "plan_match": "3 month",
-            "cart_price": "89.99"
+            "cart_price": ""
           }
         },
         "acc1": {
