@@ -513,3 +513,5 @@ html body .pfb .pfb-rev h3 { font-family: inherit !important; font-weight: 700; 
   .pfb-chips { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; scrollbar-width: none; padding-bottom: 2px; }
   .pfb .pfb-chip { flex: 0 0 auto; height: 42px; font-size: 15px; }
 }
+.pfb-hrate { display: inline-flex; align-items: center; gap: 10px; font-size: 16px; color: var(--bs-body); }
+.pfb-hrate .pfb-stars svg { width: 20px; height: 20px; }
