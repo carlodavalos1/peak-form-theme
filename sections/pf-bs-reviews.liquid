@@ -9,19 +9,38 @@
 <div class="pfb pfb-band pfb-band--{{ s.bg }}">
   <div class="pfb-in">
     <div class="pfb-head">
+      {%- if s.rating_text != blank -%}<div class="pfb-hrate">{%- if s.rating_stars > 0 -%}<span class="pfb-stars">{% for i in (1..s.rating_stars) %}{% render 'pf-bs-icon', name: 'star' %}{% endfor %}</span>{%- endif -%}<span>{{ s.rating_text }}</span></div>{%- endif -%}
       {%- if s.eyebrow != blank -%}<span class="pfb-eyebrow">{{ s.eyebrow }}</span>{%- endif -%}
       <h2 class="pfb-h2">{{ s.heading }}</h2>
       {%- if s.lead != blank -%}<p class="pfb-lead">{{ s.lead }}</p>{%- endif -%}
     </div>
     {%- if revs.size > 0 -%}
       {%- assign show_n = s.show_count | default: 4 -%}
+      {%- assign chip_lines = s.chips | newline_to_br | split: '<br />' -%}
+      {%- if s.chips != blank -%}
+        <div class="pfb-chips" role="tablist" data-pfb-chips>
+          <button type="button" class="pfb-chip is-on" data-pfb-chip="all">{{ s.all_label | default: 'All' }}</button>
+          {%- for line in chip_lines -%}
+            {%- assign parts = line | strip | split: '|' -%}
+            {%- if parts[0] != blank -%}
+              <button type="button" class="pfb-chip" data-pfb-chip="{{ parts[0] | strip | handle }}">{%- if parts[1] != blank -%}<img src="{{ parts[1] | strip | asset_url }}" alt="" width="56" height="56" loading="lazy">{%- endif -%}{{ parts[0] | strip }}</button>
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
       <div class="pfb-revs{% if revs.size > show_n %} is-collapsed{% endif %}" data-pfb-revs>
         {%- for b in revs -%}
-          <div class="pfb-rev{% if forloop.index > show_n %} pfb-rev--more{% endif %}" {{ b.shopify_attributes }}>
-            {%- if b.settings.stars > 0 -%}<span class="pfb-stars">{% for i in (1..b.settings.stars) %}{% render 'pf-bs-icon', name: 'star' %}{% endfor %}</span>{%- endif -%}
+          <div class="pfb-rev{% if forloop.index > show_n %} pfb-rev--more{% endif %}" data-tag="{{ b.settings.tag | handle }}" {{ b.shopify_attributes }}>
+            {%- if b.settings.stars > 0 or b.settings.tag != blank -%}
+              <div class="pfb-rev__top">
+                {%- if b.settings.stars > 0 -%}<span class="pfb-stars">{% for i in (1..b.settings.stars) %}{% render 'pf-bs-icon', name: 'star' %}{% endfor %}</span>{%- endif -%}
+                {%- if b.settings.tag != blank -%}<span class="pfb-rev__tag">{{ b.settings.tag }}</span>{%- endif -%}
+              </div>
+            {%- endif -%}
             {%- if b.settings.title != blank -%}<h3>{{ b.settings.title }}</h3>{%- endif -%}
             <p>{{ b.settings.text }}</p>
-            <span class="pfb-rev__who">{{ b.settings.name }}{% if b.settings.verified %} {% render 'pf-bs-icon', name: 'check-circle' %} Verified buyer{% endif %}</span>
+            {%- assign words = b.settings.name | split: ' ' -%}
+            <span class="pfb-rev__who"><span class="pfb-rev__ini">{%- for w in words limit: 2 -%}{{ w | slice: 0 | upcase }}{%- endfor -%}</span>{{ b.settings.name }}{% if b.settings.verified %} {% render 'pf-bs-icon', name: 'check-circle' %} Verified buyer{% endif %}</span>
           </div>
         {%- endfor -%}
       </div>
@@ -53,13 +72,17 @@
   "class": "pf-bs-section",
   "settings": [
     { "type": "select", "id": "bg", "label": "Background", "default": "cream", "options": [ { "value": "cream", "label": "Cream" }, { "value": "soft", "label": "Soft" }, { "value": "white", "label": "White" } ] },
+    { "type": "text", "id": "rating_text", "label": "Rating line", "info": "Shows above the eyebrow with stars, e.g. your real average and review count. Hidden while empty." },
+    { "type": "range", "id": "rating_stars", "label": "Rating line stars", "min": 0, "max": 5, "step": 1, "default": 5 },
     { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
     { "type": "text", "id": "heading", "label": "Heading", "default": "Part of their daily ritual" },
     { "type": "textarea", "id": "lead", "label": "Lead" },
     { "type": "range", "id": "speed", "label": "Carousel speed (seconds per loop)", "min": 20, "max": 120, "step": 5, "default": 60 },
     { "type": "range", "id": "show_count", "label": "Reviews shown before the button", "min": 2, "max": 10, "step": 1, "default": 4 },
     { "type": "text", "id": "more_label", "label": "Show more button", "default": "Read more stories" },
-    { "type": "text", "id": "less_label", "label": "Show less button", "default": "Show fewer" }
+    { "type": "text", "id": "less_label", "label": "Show less button", "default": "Show fewer" },
+    { "type": "textarea", "id": "chips", "label": "Filter chips", "info": "One per line: Label|theme asset image (optional). A review shows under a chip when its Tag matches the label." },
+    { "type": "text", "id": "all_label", "label": "All chip label", "default": "All" }
   ],
   "blocks": [
     { "type": "photo", "name": "Carousel photo", "settings": [
@@ -72,6 +95,7 @@
       { "type": "text", "id": "title", "label": "Title" },
       { "type": "textarea", "id": "text", "label": "Review" },
       { "type": "text", "id": "name", "label": "Name" },
+      { "type": "text", "id": "tag", "label": "Tag (matches a filter chip)" },
       { "type": "checkbox", "id": "verified", "label": "Verified buyer", "default": true }
     ] }
   ],
