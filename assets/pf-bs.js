@@ -60,6 +60,21 @@
     qa('[data-pfb-pills],[data-pfb-reveal]', root).forEach(function (el) { if (io) io.observe(el); else el.classList.add('is-in', 'is-good'); });
     qa('[data-pfb-deliv]', root).forEach(initDeliv);
     qa('[data-pfb-timer]', root).forEach(initTimer);
+    qa('[data-pfb-chips]', root).forEach(function (bar) {
+      if (bar.__pfb) return; bar.__pfb = true;
+      var grid = bar.nextElementSibling, more = grid.nextElementSibling;
+      if (more && !more.hasAttribute('data-pfb-more')) more = null;
+      var collapsed = grid.classList.contains('is-collapsed');
+      qa('[data-pfb-chip]', bar).forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var key = chip.getAttribute('data-pfb-chip');
+          qa('[data-pfb-chip]', bar).forEach(function (c) { c.classList.toggle('is-on', c === chip); });
+          qa('.pfb-rev', grid).forEach(function (r) { r.classList.toggle('is-out', key !== 'all' && r.getAttribute('data-tag') !== key); });
+          if (key === 'all') { if (collapsed && more && more.getAttribute('aria-expanded') !== 'true') grid.classList.add('is-collapsed'); if (more) more.hidden = false; }
+          else { grid.classList.remove('is-collapsed'); if (more) more.hidden = true; }
+        });
+      });
+    });
     qa('[data-pfb-more]', root).forEach(function (btn) {
       if (btn.__pfb) return; btn.__pfb = true;
       var grid = btn.previousElementSibling, more = btn.textContent;
