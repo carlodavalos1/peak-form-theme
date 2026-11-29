@@ -130,10 +130,12 @@
                     | times: item.quantity
                   %}
                 {% else %}
+                  {%- assign line_was = item.variant.price | times: item.quantity -%}
+                  {%- if item.original_line_price > line_was -%}{%- assign line_was = item.original_line_price -%}{%- endif -%}
                   <div class="gb-price-drawer">
-                    {% if item.original_price != item.final_line_price %}
+                    {% if line_was > item.final_line_price %}
                       <s class="cart-item__old-price product-option">
-                        {{- item.original_price | money -}}
+                        {{- line_was | money -}}
                       </s>
                       <strong class="cart-item__final-price product-option">
                         {% if item.final_line_price == 0 %}
@@ -143,10 +145,10 @@
                         {% endif %}
                       </strong>
                     {% else %}
-                      {{ item.original_price | money }}
+                      {{ item.final_line_price | money }}
                     {% endif %}
                   </div>
-                  {% assign total_saving = item.original_price | minus: item.final_price | times: item.quantity %}
+                  {% assign total_saving = line_was | minus: item.final_line_price %}
                 {% endif %}
                 {% if total_saving != 0 %}
                   <div class="gb-price-drawer-saving">
