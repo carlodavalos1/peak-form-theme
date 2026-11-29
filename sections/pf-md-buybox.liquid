@@ -328,6 +328,19 @@
                     assign missing = true
                   endif
                 endif
+                assign tplan = ''
+                assign tplan_price = ''
+                if tv and b.settings.plan_match != blank
+                  assign pm = b.settings.plan_match | downcase
+                  for al in tv.selling_plan_allocations
+                    assign aln = al.selling_plan.name | downcase
+                    if aln contains pm
+                      assign tplan = al.selling_plan.id
+                      assign tplan_price = al.price
+                      break
+                    endif
+                  endfor
+                endif
                 if tv
                   assign tnow = tv.price | times: q
                   assign twas = unit_price | times: b.settings.bottles | times: q
@@ -352,11 +365,12 @@
                   assign tpct = twas | minus: tnow | times: 100 | divided_by: twas
                 endif
               -%}
+              {%- if b.settings.plan_match != blank and tplan == blank and request.design_mode -%}<div class="pfm-ph" {{ b.shopify_attributes }}>"{{ b.settings.name }}": no Loop plan containing "{{ b.settings.plan_match }}" is on variant {{ b.settings.variant_position }} yet, so it uses the variant's first plan.</div>{%- endif -%}
               {%- if missing -%}
                 {%- if request.design_mode -%}<div class="pfm-ph" {{ b.shopify_attributes }}>"{{ b.settings.name }}" is hidden: this product has no variant number {{ b.settings.variant_position }} yet. Create the bundle variants in Shopify (see the block's info text).</div>{%- endif -%}
                 {%- continue -%}
               {%- endif -%}
-              <label class="pfm-tier{% if on %} is-on{% endif %}" data-qty="{{ q }}" data-off="{{ b.settings.discount }}" data-variant="{{ tvid }}" data-bottles="{{ b.settings.bottles }}"{% if b.settings.refill_text != blank %} data-refill="{{ b.settings.refill_text | escape }}"{% endif %}{% if b.settings.compare_price != blank %} data-compare="{{ b.settings.compare_price | times: 100 | round }}"{% endif %} {{ b.shopify_attributes }}>
+              <label class="pfm-tier{% if on %} is-on{% endif %}" data-qty="{{ q }}" data-off="{{ b.settings.discount }}" data-variant="{{ tvid }}" data-bottles="{{ b.settings.bottles }}"{% if tplan != blank %} data-plan="{{ tplan }}" data-plan-price="{{ tplan_price }}"{% endif %}{% if b.settings.refill_text != blank %} data-refill="{{ b.settings.refill_text | escape }}"{% endif %}{% if b.settings.compare_price != blank %} data-compare="{{ b.settings.compare_price | times: 100 | round }}"{% endif %} {{ b.shopify_attributes }}>
                 <input type="radio" name="pfm-tier-{{ section.id }}" value="{{ q }}"{% if on %} checked{% endif %}>
                 {%- if b.settings.image != blank -%}
                   {{ b.settings.image | image_url: width: 160 | image_tag: class: 'pfm-tier__img', loading: 'lazy', alt: '' }}
@@ -541,6 +555,7 @@
         { "type": "number", "id": "bottles", "label": "Bottles in this bundle", "default": 1, "info": "Used for the crossed-out price: one-bottle price x bottles." },
         { "type": "text", "id": "compare_price", "label": "Crossed-out price override", "info": "e.g. 59.99. Leave empty to use one-bottle price x bottles (or the variant's compare-at price)." },
         { "type": "text", "id": "ship_text", "label": "Shipping text", "info": "e.g. FREE Shipping or + $4.95 Shipping. Set the matching shipping rates in Shopify." },
+        { "type": "text", "id": "plan_match", "label": "Loop plan for this bundle (name contains)", "info": "Optional. e.g. 2 month. Picks the Loop plan on this variant whose name contains this text, so one variant can have a different refill plan per quantity. Empty = the variant's first plan." },
         { "type": "text", "id": "refill_text", "label": "Refill line for this bundle", "info": "e.g. Refills Ship Every 3 Months. Replaces refill line 1 when this bundle is picked. Match the Loop plan interval on this variant." },
         { "type": "text", "id": "asset", "label": "Image (theme file name)", "info": "Used when no image is picked, e.g. pf-md-bundle-3.webp" },
         { "type": "text", "id": "badge_1", "label": "Badge 1" },
