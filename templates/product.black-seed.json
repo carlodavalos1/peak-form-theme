@@ -150,7 +150,7 @@
         "selected_bg": "#f3eadf",
         "gallery_assets": "pf-bs-gallery-1.webp, pf-bs-gallery-2.webp, pf-bs-gallery-3.webp, pf-bs-gallery-4.webp, pf-bs-gallery-5.webp, pf-bs-gallery-6.webp, pf-bs-gallery-7.webp, pf-bs-gallery-8.webp, pf-bs-gallery-9.webp, pf-bs-gallery-10.webp",
         "rating_text": "Rated 4.8/5.0 | 'Excellent'",
-        "title_override": "Ethiopian Black Seed",
+        "title_override": "PeakForm Ethiopian Black Seed Oil Complex",
         "subtitle": "<p>Four ingredients for your thyroid and metabolism, <strong>in just two capsules a day</strong>.*</p>",
         "show_stock": false,
         "batch_size": 500,
@@ -183,185 +183,6 @@
         "trust_overlay_b": "#3b2a20",
         "videos_heading": "What our customers are saying:",
         "show_sticky": true
-      }
-    },
-    "router": {
-      "type": "pf-bs-router",
-      "blocks": {
-        "b1": {
-          "type": "zone",
-          "settings": {
-            "key": "energy",
-            "label": "Energy",
-            "asset": "pf-bs-z-energy.webp",
-            "icon": "zap",
-            "panel_heading": "Running on empty",
-            "x": 55,
-            "y": 42,
-            "side": "right"
-          }
-        },
-        "b2": {
-          "type": "zone",
-          "settings": {
-            "key": "weight",
-            "label": "Weight",
-            "asset": "pf-bs-z-weight.webp",
-            "icon": "scale",
-            "panel_heading": "The scale won't move",
-            "x": 50,
-            "y": 59,
-            "side": "right"
-          }
-        },
-        "b3": {
-          "type": "zone",
-          "settings": {
-            "key": "mind",
-            "label": "Focus & mood",
-            "asset": "pf-bs-z-mind.webp",
-            "icon": "brain",
-            "panel_heading": "The fog that never lifts",
-            "x": 50,
-            "y": 12,
-            "side": "right"
-          }
-        },
-        "b4": {
-          "type": "zone",
-          "settings": {
-            "key": "temp",
-            "label": "Temperature",
-            "asset": "pf-bs-z-temp.webp",
-            "icon": "thermo",
-            "panel_heading": "Never the right temperature",
-            "x": 43,
-            "y": 85,
-            "side": "left"
-          }
-        },
-        "b5": {
-          "type": "zone",
-          "settings": {
-            "key": "hair",
-            "label": "Hair & skin",
-            "asset": "pf-bs-z-hair.webp",
-            "icon": "sparkle",
-            "panel_heading": "Changes you can see",
-            "x": 37,
-            "y": 24,
-            "side": "left"
-          }
-        },
-        "b6": {
-          "type": "symptom",
-          "settings": {
-            "zone": "energy",
-            "title": "Tired after a full night's sleep",
-            "quote": "So tired of being tired",
-            "text": "Your thyroid hormone (T3) helps set how fast your cells turn food into energy. When there's too little of it, or it isn't made well, deep tiredness is often the first thing women notice."
-          }
-        },
-        "b7": {
-          "type": "symptom",
-          "settings": {
-            "zone": "energy",
-            "title": "The afternoon crash",
-            "quote": "Huge energy dips",
-            "text": "Coffee gets you to noon, then the floor drops out. Borrowed energy can't fix a system that's running slow."
-          }
-        },
-        "b8": {
-          "type": "symptom",
-          "settings": {
-            "zone": "weight",
-            "title": "Eating less, still gaining",
-            "quote": "No changes in eating habits",
-            "text": "Thyroid hormone helps set your resting metabolism. When it runs low, the same meals can show up on the scale differently."
-          }
-        },
-        "b9": {
-          "type": "symptom",
-          "settings": {
-            "zone": "weight",
-            "title": "Doing everything right, losing nothing",
-            "quote": "Despite all my levels being normal... I cannot lose a single pound",
-            "text": "Calorie counting and cardio don't touch the system underneath, which is why so many women feel stuck."
-          }
-        },
-        "b10": {
-          "type": "symptom",
-          "settings": {
-            "zone": "mind",
-            "title": "Brain fog",
-            "quote": "Just another day with constant... brain fog",
-            "text": "Losing words, rereading the same line, forgetting why you walked into a room. Your brain is one of the biggest energy users in your body."
-          }
-        },
-        "b11": {
-          "type": "symptom",
-          "settings": {
-            "zone": "mind",
-            "title": "Low mood",
-            "quote": "I feel like crap again especially mentally",
-            "text": "Feeling flat or not like yourself is common when energy runs low, and it's real, not in your head."
-          }
-        },
-        "b12": {
-          "type": "symptom",
-          "settings": {
-            "zone": "temp",
-            "title": "Always cold, or suddenly flushed",
-            "quote": "Temperature issues",
-            "text": "Cold hands and feet, a sweater in July, then a hot flush out of nowhere. Thyroid hormone plays a part in how your body makes heat."
-          }
-        },
-        "b13": {
-          "type": "symptom",
-          "settings": {
-            "zone": "hair",
-            "title": "Hair coming out in the shower",
-            "quote": "Hair falling out more",
-            "text": "More strands in the drain and the brush. Hair growth is one of the first things the body slows down when energy is short."
-          }
-        },
-        "b14": {
-          "type": "symptom",
-          "settings": {
-            "zone": "hair",
-            "title": "Dry skin, hair and nails",
-            "quote": "Skin, hair and nails always dry",
-            "text": "Rough skin, brittle nails and dull hair that no cream seems to fix."
-          }
-        }
-      },
-      "block_order": [
-        "b1",
-        "b2",
-        "b3",
-        "b4",
-        "b5",
-        "b6",
-        "b7",
-        "b8",
-        "b9",
-        "b10",
-        "b11",
-        "b12",
-        "b13",
-        "b14"
-      ],
-      "settings": {
-        "map_image": "pf-bs-map.webp",
-        "map_alt": "Woman in a cream sweater",
-        "bg": "cream",
-        "eyebrow": "Sound familiar?",
-        "heading": "“Your labs are normal.” So why don't you feel normal?",
-        "lead": "Tap where you feel it most. These are the things women told us they kept hearing were “just stress” or “just age.”",
-        "summary": "If three or more of these sound like you, you're not lazy and it's not in your head.",
-        "safety": "This isn't a diagnosis. These signs have many causes. If you have them, ask your doctor for a full thyroid panel (TSH, free T4, free T3 and antibodies), and keep taking anything you've been prescribed.",
-        "link_text": "See how the 4-step reset works",
-        "link_url": "#pfm-top"
       }
     },
     "reviews": {
@@ -583,6 +404,185 @@
         "less_label": "Show fewer",
         "chips": "Energy|pf-bs-z-energy.webp\nWeight|pf-bs-z-weight.webp\nFocus & mood|pf-bs-z-mind.webp\nHair & skin|pf-bs-z-hair.webp\nWhole body|pf-bs-map.webp",
         "all_label": "All"
+      }
+    },
+    "router": {
+      "type": "pf-bs-router",
+      "blocks": {
+        "b1": {
+          "type": "zone",
+          "settings": {
+            "key": "energy",
+            "label": "Energy",
+            "asset": "pf-bs-z-energy.webp",
+            "icon": "zap",
+            "panel_heading": "Running on empty",
+            "x": 55,
+            "y": 42,
+            "side": "right"
+          }
+        },
+        "b2": {
+          "type": "zone",
+          "settings": {
+            "key": "weight",
+            "label": "Weight",
+            "asset": "pf-bs-z-weight.webp",
+            "icon": "scale",
+            "panel_heading": "The scale won't move",
+            "x": 50,
+            "y": 59,
+            "side": "right"
+          }
+        },
+        "b3": {
+          "type": "zone",
+          "settings": {
+            "key": "mind",
+            "label": "Focus & mood",
+            "asset": "pf-bs-z-mind.webp",
+            "icon": "brain",
+            "panel_heading": "The fog that never lifts",
+            "x": 50,
+            "y": 12,
+            "side": "right"
+          }
+        },
+        "b4": {
+          "type": "zone",
+          "settings": {
+            "key": "temp",
+            "label": "Temperature",
+            "asset": "pf-bs-z-temp.webp",
+            "icon": "thermo",
+            "panel_heading": "Never the right temperature",
+            "x": 43,
+            "y": 85,
+            "side": "left"
+          }
+        },
+        "b5": {
+          "type": "zone",
+          "settings": {
+            "key": "hair",
+            "label": "Hair & skin",
+            "asset": "pf-bs-z-hair.webp",
+            "icon": "sparkle",
+            "panel_heading": "Changes you can see",
+            "x": 37,
+            "y": 24,
+            "side": "left"
+          }
+        },
+        "b6": {
+          "type": "symptom",
+          "settings": {
+            "zone": "energy",
+            "title": "Tired after a full night's sleep",
+            "quote": "So tired of being tired",
+            "text": "Your thyroid hormone (T3) helps set how fast your cells turn food into energy. When there's too little of it, or it isn't made well, deep tiredness is often the first thing women notice."
+          }
+        },
+        "b7": {
+          "type": "symptom",
+          "settings": {
+            "zone": "energy",
+            "title": "The afternoon crash",
+            "quote": "Huge energy dips",
+            "text": "Coffee gets you to noon, then the floor drops out. Borrowed energy can't fix a system that's running slow."
+          }
+        },
+        "b8": {
+          "type": "symptom",
+          "settings": {
+            "zone": "weight",
+            "title": "Eating less, still gaining",
+            "quote": "No changes in eating habits",
+            "text": "Thyroid hormone helps set your resting metabolism. When it runs low, the same meals can show up on the scale differently."
+          }
+        },
+        "b9": {
+          "type": "symptom",
+          "settings": {
+            "zone": "weight",
+            "title": "Doing everything right, losing nothing",
+            "quote": "Despite all my levels being normal... I cannot lose a single pound",
+            "text": "Calorie counting and cardio don't touch the system underneath, which is why so many women feel stuck."
+          }
+        },
+        "b10": {
+          "type": "symptom",
+          "settings": {
+            "zone": "mind",
+            "title": "Brain fog",
+            "quote": "Just another day with constant... brain fog",
+            "text": "Losing words, rereading the same line, forgetting why you walked into a room. Your brain is one of the biggest energy users in your body."
+          }
+        },
+        "b11": {
+          "type": "symptom",
+          "settings": {
+            "zone": "mind",
+            "title": "Low mood",
+            "quote": "I feel like crap again especially mentally",
+            "text": "Feeling flat or not like yourself is common when energy runs low, and it's real, not in your head."
+          }
+        },
+        "b12": {
+          "type": "symptom",
+          "settings": {
+            "zone": "temp",
+            "title": "Always cold, or suddenly flushed",
+            "quote": "Temperature issues",
+            "text": "Cold hands and feet, a sweater in July, then a hot flush out of nowhere. Thyroid hormone plays a part in how your body makes heat."
+          }
+        },
+        "b13": {
+          "type": "symptom",
+          "settings": {
+            "zone": "hair",
+            "title": "Hair coming out in the shower",
+            "quote": "Hair falling out more",
+            "text": "More strands in the drain and the brush. Hair growth is one of the first things the body slows down when energy is short."
+          }
+        },
+        "b14": {
+          "type": "symptom",
+          "settings": {
+            "zone": "hair",
+            "title": "Dry skin, hair and nails",
+            "quote": "Skin, hair and nails always dry",
+            "text": "Rough skin, brittle nails and dull hair that no cream seems to fix."
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "b9",
+        "b10",
+        "b11",
+        "b12",
+        "b13",
+        "b14"
+      ],
+      "settings": {
+        "map_image": "pf-bs-map.webp",
+        "map_alt": "Woman in a cream sweater",
+        "bg": "cream",
+        "eyebrow": "Sound familiar?",
+        "heading": "“Your labs are normal.” So why don't you feel normal?",
+        "lead": "Tap where you feel it most. These are the things women told us they kept hearing were “just stress” or “just age.”",
+        "summary": "If three or more of these sound like you, you're not lazy and it's not in your head.",
+        "safety": "This isn't a diagnosis. These signs have many causes. If you have them, ask your doctor for a full thyroid panel (TSH, free T4, free T3 and antibodies), and keep taking anything you've been prescribed.",
+        "link_text": "See how the 4-step reset works",
+        "link_url": "#pfm-top"
       }
     },
     "system": {
