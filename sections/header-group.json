@@ -11,6 +11,59 @@
   "name": "t:sections.header.name",
   "type": "header",
   "sections": {
+    "pf_bf_countdown": {
+      "type": "pf-md-countdown",
+      "blocks": {
+        "macudrops": {
+          "type": "page_colors",
+          "settings": {
+            "page": "macudrops",
+            "bg": "#1e2f63",
+            "color": "#ffffff",
+            "top_line": "#14254a",
+            "sub": ""
+          }
+        },
+        "heart": {
+          "type": "page_colors",
+          "settings": {
+            "page": "heart-ritual",
+            "bg": "#7a1c1e",
+            "color": "#ffffff",
+            "top_line": "#5a1214",
+            "sub": ""
+          }
+        },
+        "black_seed": {
+          "type": "page_colors",
+          "settings": {
+            "page": "black-seed",
+            "bg": "#1c1714",
+            "color": "#f4f0e8",
+            "top_line": "#3b2a20",
+            "sub": ""
+          }
+        }
+      },
+      "block_order": [
+        "macudrops",
+        "heart",
+        "black_seed"
+      ],
+      "settings": {
+        "heading": "Black Friday Sale",
+        "sub": "Shop Now and Save Sitewide",
+        "end": "2026-12-02T23:59:59-08:00",
+        "link": "",
+        "bg": "#111111",
+        "color": "#ffffff",
+        "top_line": "#000000",
+        "l_days": "Days",
+        "l_hrs": "Hrs",
+        "l_mins": "Mins",
+        "l_secs": "Secs"
+      }
+    },
     "sale_countdown_banner_qMxEBh": {
       "type": "sale-countdown-banner",
       "disabled": true,
@@ -73,8 +126,8 @@
         "enable_customer_avatar": true,
         "cart_icon_type": "bag",
         "margin_bottom": 0,
-        "padding_top": 20,
-        "padding_bottom": 20
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     },
     "scrolling_ticker_KHawjt": {
@@ -116,49 +169,6 @@
         "divider_text": "+",
         "divider_size": 14
       }
-    },
-    "pf_bf_countdown": {
-      "type": "pf-md-countdown",
-      "settings": {
-        "bg": "#111111",
-        "color": "#FFFFFF",
-        "top_line": "#000000",
-        "end": "2026-12-02T23:59:59-08:00"
-      },
-      "blocks": {
-        "macudrops": {
-          "type": "page_colors",
-          "settings": {
-            "page": "macudrops",
-            "bg": "#1E2F63",
-            "color": "#FFFFFF",
-            "top_line": "#14254A"
-          }
-        },
-        "heart": {
-          "type": "page_colors",
-          "settings": {
-            "page": "heart-ritual",
-            "bg": "#7A1C1E",
-            "color": "#FFFFFF",
-            "top_line": "#5A1214"
-          }
-        },
-        "black_seed": {
-          "type": "page_colors",
-          "settings": {
-            "page": "black-seed",
-            "bg": "#1C1714",
-            "color": "#F4F0E8",
-            "top_line": "#3B2A20"
-          }
-        }
-      },
-      "block_order": [
-        "macudrops",
-        "heart",
-        "black_seed"
-      ]
     }
   },
   "order": [
