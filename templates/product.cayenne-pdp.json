@@ -869,6 +869,34 @@
     "timeline": {
       "type": "pf-bs-timeline",
       "blocks": {
+        "donut_MXQAMT": {
+          "type": "donut",
+          "settings": {
+            "pct": 90,
+            "text": "Reported fewer noticeable floaters and dark spots."
+          }
+        },
+        "donut_PtNkyp": {
+          "type": "donut",
+          "settings": {
+            "pct": 87,
+            "text": "Reported less difficulty reading small print."
+          }
+        },
+        "donut_ahEWjp": {
+          "type": "donut",
+          "settings": {
+            "pct": 88,
+            "text": "Noticed brighter, more vivid colors."
+          }
+        },
+        "donut_CbhCNa": {
+          "type": "donut",
+          "settings": {
+            "pct": 91,
+            "text": "Reported feeling more confident with everyday activities."
+          }
+        },
         "milestone1": {
           "type": "milestone",
           "settings": {
@@ -907,6 +935,10 @@
         }
       },
       "block_order": [
+        "donut_MXQAMT",
+        "donut_PtNkyp",
+        "donut_ahEWjp",
+        "donut_CbhCNa",
         "milestone1",
         "milestone2",
         "milestone3",
@@ -918,7 +950,7 @@
         "heading": "An honest timeline",
         "lead": "Circulation support builds with daily use. Here’s how the ritual goes.*",
         "footnote": "*Individual results vary. Keep every appointment with your eye doctor and track your own changes with them.",
-        "donut_heading": "What customers reported after 60 days",
+        "donut_heading": "",
         "donut_source": ""
       }
     },
