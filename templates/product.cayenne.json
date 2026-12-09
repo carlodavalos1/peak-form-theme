@@ -516,7 +516,8 @@
         "split_heading": "You did everything you were told.",
         "split_text": "<p>You cut the carbs. You checked your sugar. You heard <strong>“your numbers look good.”</strong> And your eyes still got worse at the next visit.</p><p>Here’s what nobody explains in that office. Your retina is fed by some of the smallest blood vessels in your body, and it uses more oxygen for its size than almost any tissue you have. Years of high blood sugar wear those vessel walls down until less blood gets through. A starved retina sends out an emergency signal to grow new vessels, but those new vessels are weak and leak. Lowering your sugar slows the wear. It doesn’t bring the flow back on its own.</p><p>That’s why we built a formula around one thing: <strong>supporting healthy blood flow to the small vessels.*</strong></p>",
         "image": "pf-cy-portrait.webp",
-        "image_alt": "Woman in her sixties reading the morning paper on her porch"
+        "image_alt": "Woman in her sixties reading the morning paper on her porch",
+        "lead": ""
       },
       "blocks": {
         "stat1": {
