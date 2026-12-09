@@ -10,7 +10,7 @@
   html body {{ sid }} .pfv-h2 { font-family: 'Lora', Georgia, serif !important; font-weight: 500 !important; font-size: 48px; line-height: 1.12; color: #fff !important; margin: 0 0 12px !important; }
   html body {{ sid }} .pfv-lead { font-size: 20px; line-height: 1.5; color: rgba(255,255,255,.82); margin: 0; }
   {{ sid }} .pfv-grid { display: grid; grid-template-columns: 1fr 1.25fr 1fr; column-gap: 20px; position: relative; }
-  {{ sid }} .pfv-card { grid-row: 1 / -1; border-radius: 22px; }
+  {{ sid }} .pfv-card { grid-row: 1 / -1; border-radius: 22px; display: block !important; }
   {{ sid }} .pfv-card--us { grid-column: 2; background: #fff; box-shadow: 0 24px 60px rgba(0,0,0,.28); }
   {{ sid }} .pfv-card--them { grid-column: 3; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); }
   {{ sid }} .pfv-top { grid-row: 1; position: relative; z-index: 1; display: flex; align-items: center; padding: 28px 26px 18px; min-height: 104px; }
@@ -33,7 +33,7 @@
   {{ sid }} .pfv-c b { font-weight: 600; }
   {{ sid }} .pfv-c small { display: none; }
   {{ sid }} .pfv-end { grid-column: 2 / 4; }
-  {{ sid }} .pfv-pad { height: 18px; }
+  {{ sid }} .pfv-pad { height: 18px; display: block !important; }
   {{ sid }} .pfv-cta { text-align: center; margin-top: 44px; }
   html body {{ sid }} .pfv-btn { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; min-width: 320px; padding: 20px 36px; border-radius: 999px; background: #fff; color: {{ s.red }} !important; font-weight: 600; font-size: 19px; text-decoration: none; box-shadow: 0 12px 30px rgba(0,0,0,.25); }
   html body {{ sid }} .pfv-note { font-size: 13px; line-height: 1.5; color: rgba(255,255,255,.6); margin: 22px auto 0; max-width: 760px; text-align: center; }
