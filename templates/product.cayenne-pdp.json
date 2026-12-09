@@ -9,2523 +9,1246 @@
  */
 {
   "sections": {
-    "shop_product_details_JbqzwH": {
-      "type": "shop-product-details",
+    "palette": {
+      "type": "pf-cy-palette",
+      "settings": {
+        "accent": "#8c1714",
+        "accent_2": "#a82820",
+        "dark": "#4a0f0c",
+        "gold": "#c9a24a",
+        "ink": "#2a1210",
+        "cream": "#f7efe8",
+        "soft": "#fbf7f3",
+        "wash": "#f8e7e3",
+        "line": "#ebd7cf"
+      }
+    },
+    "main": {
+      "type": "pf-md-buybox",
       "blocks": {
-        "image_rating_XwBPCf": {
-          "type": "image_rating",
+        "bul1": {
+          "type": "bullet",
           "settings": {
-            "star_color": "#17433c",
-            "empty_star_color": "#e0e0e0",
-            "rating_text": "<p>Rated 4.8/5 (10,571)</p>",
-            "rating_value": "",
-            "text_color": "#17433c",
-            "value_color": "#17433c",
-            "rating_text_size": 16,
-            "rating_value_size": 16,
-            "star_size": 21,
-            "avatar_size": 24,
-            "layout_order": "stars_text_avatars",
-            "margin_top": 10,
-            "margin_bottom": 0
+            "text": "Equal to 3,000 mg of cayenne in every softgel*"
           }
         },
-        "title_4EWLUd": {
-          "type": "title",
+        "bul2": {
+          "type": "bullet",
           "settings": {
-            "use_custom_title": true,
-            "custom_title": "Peak Form Thyroid Support",
-            "font_size": 35,
-            "margin_top": 0,
-            "margin_bottom": 0,
-            "title_color": "#17433c",
-            "line_height": 1.2
+            "text": "Supports healthy blood flow to the small vessels, including the eyes*"
           }
         },
-        "custom_text_J8Ktax": {
-          "type": "custom_text",
-          "disabled": true,
+        "bul3": {
+          "type": "bullet",
           "settings": {
-            "text": "<p><strong>5.5oz</strong> / <strong>230g</strong> / <strong>20</strong> <strong>chews</strong></p>",
-            "show_description": false,
-            "description": "<p>Add additional descriptive text here</p>",
-            "description_font_size": 12,
-            "description_spacing": 4,
-            "description_color": "#666666",
-            "description_opacity": 0.8,
-            "show_accent_text": false,
-            "accent_text": "Accent Text",
-            "accent_text_position": "before",
-            "use_accent_gradient": true,
-            "accent_text_gradient": "linear-gradient(135deg, rgba(102, 126, 234, 1), rgba(118, 75, 162, 1) 100%)",
-            "accent_text_color": "#667eea",
-            "accent_text_font_size": 16,
-            "accent_text_font_weight": "semibold",
-            "accent_text_spacing": 8,
-            "show_icon": false,
-            "custom_icon": "<svg width=\"24\" height=\"24\" viewbox=\"0 0 16 16\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" class=\"bi bi-stars\"><path d=\"M7.657 6.247c.11-.33.576-.33.686 0l.645 1.937a2.89 2.89 0 0 0 1.829 1.828l1.936.645c.33.11.33.576 0 .686l-1.937.645a2.89 2.89 0 0 0-1.828 1.829l-.645 1.936a.361.361 0 0 1-.686 0l-.645-1.937a2.89 2.89 0 0 0-1.828-1.828l-1.937-.645a.361.361 0 0 1 0-.686l1.937-.645a2.89 2.89 0 0 0 1.828-1.828l.645-1.937zM3.794 1.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387A1.734 1.734 0 0 0 4.593 5.69l-.387 1.162a.217.217 0 0 1-.412 0L3.407 5.69A1.734 1.734 0 0 0 2.31 4.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387A1.734 1.734 0 0 0 3.407 2.31l.387-1.162zM10.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.156 1.156 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.156 1.156 0 0 0-.732-.732L9.1 2.137a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732L10.863.1z\"></path></svg>",
-            "icon_color": "#333333",
-            "icon_size": 20,
-            "icon_spacing": 8,
-            "icon_alignment": "center",
-            "text_align": "left",
-            "font_size": 14,
-            "text_color": "#17433c",
-            "margin_top": 0,
-            "margin_bottom": 8,
-            "padding_top": 0,
-            "padding_bottom": 0,
-            "use_container": false,
-            "container_bg_type": "color",
-            "container_bg": "#f8f8f8",
-            "container_bg_gradient": "linear-gradient(180deg, rgba(248, 248, 248, 1), rgba(229, 229, 229, 1) 100%)",
-            "container_padding_top": 10,
-            "container_padding_bottom": 10,
-            "container_padding_h": 14,
-            "border_radius": 4,
-            "show_divider": false,
-            "divider_color": "#e0e0e0",
-            "divider_height": 1,
-            "divider_style": "solid",
-            "divider_spacing": 12
+            "text": "Beetroot and hawthorn for circulation and heart support*"
           }
         },
-        "product_labels_jdfcBp": {
-          "type": "product_labels",
-          "disabled": true,
+        "bul4": {
+          "type": "bullet",
           "settings": {
-            "label_1_show": true,
-            "label_1_icon": "<!--?xml version=\"1.0\" encoding=\"utf-8\"?--><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->\n<svg width=\"800px\" height=\"800px\" viewbox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12 18C11.5597 18 11.1318 17.8547 10.7825 17.5867C10.4332 17.3187 10.1821 16.9429 10.0681 16.5176\" stroke=\"#222222\" stroke-linecap=\"round\"></path>\n<path d=\"M10.4243 4.67868C11.0553 3.60606 11.3707 3.06975 11.8223 2.98822C11.9398 2.967 12.0602 2.967 12.1777 2.98822C12.6293 3.06975 12.9447 3.60606 13.5757 4.67868L15.244 7.51482C16.41 9.49693 17.3197 11.619 17.9515 13.8301V13.8301C18.9781 17.4232 16.2801 21 12.5432 21H11.4568C7.71989 21 5.02193 17.4232 6.04854 13.8301V13.8301C6.6803 11.619 7.59004 9.49693 8.75599 7.51482L10.4243 4.67868Z\" stroke=\"#222222\"></path>\n</svg>",
-            "label_1_custom_icon": "",
-            "label_1_name": "Fortify",
-            "label_1_serving_count": "Bone & Joint health",
-            "label_1_show_serving_count": true,
-            "label_1_use_image": false,
-            "label_1_drop_shadow_enabled": false,
-            "label_1_shadow_blur": 8,
-            "label_1_shadow_spread": 0,
-            "label_1_shadow_offset_x": 0,
-            "label_1_shadow_offset_y": 4,
-            "label_1_shadow_color": "#000000",
-            "label_1_shadow_opacity": 25,
-            "label_1_background_color": "#18443d",
-            "label_1_text_color": "#e4e2bc",
-            "label_1_serving_text_color": "#e4e2bc",
-            "label_1_border_color": "#e4e2bc",
-            "label_2_show": true,
-            "label_2_icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 640 640\"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill=\"#e4e2bc\" d=\"M352.5 32C383.4 32 408.5 57.1 408.5 88C408.5 118.9 383.4 144 352.5 144C321.6 144 296.5 118.9 296.5 88C296.5 57.1 321.6 32 352.5 32zM219.6 240C216.3 240 213.4 242 212.2 245L190.2 299.9C183.6 316.3 165 324.3 148.6 317.7C132.2 311.1 124.2 292.5 130.8 276.1L152.7 221.2C163.7 193.9 190.1 176 219.6 176L316.9 176C345.4 176 371.7 191.1 386 215.7L418.8 272L480.4 272C498.1 272 512.4 286.3 512.4 304C512.4 321.7 498.1 336 480.4 336L418.8 336C396 336 375 323.9 363.5 304.2L353.5 287.1L332.8 357.5L408.2 380.1C435.9 388.4 450 419.1 438.3 445.6L381.7 573C374.5 589.2 355.6 596.4 339.5 589.2C323.4 582 316.1 563.1 323.3 547L372.5 436.2L276.6 407.4C243.9 397.6 224.6 363.7 232.9 330.6L255.6 240L219.7 240zM211.6 421C224.9 435.9 242.3 447.3 262.8 453.4L267.5 454.8L260.6 474.1C254.8 490.4 244.6 504.9 231.3 515.9L148.9 583.8C135.3 595 115.1 593.1 103.9 579.5C92.7 565.9 94.6 545.7 108.2 534.5L190.6 466.6C195.1 462.9 198.4 458.1 200.4 452.7L211.6 421z\"></path></svg>",
-            "label_2_custom_icon": "",
-            "label_2_name": "Freedom",
-            "label_2_serving_count": "Improves mobility",
-            "label_2_show_serving_count": true,
-            "label_2_use_image": false,
-            "label_2_drop_shadow_enabled": false,
-            "label_2_shadow_blur": 8,
-            "label_2_shadow_spread": 0,
-            "label_2_shadow_offset_x": 0,
-            "label_2_shadow_offset_y": 4,
-            "label_2_shadow_color": "#000000",
-            "label_2_shadow_opacity": 25,
-            "label_2_background_color": "#18443d",
-            "label_2_text_color": "#e4e2bc",
-            "label_2_serving_text_color": "#e4e2bc",
-            "label_2_border_color": "#e4e2bc",
-            "label_3_show": true,
-            "label_3_icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 640 640\"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill=\"#e4e2bc\" d=\"M64 176C80.6 176 94.2 188.6 95.8 204.7L96.1 211.3C97.8 227.4 111.4 240 128 240L307.1 240L448 300.4L448 544C448 561.7 433.7 576 416 576L384 576C366.3 576 352 561.7 352 544L352 412.7C328 425 300.8 432 272 432C243.2 432 216 425 192 412.7L192 544C192 561.7 177.7 576 160 576L128 576C110.3 576 96 561.7 96 544L96 298.4C58.7 285.2 32 249.8 32 208C32 190.3 46.3 176 64 176zM387.8 32C395.5 32 402.7 35.6 407.4 41.8L424 64L476.1 64C488.8 64 501 69.1 510 78.1L528 96L584 96C597.3 96 608 106.7 608 120L608 144C608 188.2 572.2 224 528 224L464 224L457 252L332.3 198.6L363.9 51.4C366.3 40.1 376.2 32 387.8 32zM480 108C469 108 460 117 460 128C460 139 469 148 480 148C491 148 500 139 500 128C500 117 491 108 480 108z\"></path></svg>",
-            "label_3_custom_icon": "",
-            "label_3_name": "Flexibility",
-            "label_3_serving_count": "Additional Info",
-            "label_3_show_serving_count": true,
-            "label_3_use_image": false,
-            "label_3_drop_shadow_enabled": false,
-            "label_3_shadow_blur": 8,
-            "label_3_shadow_spread": 0,
-            "label_3_shadow_offset_x": 0,
-            "label_3_shadow_offset_y": 4,
-            "label_3_shadow_color": "#000000",
-            "label_3_shadow_opacity": 25,
-            "label_3_background_color": "#18443d",
-            "label_3_text_color": "#e4e2bc",
-            "label_3_serving_text_color": "#e4e2bc",
-            "label_3_border_color": "#e4e2bc",
-            "container_gap": 16,
-            "labels_wrapper_left_padding": 0,
-            "label_bg_color": "#ffffff",
-            "label_border_color": "#e0e0e0",
-            "label_border_radius": 8,
-            "label_padding_v": 10,
-            "label_padding_h": 10,
-            "icon_bg_start": "#f7ebe1",
-            "icon_bg_end": "#f7ebe1",
-            "icon_size": 28,
-            "icon_border_radius": 50,
-            "icon_show_background": false,
-            "product_name_color": "#17433c",
-            "product_name_font_size": 14,
-            "serving_info_color": "#666666",
-            "serving_info_font_size": 12,
-            "margin_top": 5,
-            "margin_bottom": 3
+            "text": "Sealed in oil, with black pepper extract for absorption"
           }
         },
-        "custom_text_6YXX6M": {
-          "type": "custom_text",
+        "tier1": {
+          "type": "tier",
           "settings": {
-            "text": "<p>In a 12 week study,<strong> participants taking Peak Form Thyroid Support</strong> reported</p>",
-            "show_description": false,
-            "description": "<p>Add additional descriptive text here</p>",
-            "description_font_size": 12,
-            "description_spacing": 4,
-            "description_color": "#666666",
-            "description_opacity": 0.8,
-            "show_accent_text": false,
-            "accent_text": "Accent Text",
-            "accent_text_position": "before",
-            "use_accent_gradient": true,
-            "accent_text_gradient": "linear-gradient(135deg, rgba(102, 126, 234, 1), rgba(118, 75, 162, 1) 100%)",
-            "accent_text_color": "#667eea",
-            "accent_text_font_size": 16,
-            "accent_text_font_weight": "semibold",
-            "accent_text_spacing": 8,
-            "show_icon": false,
-            "custom_icon": "<svg width=\"24\" height=\"24\" viewbox=\"0 0 16 16\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" class=\"bi bi-stars\"><path d=\"M7.657 6.247c.11-.33.576-.33.686 0l.645 1.937a2.89 2.89 0 0 0 1.829 1.828l1.936.645c.33.11.33.576 0 .686l-1.937.645a2.89 2.89 0 0 0-1.828 1.829l-.645 1.936a.361.361 0 0 1-.686 0l-.645-1.937a2.89 2.89 0 0 0-1.828-1.828l-1.937-.645a.361.361 0 0 1 0-.686l1.937-.645a2.89 2.89 0 0 0 1.828-1.828l.645-1.937zM3.794 1.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387A1.734 1.734 0 0 0 4.593 5.69l-.387 1.162a.217.217 0 0 1-.412 0L3.407 5.69A1.734 1.734 0 0 0 2.31 4.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387A1.734 1.734 0 0 0 3.407 2.31l.387-1.162zM10.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.156 1.156 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.156 1.156 0 0 0-.732-.732L9.1 2.137a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732L10.863.1z\"></path></svg>",
-            "icon_color": "#333333",
-            "icon_size": 20,
-            "icon_spacing": 8,
-            "icon_alignment": "center",
-            "text_align": "left",
-            "font_size": 14,
-            "text_color": "#333333",
-            "margin_top": 0,
-            "margin_bottom": -16,
-            "padding_top": 0,
-            "padding_bottom": 0,
-            "use_container": false,
-            "container_bg_type": "color",
-            "container_bg": "#f8f8f8",
-            "container_bg_gradient": "linear-gradient(180deg, rgba(248, 248, 248, 1), rgba(229, 229, 229, 1) 100%)",
-            "container_padding_top": 10,
-            "container_padding_bottom": 10,
-            "container_padding_h": 14,
-            "border_radius": 4,
-            "show_divider": false,
-            "divider_color": "#e0e0e0",
-            "divider_height": 1,
-            "divider_style": "solid",
-            "divider_spacing": 12
+            "name": "Buy 1 Pouch",
+            "sub": "",
+            "qty": 1,
+            "discount": 0,
+            "variant_position": 1,
+            "bottles": 1,
+            "compare_price": "",
+            "ship_text": "",
+            "refill_text": "Refills Ship Every 4 Weeks",
+            "asset": "pf-cy-bundle-1.webp",
+            "badge_1": "",
+            "badge_2": "",
+            "selected": false,
+            "plan_match": "4 week"
           }
         },
-        "benefits_grid_ctqj9a": {
-          "type": "benefits_grid",
+        "tier2": {
+          "type": "tier",
           "settings": {
-            "benefit_1_text": "Lost 14-26 lbs eating normal calories",
-            "benefit_1_use_image": false,
-            "benefit_1_use_custom_icon": false,
-            "benefit_1_custom_icon": "",
-            "benefit_2_text": "64% fewer hypothyroid symptoms",
-            "benefit_2_use_image": false,
-            "benefit_2_use_custom_icon": false,
-            "benefit_2_custom_icon": "",
-            "benefit_3_text": "82% more energy all day",
-            "benefit_3_use_image": false,
-            "benefit_3_use_custom_icon": false,
-            "benefit_3_custom_icon": "",
-            "benefit_4_text": "37% improvement in mood & clarity",
-            "benefit_4_use_image": false,
-            "benefit_4_use_custom_icon": false,
-            "benefit_4_custom_icon": "",
-            "icon_bg_color": "#17433c",
-            "enable_icon_circle_stroke": false,
-            "icon_circle_stroke_color": "#ffffff",
-            "icon_circle_stroke_width": 2,
-            "icon_stroke_color": "#ffffff",
-            "text_color": "#000000",
-            "font_size": 12,
-            "icon_size": 24,
-            "icon_container_size": 36,
-            "grid_gap": 15,
-            "container_margin_top": 15,
-            "container_margin_bottom": 15
+            "name": "Buy 2 Get 1 FREE",
+            "sub": "",
+            "qty": 3,
+            "discount": 0,
+            "variant_position": 1,
+            "bottles": 1,
+            "compare_price": "",
+            "ship_text": "FREE Shipping",
+            "refill_text": "Refills Ship Every 2 Months",
+            "asset": "pf-cy-bundle-3.webp",
+            "badge_1": "Most Popular",
+            "badge_2": "",
+            "selected": true,
+            "plan_match": "2 month",
+            "cart_price": ""
           }
         },
-        "price_7zTVKn": {
-          "type": "price",
-          "disabled": true,
+        "tier3": {
+          "type": "tier",
           "settings": {
-            "price_color": "#17433c",
-            "compare_price_color": "#999999",
-            "sale_badge_bg_color": "#ffe6e7",
-            "sale_badge_text_color": "#ef4a65",
-            "save_badge_enable_border": false,
-            "save_badge_border_color": "#000000",
-            "save_badge_border_width": 1,
-            "save_badge_border_style": "solid",
-            "price_font_size": 27,
-            "compare_price_font_size": 16,
-            "save_badge_font_size": 12,
-            "price_font_weight": "600",
-            "price_margin_top": 2,
-            "price_margin_bottom": 0,
-            "show_save_icon": true,
-            "save_icon_size_ratio": 0.9,
-            "save_icon_position_y": 0,
-            "save_badge_padding_v": 3,
-            "save_badge_padding_h": 6,
-            "custom_save_text": "",
-            "save_badge_display_type": "percentage",
-            "custom_save_amount": ""
+            "name": "Buy 3 Get 2 FREE",
+            "sub": "",
+            "qty": 5,
+            "discount": 0,
+            "variant_position": 1,
+            "bottles": 1,
+            "compare_price": "",
+            "ship_text": "FREE Shipping",
+            "refill_text": "Refills Ship Every 3 Months",
+            "asset": "pf-cy-bundle-5.webp",
+            "badge_1": "Best Value",
+            "badge_2": "",
+            "selected": false,
+            "plan_match": "3 month",
+            "cart_price": ""
           }
         },
-        "divider_GMhbbb": {
-          "type": "divider",
-          "disabled": true,
+        "acc1": {
+          "type": "accordion",
           "settings": {
-            "color": "#e0e0e0",
-            "style": "solid",
-            "thickness": 1,
-            "width": "100%",
-            "max_width": "100%",
-            "alignment": "center",
-            "margin_top": 0,
-            "margin_bottom": 10
+            "asset": "pf-cy-ph-bowl.webp",
+            "icon": "shield",
+            "heading": "What’s Inside",
+            "body": "<p>Per 1 softgel:</p><ul><li><strong>Cayenne pepper</strong> (Capsicum annuum, fruit) 300 mg, from 3,000 mg fresh cayenne</li><li><strong>Grape seed oil</strong> 100 mg</li><li><strong>Vitamin D3</strong> 1,000 IU</li><li><strong>Vitamin K2</strong> 150 mcg</li><li><strong>Vitamin E</strong> 15 mg</li><li><strong>Botanical blend</strong> 50 mg: curcumin (from turmeric), black pepper extract, hawthorn, cinnamon, berberine, beetroot, ginseng</li></ul><p>30 softgels per pouch.</p>",
+            "open": false
           }
         },
-        "simple_variant_picker_pLVeJq": {
-          "type": "simple_variant_picker",
-          "disabled": true,
+        "acc2": {
+          "type": "accordion",
           "settings": {
-            "first_variant_auto_selected": true,
-            "use_dropdown": true,
-            "enable_color_swatches": false,
-            "show_labels": true,
-            "enable_size_preset": true,
-            "show_variant_images": false,
-            "show_images_for_all_variants": false,
-            "image_variant_size": 60,
-            "variant_image_border_width": 1,
-            "variant_image_border_color": "#e5e5e5",
-            "variant_image_border_radius": 4,
-            "variant_image_selected_border_color": "#007acc",
-            "variant_image_selected_border_width": 2,
-            "show_variant_shadows": true,
-            "color_option_label": "Color",
-            "size_option_label": "Size",
-            "custom_option_label_1": "",
-            "custom_option_label_2": "",
-            "custom_option_label_3": "",
-            "label_color": "#000000",
-            "label_size": 14,
-            "option_bg_color": "#ffffff",
-            "option_border_color": "#18443d",
-            "option_text_color": "#18443d",
-            "option_size": 14,
-            "option_border_radius": 4,
-            "hide_option_1": false,
-            "hide_option_2": false,
-            "hide_option_3": false,
-            "quantity_circle_size": 24,
-            "quantity_circle_size_mobile": 20,
-            "quantity_circle_bg_color": "#f5f5f5",
-            "quantity_circle_text_color": "#333333",
-            "selected_bg_color": "#ffffff",
-            "selected_text_color": "#ffffff",
-            "selected_border_color": "#18443d",
-            "selected_variant_color": "#000000",
-            "swatch_size": 30,
-            "swatch_bg_color": "#cccccc",
-            "outline_color": "#e5e5e5",
-            "custom_color_mappings": "red=#FF0000\nblue=#0000FF\ngreen=#00FF00\nyellow=#FFFF00\nblack=#000000\nwhite=#FFFFFF",
-            "show_selected_variant": false,
-            "hide_selected_option_text": false,
-            "text_color": "#000000",
-            "option_padding_vertical": 8,
-            "option_padding_horizontal": 15,
-            "option_font_size": 14,
-            "margin_top": 0,
-            "margin_bottom": 0,
-            "container_margin_left": 0,
-            "container_margin_right": 0
+            "asset": "pf-cy-ph-palm.webp",
+            "icon": "shield",
+            "heading": "How to Take",
+            "body": "<p>Take 1 softgel a day with food, ideally with your morning coffee or breakfast. One pouch is a 30-day supply. Sensitive stomach? Always take it with a meal. Reseal the zip to keep them fresh.</p>",
+            "open": false
           }
         },
-        "add_to_cart_7nhY9K": {
-          "type": "add_to_cart",
+        "acc3": {
+          "type": "accordion",
           "settings": {
-            "use_theme_colors": false,
-            "use_global_button_styling": false,
-            "show_fast_payment": true,
-            "button_behavior": "add_to_cart",
-            "button_text_override": "TRY RISK FREE FOR 60 DAYS 👈",
-            "show_price_in_button": false,
-            "button_icon": "none",
-            "custom_icon": "",
-            "icon_size": 20,
-            "button_border_color": "#17433c",
-            "buy_box_button_bg_color": "#17433c",
-            "button_text_color": "#ffffff",
-            "buy_box_button_hover_color": "#ffffff",
-            "price_color": "#ffffff",
-            "custom_button_padding_y": 12,
-            "custom_button_font_size": 14,
-            "card_border_radius": 10
+            "asset": "pf-cy-ph-roots.webp",
+            "icon": "shield",
+            "heading": "How It Works",
+            "body": "<p>Four steps in one softgel. <strong>Cayenne</strong> brings capsaicin, which works on receptors in your vessel walls that help them relax. <strong>Beetroot</strong> adds natural nitrates your body turns into nitric oxide. <strong>Hawthorn</strong> has long been used for the heart and circulation. <strong>Black pepper extract</strong> helps your body absorb what’s inside.*</p>",
+            "open": false
           }
         },
-        "replica_warning_fcr9fD": {
-          "type": "replica_warning",
+        "acc4": {
+          "type": "accordion",
           "settings": {
-            "warning_title": "NEW YEARS STOCK WARNING:",
-            "warning_text": "This product sold out 12 times last year. We encourage you to take advantage of the limited sale and buy now.\nSubscribing protects you against future stock outs.\nPS: Only available here, don’t buy fakes on Amazon/eBay.",
-            "background_color": "#17433c",
-            "text_color": "#ffffff",
-            "border_color": "#ffffff",
-            "icon_background_color": "#ffffff",
-            "icon_color": "#17433c",
-            "title_font_size": 20,
-            "text_font_size": 14,
-            "border_width": 1,
-            "border_radius": 4,
-            "padding": 10,
-            "margin_top": 5,
-            "margin_bottom": 5
-          }
-        },
-        "quantity_break_NB4zn4": {
-          "type": "quantity_break",
-          "disabled": true,
-          "settings": {
-            "show_radio_buttons": true,
-            "enable_variant_selection": false,
-            "enable_single_variant_selection": false,
-            "hide_images": false,
-            "hide_compare_price": false,
-            "enable_custom_pricing": false,
-            "selected_custom_price_format": "amount",
-            "show_savings_text": true,
-            "custom_savings_font_size": 12,
-            "custom_savings_text_color": "#666666",
-            "show_option_1": true,
-            "option_1_title": "2 Month",
-            "option_1_quantity": 2,
-            "option_1_custom_price": "",
-            "option_1_compare_at_price": "",
-            "hide_compare_at_price_option_1": false,
-            "show_option_2": true,
-            "option_2_title": "4 Month",
-            "option_2_quantity": 4,
-            "option_2_price": "",
-            "option_2_custom_price": "",
-            "option_2_compare_at_price": "",
-            "hide_compare_at_price_option_2": false,
-            "show_option_3": true,
-            "option_3_title": "6 Month",
-            "option_3_quantity": 6,
-            "option_3_price": "",
-            "option_3_custom_price": "",
-            "option_3_compare_at_price": "",
-            "hide_compare_at_price_option_3": false,
-            "show_option_4": false,
-            "option_4_title": "Buy 4",
-            "option_4_quantity": 4,
-            "option_4_price": "",
-            "option_4_custom_price": "",
-            "option_4_compare_at_price": "",
-            "hide_compare_at_price_option_4": false,
-            "hide_badges": false,
-            "option_1_badge": "BEST VALUE",
-            "option_2_badge": "POPULAR",
-            "option_3_badge": "LIMITED",
-            "option_4_badge": "NEW",
-            "enable_option_1_badge": false,
-            "option_1_badge_color": "#ffa500",
-            "option_1_badge_text_color": "#ffffff",
-            "enable_option_2_badge": false,
-            "option_2_badge_color": "#0077ff",
-            "option_2_badge_text_color": "#ffffff",
-            "enable_option_3_badge": false,
-            "option_3_badge_color": "#00c851",
-            "option_3_badge_text_color": "#ffffff",
-            "enable_option_4_badge": false,
-            "option_4_badge_color": "#ff4444",
-            "option_4_badge_text_color": "#ffffff",
-            "enable_badge_shine": true,
-            "enable_option_1_badge_border": false,
-            "option_1_badge_border_color": "#e5e5e5",
-            "option_1_badge_border_width": 1,
-            "option_1_badge_border_style": "solid",
-            "enable_option_2_badge_border": false,
-            "option_2_badge_border_color": "#e5e5e5",
-            "option_2_badge_border_width": 1,
-            "option_2_badge_border_style": "solid",
-            "enable_option_3_badge_border": false,
-            "option_3_badge_border_color": "#e5e5e5",
-            "option_3_badge_border_width": 1,
-            "option_3_badge_border_style": "solid",
-            "enable_option_4_badge_border": false,
-            "option_4_badge_border_color": "#e5e5e5",
-            "option_4_badge_border_width": 1,
-            "option_4_badge_border_style": "solid",
-            "include_variant_option_1": true,
-            "include_variant_option_2": true,
-            "include_variant_option_3": true,
-            "enable_color_swatches": false,
-            "swatch_size": 24,
-            "swatch_border_radius": 50,
-            "swatch_selected_border_color": "#000000",
-            "hide_product_title_in_variants": false,
-            "show_variant_images_instead_of_swatches": false,
-            "hide_quantity_break_variant_images": false,
-            "variant_image_thumb_full_width": false,
-            "stack_variant_layout": false,
-            "show_swatch_container_border": true,
-            "swatch_container_border_color": "#cccccc",
-            "color_swatch_mapping": "",
-            "swatch_container_border_radius": 8,
-            "variant_select_border_radius": 8,
-            "variant_select_height": 40,
-            "max_swatches_per_row": 4,
-            "variant_image_size": 30,
-            "variant_label_font_size": 10,
-            "variant_label_font_size_mobile": 10,
-            "show_variant_selection_border_top": false,
-            "variant_selection_border_top_color": "#e0e0e0",
-            "quantity_circle_size": 24,
-            "quantity_circle_size_mobile": 20,
-            "quantity_circle_bg_color": "#f5f5f5",
-            "quantity_circle_text_color": "#333333",
-            "quantity_circle_font_size": 11,
-            "quantity_circle_font_size_mobile": 10,
-            "best_deal_border_color": "#17433c",
-            "best_deal_background_color": "#ffffff",
-            "enable_selected_gradient": false,
-            "selected_gradient_start": "#f7fcff",
-            "selected_gradient_end": "#e0f7ff",
-            "selected_gradient_direction": "to right",
-            "title_color": "#000000",
-            "price_color": "#000000",
-            "compare_price_color": "#999999",
-            "title_font_size": 16,
-            "unselected_border_color": "#17433c",
-            "unselected_background_color": "#fffaf7",
-            "option_hover_background_color": "#f8f9fa",
-            "use_dashed_border_unselected": true,
-            "save_badge_background_color": "#17433c",
-            "save_badge_text_color": "#ffffff",
-            "save_badge_text": "",
-            "show_save_badge": true,
-            "save_badge_format": "dollar",
-            "save_badge_border_radius": 3,
-            "option_container_border_radius": 8,
-            "margin_top": 0,
-            "margin_bottom": 0,
-            "savings_text_format": "You save {savings}",
-            "enable_individual_savings_text": false,
-            "show_individual_savings_text": false,
-            "option_1_savings_text": "",
-            "option_2_savings_text": "",
-            "option_3_savings_text": "",
-            "badge_border_radius": 4,
-            "variant_selector_border_color": "#e5e5e5",
-            "variant_selector_background_color": "#ffffff",
-            "variant_selector_text_color": "#374151",
-            "variant_container_border_color": "#e5e5e5",
-            "variant_container_background_color": "#ffffff",
-            "variant_label_color": "#333333",
-            "show_variant_container_border": false,
-            "preselected_option": "first_visible"
-          }
-        },
-        "custom_text_j66QHG": {
-          "type": "custom_text",
-          "disabled": true,
-          "settings": {
-            "text": "<p>90 Day Money Back Guarantee | Pause or cancel anytime</p>",
-            "show_description": false,
-            "description": "<p>Add additional descriptive text here</p>",
-            "description_font_size": 12,
-            "description_spacing": 4,
-            "description_color": "#666666",
-            "description_opacity": 0.8,
-            "show_accent_text": false,
-            "accent_text": "Accent Text",
-            "accent_text_position": "before",
-            "use_accent_gradient": true,
-            "accent_text_gradient": "linear-gradient(135deg, rgba(102, 126, 234, 1), rgba(118, 75, 162, 1) 100%)",
-            "accent_text_color": "#667eea",
-            "accent_text_font_size": 16,
-            "accent_text_font_weight": "semibold",
-            "accent_text_spacing": 8,
-            "show_icon": false,
-            "custom_icon": "<svg width=\"24\" height=\"24\" viewbox=\"0 0 16 16\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" class=\"bi bi-stars\"><path d=\"M7.657 6.247c.11-.33.576-.33.686 0l.645 1.937a2.89 2.89 0 0 0 1.829 1.828l1.936.645c.33.11.33.576 0 .686l-1.937.645a2.89 2.89 0 0 0-1.828 1.829l-.645 1.936a.361.361 0 0 1-.686 0l-.645-1.937a2.89 2.89 0 0 0-1.828-1.828l-1.937-.645a.361.361 0 0 1 0-.686l1.937-.645a2.89 2.89 0 0 0 1.828-1.828l.645-1.937zM3.794 1.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387A1.734 1.734 0 0 0 4.593 5.69l-.387 1.162a.217.217 0 0 1-.412 0L3.407 5.69A1.734 1.734 0 0 0 2.31 4.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387A1.734 1.734 0 0 0 3.407 2.31l.387-1.162zM10.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.156 1.156 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.156 1.156 0 0 0-.732-.732L9.1 2.137a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732L10.863.1z\"></path></svg>",
-            "icon_color": "#333333",
-            "icon_size": 20,
-            "icon_spacing": 8,
-            "icon_alignment": "center",
-            "text_align": "center",
-            "font_size": 13,
-            "text_color": "#17433c",
-            "margin_top": 4,
-            "margin_bottom": 0,
-            "padding_top": 0,
-            "padding_bottom": 0,
-            "use_container": false,
-            "container_bg_type": "color",
-            "container_bg": "#f8f8f8",
-            "container_bg_gradient": "linear-gradient(180deg, rgba(248, 248, 248, 1), rgba(229, 229, 229, 1) 100%)",
-            "container_padding_top": 10,
-            "container_padding_bottom": 10,
-            "container_padding_h": 14,
-            "border_radius": 4,
-            "show_divider": false,
-            "divider_color": "#e0e0e0",
-            "divider_height": 1,
-            "divider_style": "solid",
-            "divider_spacing": 12
-          }
-        },
-        "shipping_notice_Ww4Tmk": {
-          "type": "shipping_notice",
-          "disabled": true,
-          "settings": {
-            "notice_text_before": "Order now to receive your order before",
-            "notice_text_after": "",
-            "days_ahead": 6,
-            "show_suffix": true,
-            "custom_shipping_text": "#333333",
-            "custom_date_color": "#333333",
-            "custom_highlight_color_off_theme": "#4caf50",
-            "custom_bg_color_off_theme": "rgba(0,0,0,0)",
-            "highlight_color": "#4caf50",
-            "dot_color": "#4caf50",
-            "bg_color": "#ffffff",
-            "enable_border": true,
-            "border_color": "#17433c",
-            "border_width": 1,
-            "border_style": "solid",
-            "font_size": 12,
-            "container_margin_top": 0,
-            "container_margin_bottom": 15,
-            "enable_animation": true,
-            "suffix_text": ".",
-            "text_alignment": "center"
-          }
-        },
-        "custom_text_WQxf6k": {
-          "type": "custom_text",
-          "disabled": true,
-          "settings": {
-            "text": "<p>To see results we recommend use for 2 months*</p>",
-            "show_description": false,
-            "description": "<p>Add additional descriptive text here</p>",
-            "description_font_size": 12,
-            "description_spacing": 4,
-            "description_color": "#666666",
-            "description_opacity": 0.8,
-            "show_accent_text": false,
-            "accent_text": "Accent Text",
-            "accent_text_position": "before",
-            "use_accent_gradient": true,
-            "accent_text_gradient": "linear-gradient(135deg, rgba(102, 126, 234, 1), rgba(118, 75, 162, 1) 100%)",
-            "accent_text_color": "#667eea",
-            "accent_text_font_size": 16,
-            "accent_text_font_weight": "semibold",
-            "accent_text_spacing": 8,
-            "show_icon": false,
-            "custom_icon": "<svg width=\"24\" height=\"24\" viewbox=\"0 0 16 16\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" class=\"bi bi-stars\"><path d=\"M7.657 6.247c.11-.33.576-.33.686 0l.645 1.937a2.89 2.89 0 0 0 1.829 1.828l1.936.645c.33.11.33.576 0 .686l-1.937.645a2.89 2.89 0 0 0-1.828 1.829l-.645 1.936a.361.361 0 0 1-.686 0l-.645-1.937a2.89 2.89 0 0 0-1.828-1.828l-1.937-.645a.361.361 0 0 1 0-.686l1.937-.645a2.89 2.89 0 0 0 1.828-1.828l.645-1.937zM3.794 1.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387A1.734 1.734 0 0 0 4.593 5.69l-.387 1.162a.217.217 0 0 1-.412 0L3.407 5.69A1.734 1.734 0 0 0 2.31 4.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387A1.734 1.734 0 0 0 3.407 2.31l.387-1.162zM10.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.156 1.156 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.156 1.156 0 0 0-.732-.732L9.1 2.137a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732L10.863.1z\"></path></svg>",
-            "icon_color": "#333333",
-            "icon_size": 20,
-            "icon_spacing": 8,
-            "icon_alignment": "center",
-            "text_align": "center",
-            "font_size": 13,
-            "text_color": "#b7b7b7",
-            "margin_top": -12,
-            "margin_bottom": 12,
-            "padding_top": 0,
-            "padding_bottom": 0,
-            "use_container": false,
-            "container_bg_type": "color",
-            "container_bg": "#f8f8f8",
-            "container_bg_gradient": "linear-gradient(180deg, rgba(248, 248, 248, 1), rgba(229, 229, 229, 1) 100%)",
-            "container_padding_top": 10,
-            "container_padding_bottom": 10,
-            "container_padding_h": 14,
-            "border_radius": 4,
-            "show_divider": false,
-            "divider_color": "#e0e0e0",
-            "divider_height": 1,
-            "divider_style": "solid",
-            "divider_spacing": 12
-          }
-        },
-        "payment_icons_mUTLJB": {
-          "type": "payment_icons",
-          "disabled": true,
-          "settings": {
-            "custom_payment_icons": "mastercard, american_express, apple_pay, google_pay, shopify_pay, discover, visa",
-            "alignment": "center",
-            "icon_height": 22,
-            "icon_spacing": 6,
-            "margin_top": -5,
-            "margin_bottom": 0
-          }
-        },
-        "custom_text_aydtLN": {
-          "type": "custom_text",
-          "disabled": true,
-          "settings": {
-            "text": "<p><strong>Subscription Gift Exclusive</strong></p>",
-            "show_description": false,
-            "description": "<p>Add additional descriptive text here</p>",
-            "description_font_size": 12,
-            "description_spacing": 4,
-            "description_color": "#666666",
-            "description_opacity": 0.8,
-            "show_accent_text": false,
-            "accent_text": "Accent Text",
-            "accent_text_position": "before",
-            "use_accent_gradient": true,
-            "accent_text_gradient": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-            "accent_text_color": "#667eea",
-            "accent_text_font_size": 16,
-            "accent_text_font_weight": "semibold",
-            "accent_text_spacing": 8,
-            "show_icon": true,
-            "custom_icon": "<!--?xml version=\"1.0\" encoding=\"utf-8\"?-->\n\n\n<!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->\n<svg height=\"800px\" width=\"800px\" version=\"1.1\" id=\"_x32_\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 512 512\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xml:space=\"preserve\">\n<style type=\"text/css\">\n\t.st0{fill:#17433C;}\n</style>\n<g>\n\t<path class=\"st0\" d=\"M512,255.996l-63.305-51.631l29.002-76.362l-80.633-13.07L383.993,34.3l-76.361,29.002L256,0.004\n\t\tl-51.646,63.298L128.008,34.3l-13.07,80.634l-80.633,13.07l28.988,76.362L0,255.996l63.292,51.632l-28.988,76.368l80.633,13.07\n\t\tl13.07,80.633l76.347-29.002L256,511.996l51.632-63.299l76.361,29.002l13.07-80.633l80.633-13.07l-29.002-76.368L512,255.996z\n\t\t M212.829,313.648l-14.382,2.834c-0.973,0.183-1.649-0.056-2.298-0.811l-39.266-45.872l-0.606,0.12l10.151,51.596\n\t\tc0.142,0.726-0.253,1.304-0.972,1.452l-13.662,2.686c-0.719,0.141-1.297-0.254-1.438-0.98l-15.678-79.746\n\t\tc-0.155-0.734,0.24-1.304,0.959-1.445l14.508-2.855c0.846-0.169,1.635,0.056,2.284,0.811l39.181,46.013l0.592-0.12l-10.166-51.716\n\t\tc-0.14-0.733,0.254-1.304,0.973-1.452l13.662-2.686c0.719-0.141,1.297,0.24,1.438,0.973l15.678,79.745\n\t\tC213.942,312.929,213.548,313.507,212.829,313.648z M283.663,299.718l-52.689,10.364c-0.733,0.14-1.296-0.247-1.452-0.973\n\t\tl-15.678-79.745c-0.141-0.734,0.24-1.312,0.973-1.452l52.688-10.364c0.719-0.14,1.298,0.247,1.438,0.98l2.538,12.922\n\t\tc0.155,0.726-0.24,1.305-0.959,1.445l-35.418,6.966c-0.479,0.092-0.676,0.38-0.578,0.867l3.201,16.312\n\t\tc0.099,0.48,0.395,0.677,0.874,0.586l29.495-5.802c0.719-0.141,1.297,0.253,1.438,0.972l2.524,12.81\n\t\tc0.141,0.726-0.254,1.297-0.972,1.438l-29.496,5.802c-0.479,0.099-0.676,0.388-0.577,0.867l3.355,17.039\n\t\tc0.084,0.486,0.38,0.676,0.86,0.578l35.417-6.965c0.719-0.141,1.298,0.254,1.438,0.98l2.538,12.93\n\t\tC284.777,298.999,284.382,299.577,283.663,299.718z M371.896,281.107c0.014,0.754-0.493,1.361-1.339,1.523l-12.083,2.376\n\t\tc-0.846,0.169-1.424-0.226-1.805-0.902L332.362,235.8l-0.24,0.049l-4.328,53.937c-0.099,0.768-0.494,1.354-1.34,1.515\n\t\tl-12.083,2.383c-0.719,0.141-1.297-0.254-1.692-0.931l-36.94-75.565c-0.268-0.705-0.127-1.234,0.719-1.403l15.594-3.059\n\t\tc0.846-0.17,1.423,0.212,1.678,0.923l21.995,49.263l0.24-0.049l3.877-54.346c0.099-0.782,0.493-1.353,1.326-1.523l10.518-2.066\n\t\tc0.719-0.141,1.297,0.24,1.692,0.931l24.631,48.734l0.254-0.05l1.212-53.816c-0.042-0.874,0.367-1.34,1.213-1.502l15.467-3.038\n\t\tc0.846-0.17,1.17,0.261,1.198,1.015L371.896,281.107z\"></path>\n</g>\n</svg>",
-            "icon_color": "#333333",
-            "icon_size": 20,
-            "icon_spacing": 8,
-            "icon_alignment": "center",
-            "text_align": "left",
-            "font_size": 14,
-            "text_color": "#17433c",
-            "margin_top": 8,
-            "margin_bottom": -16,
-            "padding_top": 0,
-            "padding_bottom": 24,
-            "use_container": true,
-            "container_bg_type": "color",
-            "container_bg": "#c6fa54",
-            "container_bg_gradient": "linear-gradient(180deg, rgba(248, 248, 248, 1), rgba(229, 229, 229, 1) 100%)",
-            "container_padding_top": 10,
-            "container_padding_bottom": 24,
-            "container_padding_h": 14,
-            "border_radius": 10,
-            "show_divider": true,
-            "divider_color": "#17433c",
-            "divider_height": 1,
-            "divider_style": "solid",
-            "divider_spacing": 12
-          }
-        },
-        "premium_attachment_kit_z4PRCG": {
-          "type": "premium_attachment_kit",
-          "disabled": true,
-          "settings": {
-            "use_theme_colors": false,
-            "title": "Free Mystery Gift!",
-            "show_item_count": true,
-            "original_price": "",
-            "free_badge_text": "FREE",
-            "show_badge_icon": true,
-            "badge_icon_type": "custom_image",
-            "custom_badge_svg": "",
-            "badge_icon_size": 12,
-            "item_1_name": "Mystery Gift",
-            "item_1_price": "0",
-            "item_1_compare_price": "129.00",
-            "item_2_name": "",
-            "item_2_price": "",
-            "item_2_compare_price": "",
-            "item_3_name": "",
-            "item_3_price": "",
-            "item_3_compare_price": "",
-            "item_4_name": "",
-            "item_4_price": "",
-            "item_4_compare_price": "",
-            "item_5_name": "",
-            "item_5_price": "",
-            "item_5_compare_price": "",
-            "item_6_name": "",
-            "item_6_price": "",
-            "item_6_compare_price": "",
-            "item_7_name": "",
-            "item_7_price": "",
-            "item_7_compare_price": "",
-            "item_8_name": "",
-            "item_8_price": "",
-            "item_8_compare_price": "",
-            "item_9_name": "",
-            "item_9_price": "",
-            "item_9_compare_price": "",
-            "item_10_name": "",
-            "item_10_price": "",
-            "item_10_compare_price": "",
-            "background_color": "#17433c",
-            "border_color": "#17433c",
-            "text_color": "#fdffff",
-            "header_color": "#fdffff",
-            "free_badge_bg": "#17433c",
-            "free_badge_text_color": "#c6fa54",
-            "item_background_color": "#17433c",
-            "item_count_color": "#fdffff",
-            "item_border_radius": 6,
-            "container_border_radius": 8,
-            "margin_top": -6,
-            "margin_bottom": 20
-          }
-        },
-        "facebook_comment_GpTXe7": {
-          "type": "facebook_comment",
-          "disabled": true,
-          "settings": {
-            "profile_center_color": "#17433c",
-            "author_name": "Name goes here",
-            "comment_text": "Text goes here.Text goes here.Text goes here.Text goes here.",
-            "reaction_count": 12,
-            "time_stamp": "2d",
-            "author_name_font_size": 14,
-            "comment_text_font_size": 15,
-            "meta_font_size": 13,
-            "use_facebook_font": false,
-            "block_padding": 16,
-            "margin_top": 16,
-            "margin_bottom": 16
-          }
-        },
-        "product_upsell_qmfUxR": {
-          "type": "product_upsell",
-          "disabled": true,
-          "settings": {
-            "upsell_product": "advanced-omega-3-fish-oil",
-            "make_title_clickable": true,
-            "show_description": true,
-            "description_text": "Short product description here",
-            "description_color": "#333333",
-            "show_best_seller_tag": false,
-            "best_seller_text": "BEST SELLER",
-            "best_seller_tag_color": "#e4fffb",
-            "best_seller_tag_text_color": "#4c716b",
-            "custom_bestseller_svg": "",
-            "card_background_color": "#ffffff",
-            "product_image_background_color": "#fcf9e6",
-            "title_color": "#18443d",
-            "variant_text_color": "#18443d",
-            "variant_background_color": "#ffffff",
-            "variant_border_color": "#18443d",
-            "button_background_color": "#18443d",
-            "button_text_color": "#fdffff",
-            "button_text": "Add +",
-            "button_border_radius": 2,
-            "price_below_description": false,
-            "price_font_size": 16,
-            "price_margin_top": 8,
-            "price_margin_bottom": 8,
-            "card_border_radius": 8,
-            "margin_top": 0,
-            "margin_bottom": 0,
-            "border_style": "solid",
-            "border_width": 1,
-            "border_color": "#17433c",
-            "image_border_radius": 4
-          }
-        },
-        "product_faq_R9JzNF": {
-          "type": "product_faq",
-          "settings": {
-            "use_theme_colors": true,
-            "items_limit": 10,
-            "image_size": 40,
-            "image_border_radius": 4,
-            "image_fit": "contain",
-            "text_size": 16,
-            "answer_text_size": 16,
-            "item_padding": 16,
-            "question_padding": 8,
-            "margin_top": 10,
-            "margin_bottom": 10,
-            "border_radius": 4,
-            "border_color": "#fffaf7",
-            "border_style": "full",
-            "question_color": "#17433e",
-            "question_bg_color": "#17433c",
-            "answer_color": "#000000",
-            "answer_bg_color": "#fffaf7",
-            "accordion_mode": true,
-            "question_1": "How Does It Work?",
-            "use_product_description_for_question_1": false,
-            "answer_1": "<p>Peak Form delivers the precise 2:1 selenium-to-iodine ratio your body needs to convert inactive T4 hormone into active T3. Unlike pills that barely absorb (10-15%), our liquid formula goes straight into your bloodstream, delivering conversion cofactors directly to your liver and tissues where thyroid hormone activation actually happens. This reactivates the enzymes that long-term thyroid medication depletes.</p>",
-            "question_2": "Is It Safe With My Medications?",
-            "answer_2": "<p><strong>Yes, Peak Form is designed to work WITH your thyroid medication, not replace it.</strong> Our formula enhances your body's ability to convert and use the thyroid hormone from your prescription. Many customers taking Synthroid, Levothyroxine, or NDT report better results from their existing medication.</p><p><strong>Important:</strong> If you're on thyroid medication, share our ingredient list with your doctor. As your conversion improves, you may need dosage adjustments.</p><p><em>Not recommended for hyperthyroidism without medical supervision.</em></p>",
-            "question_3": "Proven Ingredients For Thyroid Health",
-            "answer_3": "<h4><strong>Complete Ingredient List & Why Each Matters:</strong></h4><p><strong>Selenium (200mcg)</strong><br/><em>Essential for T4 to T3 conversion. Your body needs selenium to build deiodinase enzymes that activate thyroid hormone. Most people with thyroid issues are severely deficient.</em></p><p><strong>Iodine (100mcg)</strong><br/><br/><em>The building block of thyroid hormones. Our precise 2:1 selenium-to-iodine ratio ensures optimal hormone production without triggering autoimmune flare-ups.</em></p><p><strong>Zinc (15mg)</strong><br/><em>Critical for thyroid receptor function. Even with adequate hormone levels, zinc deficiency prevents your cells from actually using the thyroid hormone available.</em></p><p><strong>L-Tyrosine (500mg)</strong><br/><em>The amino acid precursor your thyroid uses to manufacture hormones. Supports mental clarity and helps combat brain fog.</em></p><p><strong>Ashwagandha (300mg)</strong><br/><em>Adaptogenic herb that helps regulate stress hormones (cortisol) which can block thyroid function. Reduces inflammation and protects thyroid tissue.</em></p><p><strong>Vitamin B12 (Methylcobalamin - 100mcg)</strong><br/><em>Active form for better absorption. Supports energy production and helps reverse the fatigue associated with poor thyroid function.</em></p><p><strong>Magnesium (50mg)</strong><br/><em>Required for over 300 enzymatic reactions including thyroid hormone production and T4 to T3 conversion.</em></p><p><strong>Copper (1mg)</strong><br/><em>Works synergistically with zinc for optimal thyroid receptor sensitivity. Proper copper-zinc balance is crucial.</em></p><p><strong>Manganese (2mg)</strong><br/><em>Supports thyroid hormone synthesis and protects against oxidative stress that damages thyroid tissue.</em></p><p><strong>Vitamin D3 (1000 IU)</strong><br/><em>Modulates immune function and reduces thyroid antibodies in autoimmune conditions like Hashimoto's.</em></p>",
-            "question_4": "",
-            "answer_4": "",
-            "question_5": "",
-            "answer_5": "",
-            "question_6": "",
-            "answer_6": "",
-            "question_7": "",
-            "answer_7": "",
-            "question_8": "",
-            "answer_8": "",
-            "question_9": "",
-            "answer_9": "",
-            "question_10": "",
-            "answer_10": ""
-          }
-        },
-        "customer_review_NUEEPD": {
-          "type": "customer_review",
-          "disabled": true,
-          "settings": {
-            "reviewer_name": "Lauren J.",
-            "review_text": "\"Wish I'd found this 3 years ago instead of suffering while my doctor kept increasing my Levothyroxine dose. Peak Form fixed in weeks what years of medication adjustments couldn't.\"",
-            "rating": 5,
-            "avatar_url": "shopify://shop_images/Untitled_design_12.png",
-            "background_color_start": "#ffffff",
-            "background_color_end": "#fdffff",
-            "text_color": "#000000",
-            "border_color": "#dcdcdc",
-            "border_radius": 8,
-            "border_style": "dashed",
-            "show_shadow": true,
-            "star_color": "#ffb800",
-            "reviewer_name_size": 16,
-            "review_text_size": 14,
-            "star_size": 18,
-            "avatar_size_desktop": 50,
-            "avatar_size_mobile": 40,
-            "margin_top": 5,
-            "margin_right": 0,
-            "margin_bottom": 0,
-            "margin_left": 0,
-            "verified_icon_color": "#17433c",
-            "review_text_color": "#666666"
-          }
-        },
-        "carousel_default_video_KAaPQx": {
-          "type": "carousel_default_video",
-          "disabled": true,
-          "settings": {
-            "video": "shopify://files/videos/Testimonial 2.mp4",
-            "enable_autoplay": false,
-            "margin_top": 0,
-            "margin_bottom": 0
-          }
-        },
-        "carousel_default_video_cg8RWh": {
-          "type": "carousel_default_video",
-          "settings": {
-            "video": "shopify://files/videos/5.mp4",
-            "enable_autoplay": false,
-            "margin_top": 0,
-            "margin_bottom": 0
-          }
-        },
-        "carousel_default_video_xyTiTc": {
-          "type": "carousel_default_video",
-          "settings": {
-            "video": "shopify://files/videos/1.mp4",
-            "enable_autoplay": false,
-            "margin_top": 0,
-            "margin_bottom": 0
-          }
-        },
-        "carousel_default_video_xwytP7": {
-          "type": "carousel_default_video",
-          "settings": {
-            "video": "shopify://files/videos/3.mp4",
-            "enable_autoplay": false,
-            "margin_top": 0,
-            "margin_bottom": 0
-          }
-        },
-        "carousel_default_video_Wex9Ac": {
-          "type": "carousel_default_video",
-          "settings": {
-            "video": "shopify://files/videos/6.mp4",
-            "enable_autoplay": false,
-            "margin_top": 0,
-            "margin_bottom": 0
-          }
-        },
-        "carousel_default_video_7TbFhp": {
-          "type": "carousel_default_video",
-          "settings": {
-            "video": "shopify://files/videos/2.mp4",
-            "enable_autoplay": false,
-            "margin_top": 0,
-            "margin_bottom": 0
-          }
-        },
-        "carousel_default_video_EhQCpN": {
-          "type": "carousel_default_video",
-          "settings": {
-            "video": "shopify://files/videos/7.mp4",
-            "enable_autoplay": false,
-            "margin_top": 0,
-            "margin_bottom": 0
-          }
-        },
-        "video_carousel_standalone_D4NUyV": {
-          "type": "video_carousel_standalone",
-          "settings": {
-            "heading": "They didn't believe it until they tried it",
-            "heading_size": 24,
-            "heading_color": "#333333",
-            "scrollbar_color": "#04c7ff",
-            "disable_sound_controls": false,
-            "enable_autoplay": false,
-            "show_sound_controls_autoplay": true,
-            "play_button_size": 30,
-            "sound_button_size": 30,
-            "play_button_bg_color": "#000000",
-            "play_button_bg_opacity": 35,
-            "sound_button_bg_color": "#000000",
-            "sound_button_bg_opacity": 35,
-            "hide_scrollbar": false,
-            "video_size": 150,
-            "show_social_badge": false,
-            "social_platform": "tiktok",
-            "view_count": 56,
-            "badge_text": "Over",
-            "badge_suffix": "M Views On TikTok",
-            "use_gradient_text": false,
-            "badge_background_color": "#f8f9fa",
-            "badge_text_color": "#262626",
-            "margin_top": 0,
-            "margin_bottom": 0
+            "asset": "pf-cy-ph-ship.webp",
+            "icon": "shield",
+            "heading": "Shipping and Returns",
+            "body": "<p>Every order ships with tracking, and you’ll get an email as soon as it’s on its way. Try it for 60 days. If it’s not right for you, email us for a full refund.</p>",
+            "open": false
           }
         }
       },
       "block_order": [
-        "image_rating_XwBPCf",
-        "title_4EWLUd",
-        "custom_text_J8Ktax",
-        "product_labels_jdfcBp",
-        "custom_text_6YXX6M",
-        "benefits_grid_ctqj9a",
-        "price_7zTVKn",
-        "divider_GMhbbb",
-        "simple_variant_picker_pLVeJq",
-        "add_to_cart_7nhY9K",
-        "replica_warning_fcr9fD",
-        "quantity_break_NB4zn4",
-        "custom_text_j66QHG",
-        "shipping_notice_Ww4Tmk",
-        "custom_text_WQxf6k",
-        "payment_icons_mUTLJB",
-        "custom_text_aydtLN",
-        "premium_attachment_kit_z4PRCG",
-        "facebook_comment_GpTXe7",
-        "product_upsell_qmfUxR",
-        "product_faq_R9JzNF",
-        "customer_review_NUEEPD",
-        "carousel_default_video_KAaPQx",
-        "carousel_default_video_cg8RWh",
-        "carousel_default_video_xyTiTc",
-        "carousel_default_video_xwytP7",
-        "carousel_default_video_Wex9Ac",
-        "carousel_default_video_7TbFhp",
-        "carousel_default_video_EhQCpN",
-        "video_carousel_standalone_D4NUyV"
+        "bul1",
+        "bul2",
+        "bul3",
+        "bul4",
+        "tier1",
+        "tier2",
+        "tier3",
+        "acc1",
+        "acc2",
+        "acc3",
+        "acc4"
       ],
-      "custom_css": [
-        ".button-icon {color: #17433c !important;}",
-        ".imgr-rating-text {margin-left: 8px;}"
-      ],
-      "name": "Product Details",
       "settings": {
-        "use_theme_colors": false,
-        "current_product": "advanced-hip-joint-support",
-        "section_bg_color": "#ffffff",
-        "blocks_spacing": 4,
-        "text_color": "#000000",
-        "accent_color": "#ef4a65",
-        "divider_color": "#eeeeee",
-        "show_product_info": true,
-        "show_product_gallery": true,
-        "show_product_variants": true,
-        "thumbnail_border_color": "#eeeeee",
-        "thumbnail_active_border_color": "#c6fa54",
-        "thumbnails_include_section_padding": false,
-        "dots_color": "#cccccc",
-        "enable_full_width_image": false,
-        "enable_mobile_full_width_image": false,
-        "image_aspect_ratio": "1:1",
-        "hide_thumbnails": false,
-        "dot_size": 8,
-        "dot_color": "#cccccc",
-        "dot_active_color": "#000000",
-        "show_desktop_arrows": false,
-        "desktop_arrow_background": "#ffffff",
-        "desktop_arrow_border": "#e0e0e0",
-        "desktop_arrow_icon": "#000000",
-        "desktop_arrow_hover_background": "#f5f5f5",
-        "desktop_arrow_hover_border": "#d0d0d0",
-        "arrow_border_radius": 50,
-        "arrow_opacity": 90,
-        "desktop_arrow_placement": "overlaid",
-        "show_mobile_arrows": false,
-        "mobile_arrow_placement": "overlaid",
-        "mobile_thumbnails_2x2_grid": true,
-        "hide_thumbnails_mobile": false,
-        "thumbnails_left_column_desktop": false,
-        "main_image_portrait_adaptation": false
+        "accent": "#8c1714",
+        "gold": "#c9a24a",
+        "selected_bg": "#f8e7e3",
+        "gallery_assets": "pf-cy-gallery-1.webp, pf-cy-gallery-2.webp, pf-cy-gallery-3.webp, pf-cy-gallery-4.webp, pf-cy-gallery-5.webp, pf-cy-gallery-6.webp, pf-cy-gallery-7.webp, pf-cy-gallery-8.webp, pf-cy-gallery-9.webp, pf-cy-gallery-10.webp",
+        "rating_text": "",
+        "title_override": "PeakForm Cayenne 12-in-1 Circulation Complex",
+        "subtitle": "<p>Fire for the tiny vessels that feed your eyes, hands and feet. <strong>Equal to 3,000 mg of cayenne in one softgel a day.</strong>*</p>",
+        "show_stock": false,
+        "batch_size": 500,
+        "stock_label": "Current batch",
+        "low_stock_threshold": 50,
+        "low_stock_text": "Low Stock - Only [n] Left",
+        "tiers_heading": "LIMITED TIME OFFER",
+        "badge_text": "Limited Time - Save [x]%",
+        "save_word": "You save",
+        "sub_mode": "always",
+        "subscription_default": true,
+        "sub_heading": "Save 25% Extra with Automatic Refills",
+        "sub_text": "Zero Commitment | Cancel Anytime",
+        "atc_label": "Add to cart",
+        "soldout_label": "Sold out",
+        "atc_subline": "60-Day Money-Back Guarantee",
+        "refill_1": "Refills Ship Every 4 Weeks",
+        "refill_1_icon": "refresh",
+        "refill_2": "Stop or Cancel Anytime",
+        "refill_2_icon": "clock",
+        "refill_sub_only": true,
+        "guarantee_days": 60,
+        "guarantee_title": "60-Day Money-Back Guarantee",
+        "guarantee_text": "Take Cayenne daily for up to 60 days. If you’re not happy, contact us for a full refund.",
+        "notice_title": "-",
+        "notice_text": "",
+        "disclaimer": "-",
+        "trust_heading": "Why Trust Peak Form Cayenne?",
+        "trust_overlay_a": "#2a0907",
+        "trust_overlay_b": "#8c1714",
+        "videos_heading": "What our customers are saying:",
+        "show_sticky": true
       }
     },
-    "scrolling_features_bar_QmiYpj": {
-      "type": "scrolling-features-bar",
-      "blocks": {
-        "feature_item_7XW7dh": {
-          "type": "feature_item",
-          "settings": {
-            "text": "Clinically tested formula",
-            "icon_type": "image",
-            "icon": "",
-            "icon_image": "shopify://shop_images/labs_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.png"
-          }
-        },
-        "feature_item_C6mTeB": {
-          "type": "feature_item",
-          "settings": {
-            "text": "60 Day Gurantee",
-            "icon_type": "image",
-            "icon": "",
-            "icon_image": "shopify://shop_images/verified_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.png"
-          }
-        },
-        "feature_item_QmkG6D": {
-          "type": "feature_item",
-          "disabled": true,
-          "settings": {
-            "text": "CRAFTED BY PET SCIENTISTS",
-            "icon_type": "svg",
-            "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 640 640\"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d=\"M333.4 66.9C329.2 65 324.7 64 320 64C315.3 64 310.8 65 306.6 66.9L118.3 146.8C96.3 156.1 79.9 177.8 80 204C80.5 303.2 121.3 484.7 293.6 567.2C310.3 575.2 329.7 575.2 346.4 567.2C518.8 484.7 559.6 303.2 560 204C560.1 177.8 543.7 156.1 521.7 146.8L333.4 66.9zM224.9 350.2C229.7 351.4 234.8 352 240 352C275.3 352 304 323.3 304 288L304 224L348.2 224C360.3 224 371.4 230.8 376.8 241.7L384 256L448 256C456.8 256 464 263.2 464 272L464 304C464 348.2 428.2 384 384 384L336 384L336 434.7C336 442 330.1 448 322.7 448C320.9 448 319.1 447.6 317.5 446.9L218.8 404.6C212.2 401.8 208 395.3 208 388.2C208 385.4 208.6 382.7 209.9 380.2L224.9 350.2zM224 224L272 224L272 288C272 305.7 257.7 320 240 320C222.3 320 208 305.7 208 288L208 240C208 231.2 215.2 224 224 224zM352 272C352 263.2 344.8 256 336 256C327.2 256 320 263.2 320 272C320 280.8 327.2 288 336 288C344.8 288 352 280.8 352 272z\"></path></svg>"
-          }
-        }
+    "reviews": {
+      "type": "pf-bs-reviews",
+      "settings": {
+        "bg": "soft",
+        "rating_text": "",
+        "rating_stars": 0,
+        "eyebrow": "In their own words",
+        "heading": "You’re not the only one feeling this",
+        "lead": "Real words from people living with diabetes and changing vision.",
+        "speed": 60,
+        "show_count": 6,
+        "more_label": "Read more stories",
+        "less_label": "Show fewer",
+        "chips": "Family\nDriving\nIndependence\nDoctor visits",
+        "all_label": "All"
       },
-      "block_order": [
-        "feature_item_7XW7dh",
-        "feature_item_C6mTeB",
-        "feature_item_QmkG6D"
-      ],
-      "name": "Scrolling Features Bar",
-      "settings": {
-        "use_theme_colors": false,
-        "vertical_padding": 15,
-        "item_gap": 60,
-        "mobile_item_gap": 30,
-        "font_size": 14,
-        "mobile_font_size": 12,
-        "letter_spacing": 0.5,
-        "uppercase_text": true,
-        "icon_size": 20,
-        "mobile_icon_size": 16,
-        "icon_spacing": 10,
-        "icon_type": "svg",
-        "slider_direction": "left",
-        "scrolling_velocity": 15,
-        "pause_on_hover": true,
-        "background_color": "#17433c",
-        "text_color": "#ffffff",
-        "icon_color": "#ffffff",
-        "use_gradient_background": false,
-        "background_gradient": ""
-      }
-    },
-    "customer_reviews_carousel_kLzV4E": {
-      "type": "customer-reviews-carousel",
       "blocks": {
-        "review_jiVQgM": {
+        "review1": {
           "type": "review",
           "settings": {
-            "review_image": "shopify://shop_images/WBx3bKZbWrqmk33yljpjk.png",
-            "image_position": "center center",
-            "wrap_image": true,
-            "rating": 5,
-            "review_text": "Wedding ring fits again for the first time in 2 years. Face isn't puffy anymore—I actually have cheekbones again. Down 29 lbs in 10 months and my clothes fit like they used to. My sister saw me at Thanksgiving and asked if I'd gotten 'work done.' Nope. Just finally fixed the Reverse T3 problem no doctor would acknowledge.",
-            "reviewer_name": "Nancy J.",
-            "reviewer_age": "35",
-            "show_verified_badge": true,
-            "show_purchased_product": true,
-            "product_reference": "peak-form-thyroid-support",
-            "product_title": "Product Name",
-            "product_price": "$29.99",
-            "product_compare_price": "$39.99",
-            "show_purchase_date": true,
-            "purchase_date": "March 14th, 2025"
+            "stars": 0,
+            "title": "Missing the Little Things",
+            "text": "I think what hurts the most is not being able to see my grandbabies’ faces when they’re sitting across from me. It’s the little things you never think twice about until they’re slowly taken away from you.",
+            "name": "Patricia M.",
+            "tag": "Family",
+            "verified": false
           }
         },
-        "review_wRrC7p": {
+        "review2": {
           "type": "review",
           "settings": {
-            "review_image": "shopify://shop_images/tkyA8XlzI8_hCUtLUNIDS_1.png",
-            "image_position": "center center",
-            "wrap_image": true,
-            "rating": 5,
-            "review_text": "Lost the bloat in week one—woke up with a flat stomach for the first time in forever. Lost 7 lbs by week four. Lost the guilt about eating by week six. I used to feel like I had to apologize for every bite of food I put in my mouth. Now I'm down 24 pounds in 9 months eating PASTA AGAIN! That freedom is priceless.",
-            "reviewer_name": "Melissa T",
-            "reviewer_age": "39",
-            "show_verified_badge": true,
-            "show_purchased_product": true,
-            "product_reference": "peak-form-thyroid-support",
-            "product_title": "Product Name",
-            "product_price": "$29.99",
-            "product_compare_price": "$39.99",
-            "show_purchase_date": true,
-            "purchase_date": "July 2nd, 2025"
+            "stars": 0,
+            "title": "Giving Up Driving",
+            "text": "The day I handed my car keys to my wife was the day it really hit me. I’ve been independent my whole life and now I have to ask someone to take me to the grocery store.",
+            "name": "Robert H.",
+            "tag": "Driving",
+            "verified": false
           }
         },
-        "review_jtYYCY": {
+        "review3": {
           "type": "review",
           "settings": {
-            "review_image": "shopify://shop_images/LGSZV9QTBw8Rw4JdmHh-0.png",
-            "image_position": "center center",
-            "wrap_image": true,
-            "rating": 5,
-            "review_text": "I can't even f*kin believe this is true but with 1 year on this supplement and eating more food. i've lost 34 pounds. After 3 years of gaining weight on 1,200 calories a day, I almost cried when the scale finally moved. My doctor kept telling me to 'eat less and exercise more'—I was already starving myself. Turns out my body wasn't broken. My Reverse T3 was.",
-            "reviewer_name": "Sarah M",
-            "reviewer_age": "31",
-            "show_verified_badge": true,
-            "show_purchased_product": true,
-            "product_reference": "peak-form-thyroid-support",
-            "product_title": "Product Name",
-            "product_price": "$29.99",
-            "product_compare_price": "$39.99",
-            "show_purchase_date": true,
-            "purchase_date": "Jan 6th, 2025"
+            "stars": 0,
+            "title": "Doing Everything Right",
+            "text": "I watch what I eat, check my sugar every morning and never miss an eye appointment. It’s just so discouraging when you’re trying your hardest and your eyesight is still getting worse.",
+            "name": "Linda W.",
+            "tag": "Doctor visits",
+            "verified": false
           }
         },
-        "review_4bYnpy": {
+        "review4": {
           "type": "review",
-          "disabled": true,
           "settings": {
-            "review_image": "shopify://shop_images/MS5l31T.jpg",
-            "image_position": "center center",
-            "wrap_image": true,
-            "rating": 5,
-            "review_text": "Lost 11 pounds in the first month without changing anything else. My endo asked what I changed at my last appointment. I just smiled. After years of her telling me my 'labs look fine' while I gained 40 lbs, it felt good to finally prove something WAS wrong. Peak Form fixed what she couldn't even diagnose.",
-            "reviewer_name": "Jennifer L",
-            "reviewer_age": "52",
-            "show_verified_badge": true,
-            "show_purchased_product": true,
-            "product_reference": "peak-form-thyroid-support",
-            "product_title": "Product Name",
-            "product_price": "$29.99",
-            "product_compare_price": "$39.99",
-            "show_purchase_date": true,
-            "purchase_date": "Dec 15th, 2024"
+            "stars": 0,
+            "title": "Scared of What’s Next",
+            "text": "Some nights I just lay there wondering how much longer I’ll be able to see. I want to watch my grandchildren grow up and actually see their faces when they graduate.",
+            "name": "James T.",
+            "tag": "Family",
+            "verified": false
           }
         },
-        "review_nT4LC3": {
+        "review5": {
           "type": "review",
-          "disabled": true,
           "settings": {
-            "review_image": "shopify://shop_images/ZacV6MF_1.jpg",
-            "image_position": "center center",
-            "wrap_image": true,
-            "rating": 5,
-            "review_text": "Coworkers keep asking if I got on Ozempic. Nope—just finally fixed what was actually broken instead of masking the symptoms. Down 15 lbs, no nausea, no injections, and I'm eating more than I have in years. They want to know my secret. I tell them: stop starving yourself and fix your Reverse T3.",
-            "reviewer_name": "Susan P",
-            "reviewer_age": "45",
-            "show_verified_badge": true,
-            "show_purchased_product": true,
-            "product_reference": "peak-form-thyroid-support",
-            "product_title": "Product Name",
-            "product_price": "$29.99",
-            "product_compare_price": "$39.99",
-            "show_purchase_date": true,
-            "purchase_date": "August 17th, 2025"
+            "stars": 0,
+            "title": "Dreading Every Appointment",
+            "text": "I get a knot in my stomach every time I have an appointment with my retina specialist. I’m always hoping for good news but preparing myself for the opposite.",
+            "name": "Susan B.",
+            "tag": "Doctor visits",
+            "verified": false
+          }
+        },
+        "review6": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "Missing My Morning Routine",
+            "text": "I used to sit on the porch every morning with my coffee and newspaper. Now reading feels more like a chore than something I look forward to.",
+            "name": "Richard C.",
+            "tag": "Independence",
+            "verified": false
+          }
+        },
+        "review7": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "Feeling Like a Burden",
+            "text": "My daughter never complains about helping me but I hate having to ask her to read things for me. I miss being able to do things on my own.",
+            "name": "Helen R.",
+            "tag": "Independence",
+            "verified": false
+          }
+        },
+        "review8": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "Years of Regret",
+            "text": "I spent years thinking about what I should’ve done differently when I was diagnosed with diabetes. It’s hard not to look back and wish things had gone differently.",
+            "name": "Michael D.",
+            "tag": "Doctor visits",
+            "verified": false
+          }
+        },
+        "review9": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "Missing Nights Out",
+            "text": "I stopped driving after dark because the headlights made me so uncomfortable. Eventually I just started turning down dinner invitations altogether.",
+            "name": "Barbara S.",
+            "tag": "Driving",
+            "verified": false
+          }
+        },
+        "review10": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "Just Want My Independence",
+            "text": "I’m not asking for perfect eyesight. I just want to enjoy my retirement, work in my garage and spend time with my family without constantly worrying about my eyes.",
+            "name": "William P.",
+            "tag": "Independence",
+            "verified": false
           }
         }
       },
       "block_order": [
-        "review_jiVQgM",
-        "review_wRrC7p",
-        "review_jtYYCY",
-        "review_4bYnpy",
-        "review_nT4LC3"
-      ],
-      "name": "Customer Reviews",
-      "settings": {
-        "use_theme_colors": true,
-        "section_width": 1200,
-        "section_background": "#fffaf7",
-        "title_text": "Join Over 10,000+",
-        "accent_text": "Transformed Women",
-        "title_color": "#ef4a65",
-        "accent_color": "#000000",
-        "override_global_accent": false,
-        "accent_text_margin_left": 0,
-        "use_accent_gradient": false,
-        "accent_text_gradient": "linear-gradient(45deg, rgba(239, 74, 101, 1), rgba(255, 107, 157, 1) 100%)",
-        "accent_font_family": "inherit",
-        "accent_font_style": "normal",
-        "accent_font_weight": "inherit",
-        "custom_heading_styling": false,
-        "heading_font_size": 56,
-        "heading_font_size_mobile": 48,
-        "heading_line_height": 1.2,
-        "show_description": false,
-        "description_text": "See what our customers are saying about our products",
-        "description_color": "#000000",
-        "prev_button_bg": "#ffffff",
-        "prev_button_color": "#000000",
-        "prev_button_border": "#e0e0e0",
-        "next_button_bg": "#ef4a65",
-        "next_button_color": "#ffffff",
-        "next_button_border": "#ef4a65",
-        "button_horizontal_padding": 12,
-        "scroll_amount": 360,
-        "card_width": 390,
-        "card_border_radius": 10,
-        "card_border_color": "#e0e0e0",
-        "card_background": "#ffffff",
-        "card_margin_top": 0,
-        "card_margin_right": 0,
-        "card_margin_bottom": 0,
-        "card_margin_left": 0,
-        "star_filled_color": "#ffc107",
-        "star_empty_color": "#e0e0e0",
-        "carousel_review_star_size": 16,
-        "review_text_color": "#000000",
-        "review_text_size": 14,
-        "review_text_size_mobile": 12,
-        "reviewer_info_color": "#000000",
-        "reviewer_info_bg_color": "#f5f5f5",
-        "reviewer_info_font_size": 12,
-        "verified_badge_text": "Verified Buyer",
-        "verified_badge_color": "#ef4a65",
-        "verified_icon_color": "#ef4a65",
-        "verified_badge_font_size": 10,
-        "enable_reviewer_info_border": false,
-        "reviewer_info_border_width": 1,
-        "reviewer_info_border_style": "solid",
-        "reviewer_info_border_color": "#e0e0e0",
-        "reviewer_info_border_radius": 8,
-        "product_label": "Item Purchased",
-        "product_label_color": "#000000",
-        "product_title_color": "#000000",
-        "product_price_color": "#ef4a65",
-        "product_bg_color": "#f9f9f9",
-        "product_title_font_size": 12,
-        "product_price_font_size": 12,
-        "product_compare_price_font_size": 10,
-        "purchase_date_font_size": 10,
-        "product_border_color": "#eeeeee",
-        "product_border_width": 1,
-        "product_border_style": "solid",
-        "summary_star_color": "#ffbf00",
-        "summary_text_color": "#000000",
-        "rating_summary_text": "<p>Rated 4.8/5 based on +10,839 Total Ratings</p>",
-        "rating_summary_font_size": 13,
-        "rating_summary_bg_color": "#fef6e6",
-        "purchase_date_prefix": "Purchased on",
-        "purchase_date_color": "#000000",
-        "purchase_date_icon_color": "#000000",
-        "rating_summary_gradient": "",
-        "enable_rating_summary_border": false,
-        "rating_summary_border_width": 1,
-        "rating_summary_border_style": "solid",
-        "rating_summary_border_color": "#ffbf00",
-        "rating_summary_border_radius": 50
-      }
+        "review1",
+        "review2",
+        "review3",
+        "review4",
+        "review5",
+        "review6",
+        "review7",
+        "review8",
+        "review9",
+        "review10"
+      ]
     },
-    "statistics_column_yB6c6V": {
-      "type": "statistics-column",
+    "router": {
+      "type": "pf-bs-router",
+      "settings": {
+        "bg": "cream",
+        "eyebrow": "Sound familiar?",
+        "heading": "“Your sugar looks good.” So why do your eyes keep getting worse?",
+        "lead": "Tap each one. These are the signs people with diabetes keep hearing are “just age.”",
+        "summary": "If two or more of these sound like you, it’s not your fault. It’s your smallest blood vessels.",
+        "safety": "This isn’t a diagnosis. Changes in your vision can be serious. If you notice new floaters, dark spots, flashes or blurry patches, see your eye doctor right away, and keep every appointment and treatment you’re on.",
+        "link_text": "See how the 4-step formula works",
+        "link_url": "#reset"
+      },
       "blocks": {
-        "statistic_rBnNUB": {
-          "type": "statistic",
+        "zone1": {
+          "type": "zone",
           "settings": {
-            "number": "10k+",
-            "title": "Women Finally Losing Weight",
-            "description": "Join thousands who went from starving on 1,200 calories with zero results to losing weight eating real food"
+            "scene": "pf-cy-scene-eyes.webp",
+            "scene_alt": "Reading the morning paper through blur and floaters",
+            "scene_caption": "Your morning paper. The print swims and specks drift across it.",
+            "key": "eyes",
+            "label": "Eyes",
+            "asset": "pf-cy-scene-eyes.webp",
+            "icon": "sparkle",
+            "panel_heading": "The words won’t hold still",
+            "x": 50,
+            "y": 20,
+            "side": "right"
           }
         },
-        "statistic_LNWw9P": {
-          "type": "statistic",
+        "zone2": {
+          "type": "zone",
           "settings": {
-            "number": "76%",
-            "title": "Lost Weight Without Cutting Calories",
-            "description": "Finally saw the scale move after months of nothing"
+            "scene": "pf-cy-scene-night.webp",
+            "scene_alt": "Oncoming headlights bursting into glare on a dark road",
+            "scene_caption": "8 pm on a two-lane road. One set of headlights and the lane is gone.",
+            "key": "night",
+            "label": "Night driving",
+            "asset": "pf-cy-scene-night.webp",
+            "icon": "zap",
+            "panel_heading": "Headlights like explosions",
+            "x": 53,
+            "y": 67,
+            "side": "left"
           }
         },
-        "statistic_cKkNfx": {
-          "type": "statistic",
+        "zone3": {
+          "type": "zone",
           "settings": {
-            "number": "89%",
-            "title": "Report Metabolism Working Again",
-            "description": "Eating 1,600+ calories and still losing weight for the first time in yearsRetry"
+            "scene": "pf-cy-scene-hands.webp",
+            "scene_alt": "Pale cold hands wrapped around a mug of tea",
+            "scene_caption": "Both hands on the mug, and they still won’t warm up.",
+            "key": "hands",
+            "label": "Hands",
+            "asset": "pf-cy-scene-hands.webp",
+            "icon": "thermo",
+            "panel_heading": "Cold, tingling fingers",
+            "x": 48,
+            "y": 90,
+            "side": "left"
+          }
+        },
+        "zone4": {
+          "type": "zone",
+          "settings": {
+            "scene": "pf-cy-scene-energy.webp",
+            "scene_alt": "Slumped in an armchair at 3 pm next to a glucose meter",
+            "scene_caption": "3 pm. The list is still on the table and you can’t get out of the chair.",
+            "key": "energy",
+            "label": "Energy",
+            "asset": "pf-cy-scene-energy.webp",
+            "icon": "zap",
+            "panel_heading": "Tired by mid-afternoon",
+            "x": 62,
+            "y": 48,
+            "side": "right"
+          }
+        },
+        "zone5": {
+          "type": "zone",
+          "settings": {
+            "scene": "pf-cy-scene-feet.webp",
+            "scene_alt": "Wool socks and a hot water bottle under the quilt",
+            "scene_caption": "Wool socks, a hot water bottle, and your feet are still cold.",
+            "key": "feet",
+            "label": "Feet",
+            "asset": "pf-cy-scene-feet.webp",
+            "icon": "thermo",
+            "panel_heading": "Feet that never warm up",
+            "x": 24,
+            "y": 94,
+            "side": "right"
+          }
+        },
+        "symptom6": {
+          "type": "symptom",
+          "settings": {
+            "zone": "eyes",
+            "title": "Floaters and dark spots",
+            "quote": "It’s like looking through a dirty window",
+            "text": "Specks and cobwebs drifting across your sight, worse on a bright day. Your retina runs on some of the tiniest vessels in your body, and it notices first when blood flow struggles."
+          }
+        },
+        "symptom7": {
+          "type": "symptom",
+          "settings": {
+            "zone": "eyes",
+            "title": "Blurry patches that come and go",
+            "quote": "I need the magnifying glass for the newspaper now",
+            "text": "Reading glasses that worked last year don’t cut it anymore. Your grandkids’ faces look soft around the edges."
+          }
+        },
+        "symptom8": {
+          "type": "symptom",
+          "settings": {
+            "zone": "night",
+            "title": "Glare after dark",
+            "quote": "I handed my daughter the keys",
+            "text": "Headlights bloom into starbursts and the road disappears. Many people quietly stop driving at night and never tell anyone why."
+          }
+        },
+        "symptom9": {
+          "type": "symptom",
+          "settings": {
+            "zone": "hands",
+            "title": "Cold, pale fingers",
+            "quote": "My hands are always freezing",
+            "text": "Wrapping both hands around a mug just to feel them. Your fingertips sit at the very end of your circulation."
+          }
+        },
+        "symptom10": {
+          "type": "symptom",
+          "settings": {
+            "zone": "energy",
+            "title": "Running on empty",
+            "quote": "I’m wiped out by 3pm",
+            "text": "Every cell runs on the oxygen your blood carries. When flow is sluggish, the whole body feels it."
+          }
+        },
+        "symptom11": {
+          "type": "symptom",
+          "settings": {
+            "zone": "feet",
+            "title": "Cold or numb feet",
+            "quote": "Wool socks in July",
+            "text": "Feet that stay cold under the blanket, or feel like they’re wrapped in cotton. Same small vessels, different place."
           }
         }
       },
       "block_order": [
-        "statistic_rBnNUB",
-        "statistic_LNWw9P",
-        "statistic_cKkNfx"
-      ],
-      "name": "Statistics Column",
-      "settings": {
-        "use_theme_colors": false,
-        "override_theme_section_background": false,
-        "heading": "Real Customers",
-        "heading_accent": "Real Results",
-        "subtitle": "",
-        "heading_color": "#000000",
-        "heading_size_mobile": 28,
-        "heading_size_desktop": 36,
-        "subtitle_color": "#666666",
-        "subtitle_size_mobile": 14,
-        "subtitle_size_desktop": 16,
-        "override_global_accent": false,
-        "accent_color": "#ef4a65",
-        "use_accent_gradient": true,
-        "accent_text_gradient": "linear-gradient(91deg, rgba(23, 67, 60, 1), rgba(42, 107, 95, 1) 50%, rgba(61, 148, 136, 1) 100%)",
-        "accent_text_margin_left": 0,
-        "accent_font_family": "inherit",
-        "accent_font_style": "normal",
-        "accent_font_weight": "inherit",
-        "number_color": "#000000",
-        "number_gradient": "linear-gradient(91deg, rgba(23, 67, 60, 1), rgba(42, 107, 95, 1) 50%, rgba(61, 148, 136, 1) 100%)",
-        "number_size_mobile": 36,
-        "number_size_desktop": 48,
-        "title_color": "#000000",
-        "title_size_mobile": 18,
-        "title_size_desktop": 22,
-        "title_line_height": 1.2,
-        "description_color": "#666666",
-        "description_size_mobile": 14,
-        "description_size_desktop": 16,
-        "description_line_height": 1.4,
-        "enable_two_column_layout": false,
-        "center_text_vertically": false,
-        "enable_counter_animation": true,
-        "contain_section": false,
-        "container_padding_top": 40,
-        "container_padding_right": 40,
-        "container_padding_bottom": 40,
-        "container_padding_left": 40,
-        "container_padding_top_mobile": 20,
-        "container_padding_right_mobile": 20,
-        "container_padding_bottom_mobile": 0,
-        "container_padding_left_mobile": 20,
-        "container_border_radius": 12,
-        "container_background": "linear-gradient(180deg, rgba(255, 255, 255, 1), rgba(248, 248, 248, 1) 100%)",
-        "enable_border": false,
-        "border_width": 1,
-        "border_style": "solid",
-        "border_color": "#e5e7eb",
-        "enable_shadow": false,
-        "section_padding_top_desktop": 0,
-        "section_padding_bottom_desktop": 0,
-        "section_padding_left_desktop": 15,
-        "section_padding_right_desktop": 15,
-        "section_padding_top_mobile": 0,
-        "section_padding_bottom_mobile": 0,
-        "section_padding_left_mobile": 15,
-        "section_padding_right_mobile": 15,
-        "image": "shopify://shop_images/Screenshot_2026-01-28_at_11.53.00_PM_c58a651a-571e-4ba1-9536-080f718111c2.png",
-        "image_border_radius": 8,
-        "image_position_desktop": "right",
-        "image_position_mobile": "above",
-        "show_disclaimer": false,
-        "disclaimer_text": "* Based on internal studies and customer feedback surveys.",
-        "disclaimer_color": "#666666",
-        "disclaimer_icon_color": "#007acc",
-        "disclaimer_background_color": "#f8f8f8",
-        "disclaimer_size_mobile": 12,
-        "disclaimer_size_desktop": 14,
-        "disclaimer_line_height": 1,
-        "disclaimer_padding_top": 0,
-        "disclaimer_padding_bottom": 0,
-        "disclaimer_padding_left": 0,
-        "disclaimer_padding_right": 16,
-        "disclaimer_border_radius": 8,
-        "disclaimer_border_style": "none",
-        "disclaimer_border_width": 1,
-        "disclaimer_border_color": "#ffffff",
-        "padding_top": 0,
-        "padding_bottom": 36,
-        "section_background": "linear-gradient(180deg, rgba(255, 255, 255, 1) 100%, rgba(255, 250, 247, 1) 100%)",
-        "divider_color": "#e0e0e0"
-      }
+        "zone1",
+        "zone2",
+        "zone3",
+        "zone4",
+        "zone5",
+        "symptom6",
+        "symptom7",
+        "symptom8",
+        "symptom9",
+        "symptom10",
+        "symptom11"
+      ]
     },
-    "product_benefits_LQxdTf": {
-      "type": "product-benefits",
+    "system": {
+      "type": "pf-bs-system",
+      "settings": {
+        "bg": "white",
+        "eyebrow": "The part an A1C number doesn’t show",
+        "heading": "Diabetes isn’t just a sugar problem. It’s a <em>blood vessel</em> problem.",
+        "split_heading": "You did everything you were told.",
+        "split_text": "<p>You cut the carbs. You checked your sugar. You heard <strong>“your numbers look good.”</strong> And your eyes still got worse at the next visit.</p><p>Here’s what nobody explains in that office. Your retina is fed by some of the smallest blood vessels in your body, and it uses more oxygen for its size than almost any tissue you have. Years of high blood sugar wear those vessel walls down until less blood gets through. A starved retina sends out an emergency signal to grow new vessels, but those new vessels are weak and leak. Lowering your sugar slows the wear. It doesn’t bring the flow back on its own.</p><p>That’s why we built a formula around one thing: <strong>supporting healthy blood flow to the small vessels.*</strong></p>",
+        "image": "pf-cy-portrait.webp",
+        "image_alt": "Woman in her sixties reading the morning paper on her porch",
+        "lead": ""
+      },
       "blocks": {
-        "benefit_6QJAh4": {
-          "type": "benefit",
+        "stat1": {
+          "type": "stat",
           "settings": {
-            "title": "Clinically Validated Formula",
-            "description": "Developed using proven thyroid research to restore energy, metabolism, and mental clarity fast.",
-            "benefit_color": "",
-            "benefit_description_color": "",
-            "use_image": true,
-            "icon_image": "shopify://shop_images/verified_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.png",
-            "preset_icon": "check",
-            "use_custom_icon": false,
-            "custom_icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z\"></path></svg>"
+            "asset": "pf-cy-stat-exam.webp",
+            "icon": "body",
+            "number": "1 in 4",
+            "text": "adults with diabetes over 40 already show signs of diabetic eye disease",
+            "source": "Zhang et al., JAMA, 2010"
           }
         },
-        "benefit_JgJ8HJ": {
-          "type": "benefit",
+        "stat2": {
+          "type": "stat",
           "settings": {
-            "title": "Pure, Targeted Ingredients",
-            "description": "Only the minerals and herbs your thyroid needs zero fillers, zero synthetic additives.",
-            "benefit_color": "",
-            "benefit_description_color": "",
-            "use_image": true,
-            "icon_image": "shopify://shop_images/verified_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.png",
-            "preset_icon": "clock",
-            "use_custom_icon": false,
-            "custom_icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z\"></path></svg>"
+            "asset": "pf-cy-stat-chart.webp",
+            "icon": "refresh",
+            "number": "#1",
+            "text": "cause of new blindness in working-age adults is diabetic eye disease",
+            "source": "National Eye Institute"
           }
         },
-        "benefit_aYcTKh": {
-          "type": "benefit",
+        "stat3": {
+          "type": "stat",
           "settings": {
-            "title": "Works With Your Medication",
-            "description": "Natural thyroid support that enhances your existing treatment without doctor visits or prescriptions.",
-            "benefit_color": "",
-            "benefit_description_color": "",
-            "use_image": true,
-            "icon_image": "shopify://shop_images/verified_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.png",
-            "preset_icon": "sparkle",
-            "use_custom_icon": false,
-            "custom_icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z\"></path></svg>"
+            "asset": "pf-cy-stat-3000.webp",
+            "icon": "shield",
+            "number": "3,000mg",
+            "text": "of cayenne equivalent in every single softgel",
+            "source": "300 mg cayenne from 3,000 mg fresh"
           }
         },
-        "benefit_qMM9zp": {
-          "type": "benefit",
+        "stat4": {
+          "type": "stat",
           "settings": {
-            "title": "10,000+ Success Stories",
-            "description": "Join thousands who went from exhausted and struggling to energized and thriving in under 30 days.",
-            "benefit_color": "",
-            "benefit_description_color": "",
-            "use_image": true,
-            "icon_image": "shopify://shop_images/verified_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.png",
-            "preset_icon": "heart",
-            "use_custom_icon": false,
-            "custom_icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z\"></path></svg>"
+            "asset": "pf-cy-stat-12.webp",
+            "icon": "seed",
+            "number": "12-in-1",
+            "text": "cayenne, beetroot, hawthorn, black pepper, D3, K2 and more",
+            "source": "Every dose on the label"
+          }
+        },
+        "pill5": {
+          "type": "pill",
+          "settings": {
+            "bad": "Floaters",
+            "good": "Healthy blood flow*",
+            "x": -4,
+            "y": 20
+          }
+        },
+        "pill6": {
+          "type": "pill",
+          "settings": {
+            "bad": "Cold feet",
+            "good": "Circulation support*",
+            "x": 52,
+            "y": 36
+          }
+        },
+        "pill7": {
+          "type": "pill",
+          "settings": {
+            "bad": "Tired eyes",
+            "good": "Antioxidant support*",
+            "x": -6,
+            "y": 58
+          }
+        },
+        "pill8": {
+          "type": "pill",
+          "settings": {
+            "bad": "Low energy",
+            "good": "Supports energy*",
+            "x": 50,
+            "y": 80
           }
         }
       },
       "block_order": [
-        "benefit_6QJAh4",
-        "benefit_JgJ8HJ",
-        "benefit_aYcTKh",
-        "benefit_qMM9zp"
-      ],
-      "name": "Product Benefits",
-      "settings": {
-        "padding_top": 50,
-        "padding_bottom": 50,
-        "padding_left": 25,
-        "padding_right": 25,
-        "image_position_desktop": "right",
-        "heading_size_mobile": 34,
-        "heading_size_desktop": 35,
-        "subtitle_size_mobile": 13,
-        "subtitle_size_desktop": 13,
-        "benefit_title_size_mobile": 14,
-        "benefit_title_size_desktop": 14,
-        "benefit_description_size_mobile": 12,
-        "benefit_description_size_desktop": 12,
-        "accent_color": "#17433c",
-        "use_theme_colors": true,
-        "override_global_accent": false,
-        "accent_font_family": "inherit",
-        "accent_font_style": "normal",
-        "accent_font_weight": "inherit",
-        "use_accent_gradient": true,
-        "accent_text_gradient": "linear-gradient(91deg, rgba(23, 67, 60, 1), rgba(42, 107, 95, 1) 50%, rgba(61, 148, 136, 1) 100%)",
-        "accent_text_margin_left": 0,
-        "list_background": "linear-gradient(180deg, rgba(23, 67, 60, 1), rgba(240, 240, 240, 1) 100%)",
-        "list_border_radius": 20,
-        "border_color": "#e0e0e0",
-        "heading_accent": "Actually Works.",
-        "heading_regular": "Tested. Proven.",
-        "subtitle": "Peak Form is third-party verified by independent labs to confirm purity, potency, it does what we say it does.",
-        "show_image": true,
-        "media_type": "image",
-        "feature_image": "shopify://shop_images/Untitled_design_35.png",
-        "image_alt": "Feature product image",
-        "video_autoplay": true,
-        "video_muted": true,
-        "video_loop": true,
-        "video_controls": false,
-        "heading_color": "#000000",
-        "subtitle_color": "#000000",
-        "description_color": "#000000",
-        "section_background": "linear-gradient(91deg, rgba(23, 67, 60, 1), rgba(42, 107, 95, 1) 50%, rgba(61, 148, 136, 1) 100%)"
-      }
+        "stat1",
+        "stat2",
+        "stat3",
+        "stat4",
+        "pill5",
+        "pill6",
+        "pill7",
+        "pill8"
+      ]
     },
-    "roadmap_p7J4ze": {
-      "type": "roadmap",
+    "loop": {
+      "type": "pf-bs-loop",
+      "settings": {
+        "bg": "cream",
+        "eyebrow": "Why it keeps getting worse",
+        "heading": "Every day adds a little more wear",
+        "lead": "None of this is your fault. Even small sugar spikes, every single day, keep grinding on the same tiny vessels.",
+        "ring_center": "The starvation loop",
+        "copy_heading": "Break the loop at the vessels",
+        "copy": "<p>Eye vitamins send nutrients through your blood, but they still need a way in. Lowering your sugar slows the damage, but it doesn’t reopen the flow by itself.</p><p>That’s the gap Peak Form Cayenne was made for: daily support for the circulation that carries everything else where it needs to go.*</p>"
+      },
       "blocks": {
-        "roadmap_step_mNfqGw": {
-          "type": "roadmap_step",
+        "trigger1": {
+          "type": "trigger",
           "settings": {
-            "badge_text": "",
-            "title": "Week 1",
-            "description": "<p>First signs Reverse T3 is clearing: Morning energy without 3 coffees, less afternoon brain fog, and stomach finally digesting food properly as metabolism begins to unlock.</p>",
-            "custom_icon": ""
+            "asset": "pf-cy-trig-meal.webp",
+            "title": "Sugar spikes",
+            "text": "Even the small ones after a normal dinner, every day for years."
           }
         },
-        "roadmap_step_6J78FM": {
-          "type": "roadmap_step",
+        "trigger2": {
+          "type": "trigger",
           "settings": {
-            "badge_text": "",
-            "title": "1 Month",
-            "description": "<p>Scale finally moves: Down 3-7 lbs without changing diet. Eating 1,400+ calories without gaining. Waking up rested instead of exhausted. Clothes feeling looser.</p><p></p>",
-            "custom_icon": ""
+            "asset": "pf-cy-trig-sit.webp",
+            "title": "Sitting more",
+            "text": "Less movement means slower circulation, especially in the hands and feet."
           }
         },
-        "roadmap_step_efcrMK": {
-          "type": "roadmap_step",
+        "trigger3": {
+          "type": "trigger",
           "settings": {
-            "badge_text": "",
-            "title": "2 Months",
-            "description": "<p>Metabolism reactivating: 8-15 lbs lost total. Can eat normal meals without instant weight gain. No more 2pm crashes. Body temperature normalizing after years of being freezing.</p><p></p>",
-            "custom_icon": ""
+            "asset": "pf-cy-trig-bp.webp",
+            "title": "Blood pressure",
+            "text": "Higher pressure adds stress to the same small vessel walls."
           }
         },
-        "roadmap_step_kXMpCy": {
-          "type": "roadmap_step",
+        "trigger4": {
+          "type": "trigger",
           "settings": {
-            "badge_text": "",
-            "title": "3 Months",
-            "description": "<p>Reverse T3 cleared: 12-23 lbs lost. Eating 1,600-1,800 calories and still losing. Energy lasts all day. Brain fog lifted. Feel like yourself again.</p>",
-            "custom_icon": ""
+            "asset": "pf-cy-trig-years.webp",
+            "title": "Years with diabetes",
+            "text": "The longer you’ve had it, the more those tiny vessels have taken."
           }
         },
-        "roadmap_step_rWhEck": {
-          "type": "roadmap_step",
+        "node5": {
+          "type": "node",
           "settings": {
-            "badge_text": "",
-            "title": "6 Months",
-            "description": "<p>Full metabolic restoration: 20-35 lbs lost. Maintaining weight on 2,000+ calories. Off the diet roller coaster. TSH may still read \"normal\" but your body finally works.</p>",
-            "custom_icon": ""
+            "label": "Wear",
+            "text": "Sugar grinds on small vessel walls"
           }
         },
-        "roadmap_step_M7Gq8g": {
-          "type": "roadmap_step",
+        "node6": {
+          "type": "node",
           "settings": {
-            "badge_text": "",
-            "title": "12 Months",
-            "description": "<p>Complete transformation: Reached goal weight. Metabolism permanently restored. Eating like a normal person. Energy, mood, and confidence fully returned.</p>",
-            "custom_icon": ""
+            "label": "Narrowing",
+            "text": "Less blood gets through"
+          }
+        },
+        "node7": {
+          "type": "node",
+          "settings": {
+            "label": "Starving",
+            "text": "The retina sends out alarm signals"
+          }
+        },
+        "node8": {
+          "type": "node",
+          "settings": {
+            "label": "Leaking",
+            "text": "Weak new vessels, floaters, blur"
           }
         }
       },
       "block_order": [
-        "roadmap_step_mNfqGw",
-        "roadmap_step_6J78FM",
-        "roadmap_step_efcrMK",
-        "roadmap_step_kXMpCy",
-        "roadmap_step_rWhEck",
-        "roadmap_step_M7Gq8g"
-      ],
-      "name": "Roadmap",
-      "settings": {
-        "use_theme_colors": false,
-        "contained_section": true,
-        "max_container_width": 1200,
-        "heading": "What to Expect From Daily Peak Form Use Ahead",
-        "subheading": "",
-        "heading_size": 26,
-        "heading_size_mobile": 28,
-        "subheading_size": 16,
-        "subheading_size_mobile": 14,
-        "step_title_size": 20,
-        "step_title_size_mobile": 18,
-        "step_description_size": 14,
-        "step_description_size_mobile": 13,
-        "accent_text": "",
-        "override_global_accent": false,
-        "use_accent_gradient": true,
-        "accent_text_gradient": "linear-gradient(135deg, rgba(76, 113, 107, 1), rgba(23, 67, 60, 1) 97%)",
-        "accent_color": "#17433c",
-        "accent_font_family": "inherit",
-        "accent_font_style": "normal",
-        "accent_font_weight": 700,
-        "image_position": "right",
-        "image_column_width": 40,
-        "text_column_width": 50,
-        "image_border_radius": 8,
-        "timeline_width": 2,
-        "timeline_border_radius": 2,
-        "show_badges": false,
-        "desktop_badge_font_size": 12,
-        "badge_font_size_mobile": 11,
-        "badge_border_radius": 50,
-        "badge_border_width": 1,
-        "badge_border_style": "solid",
-        "badge_border_color": "#4caf50",
-        "desktop_content_alignment": "center",
-        "mobile_content_alignment": "center",
-        "roadmap_item_spacing_desktop": 40,
-        "roadmap_item_spacing_mobile": 30,
-        "enable_spacing": true,
-        "section_spacing_desktop": 72,
-        "section_spacing_mobile": 36,
-        "section_background": "linear-gradient(100deg, rgba(255, 255, 255, 1) 100%, rgba(255, 250, 247, 1) 100%)",
-        "text_color": "#17433c",
-        "heading_color": "#17433c",
-        "subheading_color": "#17433c",
-        "step_title_color": "#17433c",
-        "step_description_color": "#121212",
-        "timeline_color": "#17433c",
-        "circle_color": "#17433c",
-        "circle_icon_color": "#8fbc8f",
-        "badge_background": "#17433c",
-        "badge_text_color": "#ffffff"
-      }
+        "trigger1",
+        "trigger2",
+        "trigger3",
+        "trigger4",
+        "node5",
+        "node6",
+        "node7",
+        "node8"
+      ]
     },
-    "product_comparison_yQQHmj": {
-      "type": "product-comparison",
+    "tried": {
+      "type": "pf-bs-tried",
+      "settings": {
+        "bg": "white",
+        "eyebrow": "If you’re here, you’ve probably already tried...",
+        "heading": "Everything except the blood flow",
+        "closing": "It was never about willpower. Your smallest vessels need support, every single day.",
+        "button": "Try Peak Form Cayenne",
+        "button_url": "#pfm-top",
+        "guarantee_line": "60-day money-back guarantee"
+      },
       "blocks": {
-        "product_column_ncVeR4": {
-          "type": "product_column",
+        "card1": {
+          "type": "card",
           "settings": {
-            "product_name": "Peak Form",
-            "product_subtitle": "$27",
-            "product_image": "shopify://shop_images/Untitled_design_15_1.png",
-            "product_image_size": 120,
-            "product_image_size_tablet": 60,
-            "product_image_size_mobile": 70,
-            "subtitle_custom_icon": "",
-            "show_subtitle_icon": true,
-            "use_subtitle_background": true,
-            "subtitle_border_color": "#ffffff",
-            "highlight_column": true,
-            "highlight_color": "#17433c",
-            "use_highlight_gradient": true,
-            "highlight_gradient_start_color": "#17433c",
-            "highlight_gradient_end_color": "#4c716b",
-            "highlight_gradient_angle": 95,
-            "subtitle_glass_color": "#17433c",
-            "subtitle_icon_color": "#000000"
+            "asset": "pf-cy-tried-vitamins.webp",
+            "title": "Eye vitamins",
+            "text": "Lutein and zeaxanthin are good nutrients. They still have to travel through your blood to get there."
           }
         },
-        "product_column_wXYaNH": {
-          "type": "product_column",
+        "card2": {
+          "type": "card",
           "settings": {
-            "product_name": "Ozempic",
-            "product_subtitle": "$900~",
-            "product_image": "shopify://shop_images/ozempic-header-desktop_2x_85d56d91-0c49-4537-a10c-a0872b17b275.webp",
-            "product_image_size": 80,
-            "product_image_size_tablet": 70,
-            "product_image_size_mobile": 80,
-            "subtitle_custom_icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"12\" height=\"12\" viewbox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M22 15h-3V3h3a1 1 0 0 0 1-1V1a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v1a1 1 0 0 0 1 1h3v12H7a1 1 0 0 0-1 1v1a1 1 0 0 0 1 1h5.09l-.58 3.33a1 1 0 0 0 1 1.17h1a1 1 0 0 0 .95-.8l1.03-5.7H22a1 1 0 0 0 1-1v-1a1 1 0 0 0-1-1z\" transform=\"rotate(180, 12, 12)\"></path></svg>",
-            "show_subtitle_icon": false,
-            "use_subtitle_background": true,
-            "subtitle_border_color": "#000000",
-            "highlight_column": false,
-            "highlight_color": "#ffffff",
-            "use_highlight_gradient": false,
-            "highlight_gradient_start_color": "#ffffff",
-            "highlight_gradient_end_color": "#ffffff",
-            "highlight_gradient_angle": 45,
-            "subtitle_glass_color": "#ffffff",
-            "subtitle_icon_color": "#ffffff"
+            "asset": "pf-cy-tried-sugar.webp",
+            "title": "Perfect sugar numbers",
+            "text": "Your A1C finally came down. Your eyes didn’t get the memo."
           }
         },
-        "feature_row_qJDqe6": {
-          "type": "feature_row",
+        "card3": {
+          "type": "card",
           "settings": {
-            "feature_name": "Fixes Root Cause (Reverse T3)",
-            "show_icon": true,
-            "feature_icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M225.86,102.82c-3.77-3.94-7.67-8-9.14-11.57-1.36-3.27-1.44-8.69-1.52-13.94-.15-9.76-.31-20.82-8-28.51s-18.75-7.85-28.51-8c-5.25-.08-10.67-.16-13.94-1.52-3.56-1.47-7.63-5.37-11.57-9.14C146.28,23.51,138.44,16,128,16s-18.27,7.51-25.18,14.14c-3.94,3.77-8,7.67-11.57,9.14C88,40.64,82.56,40.72,77.31,40.8c-9.76.15-20.82.31-28.51,8S41,67.55,40.8,77.31c-.08,5.25-.16,10.67-1.52,13.94-1.47,3.56-5.37,7.63-9.14,11.57C23.51,109.72,16,117.56,16,128s7.51,18.27,14.14,25.18c3.77,3.94,7.67,8,9.14,11.57,1.36,3.27,1.44,8.69,1.52,13.94.15,9.76.31,20.82,8,28.51s18.75,7.85,28.51,8c5.25.08,10.67.16,13.94,1.52,3.56,1.47,7.63,5.37,11.57,9.14C109.72,232.49,117.56,240,128,240s18.27-7.51,25.18-14.14c3.94-3.77,8-7.67,11.57-9.14,3.27-1.36,8.69-1.44,13.94-1.52,9.76-.15,20.82-.31,28.51-8s7.85-18.75,8-28.51c.08-5.25.16-10.67,1.52-13.94,1.47-3.56,5.37-7.63,9.14-11.57C232.49,146.28,240,138.44,240,128S232.49,109.73,225.86,102.82Zm-52.2,6.84-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z\"></path></svg>",
-            "value_type": "checkmark",
-            "value_1": "yes",
-            "text_value_1": "",
-            "value_2": "no",
-            "text_value_2": ""
+            "asset": "pf-cy-tried-glasses.webp",
+            "title": "Stronger glasses",
+            "text": "Three pairs on the nightstand and a magnifying glass for the paper."
           }
         },
-        "feature_row_br337a": {
-          "type": "feature_row",
+        "card4": {
+          "type": "card",
           "settings": {
-            "feature_name": "No Nausea or Side Effects",
-            "show_icon": true,
-            "feature_icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M225.86,102.82c-3.77-3.94-7.67-8-9.14-11.57-1.36-3.27-1.44-8.69-1.52-13.94-.15-9.76-.31-20.82-8-28.51s-18.75-7.85-28.51-8c-5.25-.08-10.67-.16-13.94-1.52-3.56-1.47-7.63-5.37-11.57-9.14C146.28,23.51,138.44,16,128,16s-18.27,7.51-25.18,14.14c-3.94,3.77-8,7.67-11.57,9.14C88,40.64,82.56,40.72,77.31,40.8c-9.76.15-20.82.31-28.51,8S41,67.55,40.8,77.31c-.08,5.25-.16,10.67-1.52,13.94-1.47,3.56-5.37,7.63-9.14,11.57C23.51,109.72,16,117.56,16,128s7.51,18.27,14.14,25.18c3.77,3.94,7.67,8,9.14,11.57,1.36,3.27,1.44,8.69,1.52,13.94.15,9.76.31,20.82,8,28.51s18.75,7.85,28.51,8c5.25.08,10.67.16,13.94,1.52,3.56,1.47,7.63,5.37,11.57,9.14C109.72,232.49,117.56,240,128,240s18.27-7.51,25.18-14.14c3.94-3.77,8-7.67,11.57-9.14,3.27-1.36,8.69-1.44,13.94-1.52,9.76-.15,20.82-.31,28.51-8s7.85-18.75,8-28.51c.08-5.25.16-10.67,1.52-13.94,1.47-3.56,5.37-7.63,9.14-11.57C232.49,146.28,240,138.44,240,128S232.49,109.73,225.86,102.82Zm-52.2,6.84-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z\"></path></svg>",
-            "value_type": "checkmark",
-            "value_1": "yes",
-            "text_value_1": "Yes",
-            "value_2": "no",
-            "text_value_2": "No"
+            "asset": "pf-cy-tried-spice.webp",
+            "title": "Cayenne from the spice rack",
+            "text": "Dry kitchen powder with no stated potency. Capsaicin dissolves in fat, not water."
           }
         },
-        "feature_row_EUpcMz": {
-          "type": "feature_row",
+        "card5": {
+          "type": "card",
           "settings": {
-            "feature_name": "Keep Results After Stopping",
-            "show_icon": true,
-            "feature_icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M225.86,102.82c-3.77-3.94-7.67-8-9.14-11.57-1.36-3.27-1.44-8.69-1.52-13.94-.15-9.76-.31-20.82-8-28.51s-18.75-7.85-28.51-8c-5.25-.08-10.67-.16-13.94-1.52-3.56-1.47-7.63-5.37-11.57-9.14C146.28,23.51,138.44,16,128,16s-18.27,7.51-25.18,14.14c-3.94,3.77-8,7.67-11.57,9.14C88,40.64,82.56,40.72,77.31,40.8c-9.76.15-20.82.31-28.51,8S41,67.55,40.8,77.31c-.08,5.25-.16,10.67-1.52,13.94-1.47,3.56-5.37,7.63-9.14,11.57C23.51,109.72,16,117.56,16,128s7.51,18.27,14.14,25.18c3.77,3.94,7.67,8,9.14,11.57,1.36,3.27,1.44,8.69,1.52,13.94.15,9.76.31,20.82,8,28.51s18.75,7.85,28.51,8c5.25.08,10.67.16,13.94,1.52,3.56,1.47,7.63,5.37,11.57,9.14C109.72,232.49,117.56,240,128,240s18.27-7.51,25.18-14.14c3.94-3.77,8-7.67,11.57-9.14,3.27-1.36,8.69-1.44,13.94-1.52,9.76-.15,20.82-.31,28.51-8s7.85-18.75,8-28.51c.08-5.25.16-10.67,1.52-13.94,1.47-3.56,5.37-7.63,9.14-11.57C232.49,146.28,240,138.44,240,128S232.49,109.73,225.86,102.82Zm-52.2,6.84-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z\"></path></svg>",
-            "value_type": "checkmark",
-            "value_1": "yes",
-            "text_value_1": "Yes",
-            "value_2": "no",
-            "text_value_2": "No"
+            "asset": "pf-cy-tried-drops.webp",
+            "title": "Eye drops",
+            "text": "They soothe the surface. The problem is behind it."
           }
         },
-        "feature_row_ebtDje": {
-          "type": "feature_row",
+        "card6": {
+          "type": "card",
           "settings": {
-            "feature_name": "No Weekly Injections",
-            "show_icon": true,
-            "feature_icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M225.86,102.82c-3.77-3.94-7.67-8-9.14-11.57-1.36-3.27-1.44-8.69-1.52-13.94-.15-9.76-.31-20.82-8-28.51s-18.75-7.85-28.51-8c-5.25-.08-10.67-.16-13.94-1.52-3.56-1.47-7.63-5.37-11.57-9.14C146.28,23.51,138.44,16,128,16s-18.27,7.51-25.18,14.14c-3.94,3.77-8,7.67-11.57,9.14C88,40.64,82.56,40.72,77.31,40.8c-9.76.15-20.82.31-28.51,8S41,67.55,40.8,77.31c-.08,5.25-.16,10.67-1.52,13.94-1.47,3.56-5.37,7.63-9.14,11.57C23.51,109.72,16,117.56,16,128s7.51,18.27,14.14,25.18c3.77,3.94,7.67,8,9.14,11.57,1.36,3.27,1.44,8.69,1.52,13.94.15,9.76.31,20.82,8,28.51s18.75,7.85,28.51,8c5.25.08,10.67.16,13.94,1.52,3.56,1.47,7.63,5.37,11.57,9.14C109.72,232.49,117.56,240,128,240s18.27-7.51,25.18-14.14c3.94-3.77,8-7.67,11.57-9.14,3.27-1.36,8.69-1.44,13.94-1.52,9.76-.15,20.82-.31,28.51-8s7.85-18.75,8-28.51c.08-5.25.16-10.67,1.52-13.94,1.47-3.56,5.37-7.63,9.14-11.57C232.49,146.28,240,138.44,240,128S232.49,109.73,225.86,102.82Zm-52.2,6.84-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z\"></path></svg>",
-            "value_type": "checkmark",
-            "value_1": "yes",
-            "text_value_1": "Yes",
-            "value_2": "no",
-            "text_value_2": "No"
-          }
-        },
-        "feature_row_zrEGUK": {
-          "type": "feature_row",
-          "settings": {
-            "feature_name": "Under $40/month",
-            "show_icon": true,
-            "feature_icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M225.86,102.82c-3.77-3.94-7.67-8-9.14-11.57-1.36-3.27-1.44-8.69-1.52-13.94-.15-9.76-.31-20.82-8-28.51s-18.75-7.85-28.51-8c-5.25-.08-10.67-.16-13.94-1.52-3.56-1.47-7.63-5.37-11.57-9.14C146.28,23.51,138.44,16,128,16s-18.27,7.51-25.18,14.14c-3.94,3.77-8,7.67-11.57,9.14C88,40.64,82.56,40.72,77.31,40.8c-9.76.15-20.82.31-28.51,8S41,67.55,40.8,77.31c-.08,5.25-.16,10.67-1.52,13.94-1.47,3.56-5.37,7.63-9.14,11.57C23.51,109.72,16,117.56,16,128s7.51,18.27,14.14,25.18c3.77,3.94,7.67,8,9.14,11.57,1.36,3.27,1.44,8.69,1.52,13.94.15,9.76.31,20.82,8,28.51s18.75,7.85,28.51,8c5.25.08,10.67.16,13.94,1.52,3.56,1.47,7.63,5.37,11.57,9.14C109.72,232.49,117.56,240,128,240s18.27-7.51,25.18-14.14c3.94-3.77,8-7.67,11.57-9.14,3.27-1.36,8.69-1.44,13.94-1.52,9.76-.15,20.82-.31,28.51-8s7.85-18.75,8-28.51c.08-5.25.16-10.67,1.52-13.94,1.47-3.56,5.37-7.63,9.14-11.57C232.49,146.28,240,138.44,240,128S232.49,109.73,225.86,102.82Zm-52.2,6.84-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z\"></path></svg>",
-            "value_type": "checkmark",
-            "value_1": "yes",
-            "text_value_1": "Yes",
-            "value_2": "no",
-            "text_value_2": ""
+            "asset": "pf-cy-tried-waiting.webp",
+            "title": "“Let’s keep an eye on it”",
+            "text": "Another appointment, another “a little worse.” Keep going. Just don’t stop there."
           }
         }
       },
       "block_order": [
-        "product_column_ncVeR4",
-        "product_column_wXYaNH",
-        "feature_row_qJDqe6",
-        "feature_row_br337a",
-        "feature_row_EUpcMz",
-        "feature_row_ebtDje",
-        "feature_row_zrEGUK"
-      ],
-      "name": "Product Comparison",
-      "settings": {
-        "use_theme_colors": true,
-        "show_heading": true,
-        "title_part_1": "Goodbye",
-        "title_part_2": "Ozempic",
-        "title_part_1_color": "#17433c",
-        "title_part_2_color": "#17433c",
-        "subheading": "<p>Ozempic costs $1,000+/month, makes you nauseous, and the moment you stop? The weight comes right back.</p>",
-        "desktop_description": "",
-        "show_description_on_mobile": false,
-        "heading_size": 46,
-        "subheading_size": 16,
-        "heading_line_height": 1.2,
-        "subheading_color": "#17433c",
-        "desktop_description_size_mobile": 14,
-        "desktop_description_size_desktop": 16,
-        "override_global_accent": false,
-        "accent_text_margin_left": 3,
-        "use_accent_gradient": true,
-        "accent_text_gradient": "linear-gradient(91deg, rgba(23, 67, 60, 1), rgba(42, 107, 95, 1) 50%, rgba(61, 148, 136, 1) 100%)",
-        "accent_font_family": "inherit",
-        "accent_font_style": "normal",
-        "accent_font_weight": "inherit",
-        "table_column_width": 47,
-        "center_text_column_desktop": true,
-        "table_width": 1200,
-        "text_column_padding_mobile": 20,
-        "text_column_padding_desktop": 40,
-        "product_title_size": 21,
-        "subtitle_size": 12,
-        "feature_name_size": 16,
-        "text_value_size": 14,
-        "product_title_size_mobile": 16,
-        "subtitle_size_mobile": 10,
-        "feature_name_size_mobile": 12,
-        "text_value_size_mobile": 11,
-        "use_gradient_background": false,
-        "background_color": "#ffffff",
-        "gradient_direction": 90,
-        "gradient_color_1": "#ffffff",
-        "gradient_color_2": "#f5f5f5",
-        "text_color": "#17433c",
-        "subtitle_color": "#17433c",
-        "highlighted_text_color": "#ffffff",
-        "highlighted_subtitle_color": "#ffffff",
-        "highlighted_check_color": "#ffffff",
-        "highlighted_x_color": "#ffffff",
-        "border_color": "#eeeeee",
-        "icon_color": "#17433c",
-        "check_color": "#17433c",
-        "x_color": "#17433c",
-        "highlight_border_radius": 12,
-        "use_highlight_border": false,
-        "highlight_border_color": "#71e293",
-        "highlight_border_width": 1,
-        "unhighlighted_text_color": "#000000",
-        "unhighlighted_subtitle_color": "#000000",
-        "unhighlighted_icon_color": "rgba(0,0,0,0)",
-        "unhighlighted_check_color": "rgba(0,0,0,0)",
-        "unhighlighted_x_color": "rgba(0,0,0,0)"
-      }
+        "card1",
+        "card2",
+        "card3",
+        "card4",
+        "card5",
+        "card6"
+      ]
     },
-    "image_with_text_txrBn7": {
-      "type": "image-with-text",
+    "reset": {
+      "type": "pf-bs-reset",
+      "settings": {
+        "anchor": "reset",
+        "bg": "soft",
+        "eyebrow": "The 4-step circulation formula",
+        "heading": "Four steps. <em>One softgel.</em>",
+        "lead": "Hot cayenne sealed in oil, with the botanicals that help it work. Every dose on the label.",
+        "study_label": "See the research",
+        "promo_heading": "Why it has to be in oil",
+        "promo_text": "Capsaicin is fat-soluble. Dry spice-rack powder has no stated potency and nothing to carry it. Ours is sealed in a softgel with black pepper extract.",
+        "button": "Start my daily ritual",
+        "button_url": "#pfm-top",
+        "guarantee_line": "60-day money-back guarantee"
+      },
       "blocks": {
-        "subtitle_9BbH4c": {
-          "type": "subtitle",
+        "step1": {
+          "type": "step",
           "settings": {
-            "subtitle_text": "For decades, I watched my patients suffer. Doctors kept prescribing more levothyroxine while ignoring the real problem. So I dedicated my career to studying one thing: how to actually clear Reverse T3. That's why I formulated Peak Form.",
-            "subtitle_size": 1.5,
-            "subtitle_line_height": 1.4,
-            "use_theme_colors": false,
-            "subtitle_color": "#333333",
-            "margin_top": 10,
-            "margin_bottom": 0,
-            "use_background": false,
-            "background_color": "#f5f5f5",
-            "padding_vertical": 5,
-            "padding_horizontal": 10,
-            "border_radius": 4,
-            "border_width": 0,
-            "border_style": "solid",
-            "border_color": "#dddddd"
+            "label": "IGNITE",
+            "asset": "pf-cy-ing-cayenne.webp",
+            "tint": "#f8e1dc",
+            "name": "Cayenne",
+            "dose": "300 mg · from 3,000 mg fresh",
+            "text": "Capsaicin, the heat in cayenne, works on TRPV1 receptors in vessel walls that help them relax.*",
+            "study": "In lab and animal studies, dietary capsaicin activated TRPV1 on blood vessel walls, raised nitric oxide and improved vessel relaxation (Yang et al., Cell Metabolism, 2010). Human eye studies have not been done."
           }
         },
-        "paragraph_4gmEqa": {
-          "type": "paragraph",
+        "step2": {
+          "type": "step",
           "settings": {
-            "paragraph_text": "",
-            "margin_top": 0,
-            "margin_bottom": 0,
-            "paragraph_color": "#333333"
+            "label": "OPEN",
+            "asset": "pf-cy-ing-beet.webp",
+            "tint": "#f3dde4",
+            "name": "Beetroot",
+            "dose": "In the 50 mg botanical blend",
+            "text": "Natural nitrates your body converts into nitric oxide, the signal that relaxes vessels.*",
+            "study": "Dietary nitrate from beetroot juice raised nitric oxide and improved vessel function in adults (Kapil et al., Hypertension, 2015). Those studies used far larger amounts than a blend."
           }
         },
-        "dropdown_WTximG": {
-          "type": "dropdown",
+        "step3": {
+          "type": "step",
           "settings": {
-            "dropdown_title": "",
-            "accordion_mode": true,
-            "icon_size": 32,
-            "icon_border_radius": 4,
-            "item_1_title": "Selenium (200mcg)",
-            "item_1_svg": "",
-            "item_1_content": "<p>Powers the deiodinase enzymes that convert inactive T4 into active, fat-burning T3. Without adequate selenium, your thyroid medication literally cannot become the hormone that burns calories. 89% of hypothyroid women are deficient. Clinical studies show 200mcg is the optimal therapeutic dose—most supplements use 50mcg (label decoration).</p>",
-            "item_2_title": "Ashwagandha (300mg)",
-            "item_2_svg": "",
-            "item_2_content": "<p>When you're stressed or dieting, cortisol forces your body to convert T4 into Reverse T3 (broken keys) instead of real T3. Clinically proven to reduce cortisol by 27.9% in peer-reviewed studies. Shuts down the Reverse T3 factory at the source so you stop making broken keys that jam your metabolism.</p>",
-            "item_3_title": "L-Tyrosine (500mg)",
-            "item_3_svg": "",
-            "item_3_content": "<p>The amino acid precursor your thyroid uses to manufacture T3 and T4 hormones in the first place. Like trying to bake bread without flour—most hypothyroid patients are depleted from years of metabolic stress. 500mg provides the raw material your thyroid desperately needs.</p>",
-            "item_4_title": "Iodine (100mcg) – The Critical 2:1 Ratio",
-            "item_4_svg": "",
-            "item_4_content": "<p>Your thyroid needs iodine to make ANY hormone. But here's what nobody tells you: too much triggers Hashimoto's flares. The 2:1 selenium-to-iodine ratio is the only proven safe balance—enough iodine to support production, perfectly balanced with selenium to prevent autoimmune attacks. This ratio is why Peak Form works when other supplements made you worse.</p>",
-            "item_5_title": "Zinc (15mg)",
-            "item_5_svg": "",
-            "item_5_content": "<p>You can have perfect T3 levels, but if your cells can't receive it, nothing happens. Zinc clears jammed thyroid receptors and restores cellular sensitivity so your body actually USES the hormones you're producing. 76% of hypothyroid women are deficient.</p>",
-            "item_6_title": "Vitamin D3 (1000 IU)",
-            "item_6_svg": "",
-            "item_6_content": "<p>If you have Hashimoto's (90% of hypothyroid cases), your immune system is attacking your thyroid. Vitamin D3 modulates immune function and reduces thyroid antibodies so your thyroid can actually heal instead of being destroyed by friendly fire.</p>",
-            "title_spacing": 16,
-            "header_padding_mobile": 16,
-            "header_padding_desktop": 20,
-            "content_outer_padding_mobile": 16,
-            "content_padding_mobile": 20,
-            "content_outer_padding_desktop": 16,
-            "content_padding_desktop": 20,
-            "title_size_desktop": 28,
-            "text_size_desktop": 18,
-            "content_text_size_desktop": 16,
-            "toggle_icon_size_desktop": 24,
-            "title_size_mobile": 20,
-            "text_size_mobile": 16,
-            "content_text_size_mobile": 14,
-            "toggle_icon_size_mobile": 20,
-            "item_spacing": 8,
-            "title_color": "#333333",
-            "dropdown_bg_color": "#ffffff",
-            "dropdown_text_color": "#333333",
-            "content_bg_color": "#f9f9f9",
-            "content_text_color": "#666666",
-            "border_color": "#dddddd",
-            "border_width": 1,
-            "border_radius": 8,
-            "margin_top": 0,
-            "margin_bottom": 20
+            "label": "FLOW",
+            "asset": "pf-cy-ing-hawthorn.webp",
+            "tint": "#f6e6dc",
+            "name": "Hawthorn",
+            "dose": "In the 50 mg botanical blend",
+            "text": "Used for centuries to support the heart and healthy circulation.*",
+            "study": "Hawthorn has a long traditional use for heart health, and small trials have looked at circulation outcomes. The evidence is mixed."
           }
         },
-        "dropdown_iJ9Nid": {
-          "type": "dropdown",
+        "step4": {
+          "type": "step",
           "settings": {
-            "dropdown_title": "",
-            "accordion_mode": true,
-            "icon_size": 32,
-            "icon_border_radius": 4,
-            "item_1_title": "Liquid Delivery",
-            "item_1_svg": "",
-            "item_1_content": "<p>Most thyroid patients have compromised digestive systems—low stomach acid, damaged gut lining, poor absorption. Pills pass through undigested. Peak Form's liquid formula absorbs directly through your mouth and stomach lining in minutes, bypassing your broken gut entirely. Goes straight to your liver where T4→T3 conversion actually happens. 10x better absorption than pills.</p>",
-            "item_2_title": "",
-            "item_2_svg": "",
-            "item_2_content": "",
-            "item_3_title": "",
-            "item_3_svg": "",
-            "item_3_content": "",
-            "item_4_title": "",
-            "item_4_svg": "",
-            "item_4_content": "",
-            "item_5_title": "",
-            "item_5_svg": "",
-            "item_5_content": "",
-            "item_6_title": "",
-            "item_6_svg": "",
-            "item_6_content": "",
-            "title_spacing": 16,
-            "header_padding_mobile": 16,
-            "header_padding_desktop": 20,
-            "content_outer_padding_mobile": 16,
-            "content_padding_mobile": 20,
-            "content_outer_padding_desktop": 16,
-            "content_padding_desktop": 20,
-            "title_size_desktop": 28,
-            "text_size_desktop": 18,
-            "content_text_size_desktop": 16,
-            "toggle_icon_size_desktop": 24,
-            "title_size_mobile": 20,
-            "text_size_mobile": 16,
-            "content_text_size_mobile": 14,
-            "toggle_icon_size_mobile": 20,
-            "item_spacing": 8,
-            "title_color": "#333333",
-            "dropdown_bg_color": "#ffffff",
-            "dropdown_text_color": "#333333",
-            "content_bg_color": "#f9f9f9",
-            "content_text_color": "#666666",
-            "border_color": "#dddddd",
-            "border_width": 1,
-            "border_radius": 8,
-            "margin_top": -20,
-            "margin_bottom": 20
+            "label": "ABSORB",
+            "asset": "pf-cy-ing-pepper.webp",
+            "tint": "#efe7da",
+            "name": "Black pepper",
+            "dose": "Extract, in the blend",
+            "text": "Piperine helps your body absorb botanicals like curcumin.*",
+            "study": "Piperine raised curcumin absorption in people (Shoba et al., Planta Medica, 1998)."
           }
         },
-        "divider_acPmda": {
-          "type": "divider",
+        "promo_point5": {
+          "type": "promo_point",
           "settings": {
-            "divider_width": 50,
-            "divider_thickness": 2,
-            "divider_color": "#000000",
-            "divider_border_radius": 0,
-            "divider_opacity": 100,
-            "divider_alignment": "center",
-            "use_border": false,
-            "border_style": "solid",
-            "border_color": "#000000",
-            "margin_top": 20,
-            "margin_bottom": 20
+            "text": "Sealed in oil, not dry powder"
           }
         },
-        "button_r4P4kX": {
-          "type": "button",
-          "disabled": true,
+        "promo_point6": {
+          "type": "promo_point",
           "settings": {
-            "button_label": "Learn More",
-            "button_redirect_type": "url",
-            "button_link": "",
-            "redirect_product": "",
-            "redirect_collection": "",
-            "redirect_page": "",
-            "custom_url": "",
-            "scroll_to_products": false,
-            "button_bg_color": "#ef4a65",
-            "button_text_color": "#ffffff",
-            "margin_top": 0,
-            "margin_bottom": 0,
-            "button_text_size": 18,
-            "button_border_radius": 4,
-            "full_width_mobile": false,
-            "disable_global_button_styling": false
+            "text": "Black pepper for absorption"
+          }
+        },
+        "promo_point7": {
+          "type": "promo_point",
+          "settings": {
+            "text": "Plus D3, K2 and vitamin E"
+          }
+        },
+        "promo_point8": {
+          "type": "promo_point",
+          "settings": {
+            "text": "One softgel a day"
           }
         }
       },
       "block_order": [
-        "subtitle_9BbH4c",
-        "paragraph_4gmEqa",
-        "dropdown_WTximG",
-        "dropdown_iJ9Nid",
-        "divider_acPmda",
-        "button_r4P4kX"
-      ],
-      "name": "Image with Text",
-      "settings": {
-        "use_theme_colors": true,
-        "inverse_theme_colors": false,
-        "image_position": "left",
-        "image_position_mobile": "top",
-        "text_align": "left",
-        "center_align_with_media": false,
-        "column_width": 50,
-        "margin_top_mobile": 40,
-        "margin_bottom_mobile": 40,
-        "padding_top_mobile": 40,
-        "padding_bottom_mobile": 40,
-        "container_padding_mobile": 20,
-        "padding_top_desktop": 60,
-        "padding_bottom_desktop": 60,
-        "container_padding_desktop": 40,
-        "content_spacing": 30,
-        "desktop_content_spacing": 40,
-        "section_border_radius": 0,
-        "section_max_width": 1200,
-        "contain_section": false,
-        "container_max_width": 1200,
-        "container_bg_color": "#ffffff",
-        "enable_container_gradient": false,
-        "container_gradient_background": "linear-gradient(135deg, rgba(255, 255, 255, 1), rgba(248, 248, 248, 1) 100%)",
-        "container_padding_vertical": 30,
-        "container_padding_horizontal": 40,
-        "container_padding_vertical_mobile": 30,
-        "container_padding_horizontal_mobile": 20,
-        "enable_border": false,
-        "border_width": 1,
-        "border_style": "solid",
-        "border_color": "#e5e7eb",
-        "border_radius": 8,
-        "enable_shadow": false,
-        "heading": "15 years watching women suffer.",
-        "heading_accent": "ONE formula to fix it.",
-        "image": "shopify://shop_images/QR8RPwR_1.jpg",
-        "enable_image_fade_mask": false,
-        "video_autoplay": true,
-        "video_loop": true,
-        "video_muted": true,
-        "video_controls": false,
-        "heading_font_size_mobile": 2.4,
-        "heading_font_size_desktop": 3,
-        "text_font_size_mobile": 1.1,
-        "text_font_size_desktop": 1.2,
-        "content_elements_spacing": 5,
-        "desktop_content_elements_spacing": 5,
-        "heading_bottom_margin": 0,
-        "desktop_heading_bottom_margin": 0,
-        "text_bottom_margin": 0,
-        "desktop_text_bottom_margin": 0,
-        "text_padding_vertical": 0,
-        "text_padding_left": 0,
-        "text_padding_right": 0,
-        "mobile_text_padding_vertical": 0,
-        "mobile_text_padding_horizontal": 0,
-        "button_padding_vertical": 12,
-        "button_padding_horizontal": 24,
-        "button_border_radius": 4,
-        "background_color": "#ffffff",
-        "background_gradient": "",
-        "heading_color": "#333333",
-        "accent_color": "#ef4a65",
-        "text_color": "#555555",
-        "button_bg_color": "#ef4a65",
-        "button_text_color": "#ffffff",
-        "image_max_width": 800,
-        "image_max_height": 0,
-        "image_border_radius": 8,
-        "image_padding": 0,
-        "mobile_image_full_width": false,
-        "heading_size_desktop": 48,
-        "heading_letter_spacing": "body",
-        "subtitle_size_mobile": 18,
-        "override_global_accent": false,
-        "accent_font_family": "inherit",
-        "accent_font_style": "inherit",
-        "accent_font_weight": "inherit",
-        "use_accent_gradient": false,
-        "accent_text_gradient": "linear-gradient(45deg, rgba(239, 74, 101, 1), rgba(255, 107, 157, 1) 100%)",
-        "accent_text_margin_left": 0
-      }
+        "step1",
+        "step2",
+        "step3",
+        "step4",
+        "promo_point5",
+        "promo_point6",
+        "promo_point7",
+        "promo_point8"
+      ]
     },
-    "testimonials_L4PVcy": {
-      "type": "testimonials",
+    "timeline": {
+      "type": "pf-bs-timeline",
+      "settings": {
+        "bg": "white",
+        "eyebrow": "What to expect",
+        "heading": "An honest timeline",
+        "lead": "Circulation support builds with daily use. Here’s how the ritual goes.*",
+        "footnote": "*Individual results vary. Keep every appointment with your eye doctor and track your own changes with them."
+      },
       "blocks": {
-        "testimonial_hMFPUy": {
-          "type": "testimonial",
+        "milestone1": {
+          "type": "milestone",
           "settings": {
-            "show_stars": true,
-            "title": "No More Crying At The Scale Every Morning",
-            "content": "<p>Hypo for 5 years, tried 3 different endocrinologists. All said labs were fine (TSH 2.9) despite gaining 72 pounds. Was doing IF 18:6, under 1,200 calories, cutting carbs - nothing worked. Some days I'd just cry looking at the scale. Found Peak Form after searching 'why can't I lose weight on levothyroxine' at 2am. The Reverse T3 explanation made everything click. 14 weeks in: lost 28 pounds, eating breakfast again (!), and my anxiety is so much better. My mom asked what I'm doing differently because I look happier. It's because I finally have my life back.</p>",
-            "author_name": "Marilyn T.",
-            "rating": 5,
-            "verified": true,
-            "show_purchase_date": true,
-            "purchase_date": "August 8th, 2025"
+            "when": "Day 1",
+            "title": "Start the ritual",
+            "text": "One softgel with your morning coffee. That’s it."
           }
         },
-        "testimonial_JiWMCf": {
-          "type": "testimonial",
+        "milestone2": {
+          "type": "milestone",
           "settings": {
-            "show_stars": true,
-            "title": "First Time The Scale Moved Since 2021",
-            "content": "<p>After 3 years of eating 1,200 calories and gaining weight, I was ready to give up. My endocrinologist kept saying my TSH was 'perfect' at 2.8, but I knew something was wrong. I'd gained 67 pounds since my diagnosis and was tracking every bite in MyFitnessPal. Found Peak Form through a thyroid support group on Facebook where women were talking about Reverse T3. I'm down 19 pounds in 10 weeks - eating 1,700 calories! First time I've lost weight since 2021. My husband said I seem like myself again. Still have 40+ to go but finally have hope.</p>",
-            "author_name": "Aysia S.",
-            "rating": 5,
-            "verified": true,
-            "show_purchase_date": true,
-            "purchase_date": "August 8th, 2025"
+            "when": "Weeks 1 to 3",
+            "title": "Build the habit",
+            "text": "Take it every day with food. Consistency is what counts.*"
           }
         },
-        "testimonial_Vb3Lxb": {
-          "type": "testimonial",
-          "disabled": true,
+        "milestone3": {
+          "type": "milestone",
           "settings": {
-            "show_stars": true,
-            "title": "Worth It!",
-            "content": "<p>After years of feeling exhausted and gaining weight on 1200 calories, these drops changed everything. My brain fog lifted, periods normalized, and I finally sleep through the night. Worth every penny.</p>",
-            "author_name": "Sarah M.",
-            "rating": 5,
-            "verified": true,
-            "show_purchase_date": false,
-            "purchase_date": "March 14th, 2024"
+            "when": "Weeks 4 to 8",
+            "title": "Circulation support",
+            "text": "Cayenne, beetroot and hawthorn support healthy blood flow, every day.* Notice your hands, your feet, your energy."
           }
         },
-        "testimonial_k4hxmw": {
-          "type": "testimonial",
+        "milestone4": {
+          "type": "milestone",
           "settings": {
-            "show_stars": true,
-            "title": "I Cried When My Old Jeans Fit Again",
-            "content": "<p>I'm 52 and hypothyroid for 8 years. Tried everything - keto, intermittent fasting, even ate one meal a day for months. Nothing. My doctor actually told me to 'accept this is your new normal.' Started Peak Form in September after reading about the Reverse T3 issue (why don't doctors test for this??) Down 24 pounds and eating normal meals with my family again. The brain fog lifting was unexpected - I can actually focus at work past 2pm. Not gonna lie, I cried when I fit into my old jeans last week.</p>",
-            "author_name": "Amaya R.",
-            "rating": 5,
-            "verified": true,
-            "show_purchase_date": true,
-            "purchase_date": "March 14th"
-          }
-        },
-        "testimonial_WyxRdt": {
-          "type": "testimonial",
-          "settings": {
-            "show_stars": true,
-            "title": "Finally Eating Dinner With My Kids Without Gaining 3 Pounds Overnight",
-            "content": "<p>TSH 'normal' at 3.2 but gained 55 pounds in 18 months. Was basically living on salads and protein shakes, maybe 900 calories some days. My doctor suggested Ozempic which made me furious - I don't need appetite suppression, I'm barely eating! Peak Form was my last try before giving up completely. Week 3 I lost 4 pounds eating actual food. Week 8 down 14 pounds total. I can eat dinner with my kids without gaining 3 pounds overnight. Still exhausted some days but nothing like before. Finally feel like my body isn't fighting against me.</p>",
-            "author_name": "Jessica L.",
-            "rating": 5,
-            "verified": true,
-            "show_purchase_date": false,
-            "purchase_date": "March 14th, 2024"
+            "when": "Day 60",
+            "title": "Your call",
+            "text": "Keep going, or get your money back. That’s the 60-day guarantee.",
+            "highlight": true
           }
         }
       },
       "block_order": [
-        "testimonial_hMFPUy",
-        "testimonial_JiWMCf",
-        "testimonial_Vb3Lxb",
-        "testimonial_k4hxmw",
-        "testimonial_WyxRdt"
-      ],
-      "name": "Testimonials",
-      "settings": {
-        "use_theme_colors": true,
-        "section_background": "linear-gradient(180deg, rgba(23, 67, 60, 1), rgba(247, 235, 225, 1) 98%)",
-        "heading_color": "#181b1d",
-        "subtitle_color": "#888888",
-        "text_color": "#181b1d",
-        "padding_top": 20,
-        "padding_bottom": 60,
-        "heading": "Women Who Were Told \"Your TSH Is Normal\"",
-        "heading_size": 30,
-        "heading_size_mobile": 30,
-        "heading_accent": "Share Their Results",
-        "subtitle": "",
-        "subtitle_size": 18,
-        "override_global_accent": true,
-        "accent_color": "#ef4a65",
-        "use_accent_gradient": true,
-        "accent_text_gradient": "linear-gradient(91deg, rgba(23, 67, 60, 1), rgba(42, 107, 95, 1) 50%, rgba(61, 148, 136, 1) 100%)",
-        "accent_font_family": "inherit",
-        "accent_font_style": "normal",
-        "accent_font_weight": "300",
-        "accent_text_margin_left": 0,
-        "use_trustpilot_stars": true,
-        "trustpilot_star_color": "#c6fa54",
-        "trustpilot_star_empty_color": "#dcdce6",
-        "testimonial_title_size": 18,
-        "testimonial_title_size_mobile": 16,
-        "testimonial_content_size": 14,
-        "testimonial_content_size_mobile": 14,
-        "author_name_size": 13,
-        "author_avatar_text_size": 17,
-        "verified_badge_size": 13,
-        "verified_badge_size_mobile": 13,
-        "verified_icon_size": 14,
-        "purchase_date_size": 12,
-        "purchase_date_size_mobile": 12,
-        "card_rating_size": 16,
-        "show_rating": true,
-        "enable_mask_fade": true,
-        "rating_summary_text": "<p>Excellent <strong>4.8/5 based</strong> on 2,500+ verified reviews</p>",
-        "rating_value": 5,
-        "rating_max": 5,
-        "summary_star_color": "#71acc2",
-        "summary_star_empty_color": "#707070",
-        "rating_summary_text_color": "#fdffff",
-        "star_color": "#181b1d",
-        "star_empty_color": "#181b1d",
-        "rating_summary_bg_color": "#f8f8f8",
-        "rating_summary_background": "linear-gradient(45deg, rgba(24, 27, 29, 1), rgba(24, 27, 29, 1) 96%)",
-        "enable_rating_summary_border": true,
-        "rating_summary_border_width": 1,
-        "rating_summary_border_style": "solid",
-        "rating_summary_border_color": "#181b1d",
-        "rating_summary_border_radius": 4,
-        "card_background": "#fdffff",
-        "card_text_color": "#181b1d",
-        "testimonial_title_color": "#ffffff",
-        "card_border_radius": 4,
-        "card_gap": 20,
-        "card_width_mobile": 85,
-        "card_width_desktop": 320,
-        "enable_card_border": true,
-        "card_border_width": 1,
-        "card_border_style": "solid",
-        "card_border_color": "#181b1d",
-        "avatar_color": "#71acc2",
-        "avatar_text_color": "#000000",
-        "verified_color": "#181b1d",
-        "verified_text": "Verified customer",
-        "author_info_bg_color": "#f8f8f8",
-        "enable_author_info_border": true,
-        "author_info_border_width": 1,
-        "author_info_border_style": "solid",
-        "author_info_border_color": "#ececec",
-        "author_info_border_radius": 4,
-        "purchase_date_prefix": "Purchased on",
-        "purchase_date_color": "#181b1d",
-        "purchase_date_icon_color": "#181b1d",
-        "show_navigation": true,
-        "show_dots": true,
-        "nav_button_bg": "#181b1d",
-        "nav_button_color": "#fdffff",
-        "nav_button_border": "#e5e5e5",
-        "nav_button_radius": 25,
-        "dot_color": "#181b1d",
-        "anchor_id": ""
-      }
+        "milestone1",
+        "milestone2",
+        "milestone3",
+        "milestone4"
+      ]
     },
-    "divider_HKqYXP": {
-      "type": "divider",
-      "disabled": true,
-      "name": "Divider",
+    "compare": {
+      "type": "pf-cy-vs",
       "settings": {
-        "use_theme_colors": false,
-        "divider_style": "wavy",
-        "background_color": "#fffaf7",
-        "flip_direction": false,
-        "keep_proportion": false,
-        "color": "#ffffff",
-        "height": 50,
-        "show_border": false,
-        "border_color": "#fffaf7",
-        "border_width": 1,
-        "border_style": "solid",
-        "use_gradient": false,
-        "gradient_background": "linear-gradient(135deg, rgba(255, 250, 247, 1), rgba(255, 255, 255, 1) 100%)",
-        "padding_top": 8,
-        "padding_bottom": 0
-      }
-    },
-    "satisfaction_guarantee_J4ypTy": {
-      "type": "satisfaction-guarantee",
-      "settings": {
-        "use_theme_colors": false,
-        "show_photos": true,
-        "allow_overflow": false,
-        "icon_style": "original",
-        "custom_svg_code": "",
-        "icon_color": "#17433c",
-        "accent_text": "Money-Back",
-        "heading_text": "Guarantee",
-        "description_text": "We're so confident in the quality of Peak Form that we offer a satisfaction guarantee. If you're not completely satisfied with your purchase, simply return the item within 30 days for a full refund.",
-        "product_name": "Premium Product",
-        "heading_text_color": "#17433c",
-        "description_color": "#000000",
-        "benefit_text_color": "#211a28",
-        "heading_size_desktop": 26,
-        "heading_size_mobile": 36,
-        "heading_line_height": 1.3,
-        "description_size_desktop": 14,
-        "description_size_mobile": 14,
-        "benefit_size_desktop": 14,
-        "benefit_size_mobile": 14,
-        "description_line_height": 1.5,
-        "accent_color": "",
-        "accent_text_margin_left": 4,
-        "use_global_accent_typography": false,
-        "use_accent_gradient": true,
-        "accent_text_gradient": "linear-gradient(91deg, rgba(23, 67, 60, 1), rgba(42, 107, 95, 1) 50%, rgba(61, 148, 136, 1) 100%)",
-        "accent_font_family": "inherit",
-        "accent_font_style": "normal",
-        "accent_font_weight": "300",
-        "button_text": "CLAIM NOW",
-        "button_action_type": "scroll",
-        "redirect_product": "peak-form-thyroid-support",
-        "custom_url": "",
-        "use_global_button_style": false,
-        "button_color": "#17433c",
-        "button_text_color": "#ffffff",
-        "benefit_1": "100% Satisfaction",
-        "benefit_2": "Fast Shipping",
-        "benefit_3": "Easy Returns",
-        "image_1": "shopify://shop_images/Untitled_design_16.png",
-        "image_2": "shopify://shop_images/7.png",
-        "image_4": "shopify://shop_images/10.png",
-        "image_5": "shopify://shop_images/9.png",
-        "polaroid_size_desktop": 180,
-        "polaroid_size_mobile": 100,
-        "image_extension": 80,
-        "image_vertical_offset": 0,
-        "content_padding_mobile": 5,
-        "content_padding_desktop": 70,
-        "content_width_with_photos": 50,
-        "content_max_width_with_photos": 600,
-        "padding_top": 60,
-        "padding_bottom": 60,
-        "padding_top_mobile": 40,
-        "padding_bottom_mobile": 40,
-        "padding_top_no_photos": 15,
-        "section_padding_vertical": 35,
-        "section_padding_horizontal": 5,
-        "section_padding_vertical_mobile": 5,
-        "section_padding_horizontal_mobile": 5,
-        "section_background": "linear-gradient(90deg, rgba(255, 255, 255, 1), rgba(255, 255, 255, 1) 97%)",
-        "contain_section": false,
-        "container_padding": 0,
-        "container_background": "linear-gradient(90deg, rgba(242, 247, 249, 1), rgba(255, 255, 255, 1) 47%, rgba(253, 255, 255, 1) 100%)",
-        "enable_border": true,
-        "border_width": 1,
-        "border_style": "solid",
-        "border_color": "#b4e1ed",
-        "border_radius": 8,
-        "enable_shadow": false
-      }
-    },
-    "store_faq_Lpd3PW": {
-      "type": "store-faq",
+        "bg_a": "#3a0907",
+        "bg_b": "#8c1714",
+        "red": "#8c1714",
+        "gold": "#e6c77f",
+        "eyebrow": "Peak Form vs. other brands",
+        "heading": "Why Peak Form, not just any cayenne",
+        "lead": "The details other brands skip.",
+        "brand": "peakform",
+        "brand_sub": "Cayenne 12-in-1",
+        "us_image": "pf-cy-pouch-cut.webp",
+        "them": "Other Brands",
+        "button": "Try Peak Form Cayenne",
+        "button_url": "#pfm-top",
+        "note": "“Other brands” means common cayenne capsules and spice-rack cayenne on the market, not one specific brand. *These statements have not been evaluated by the Food and Drug Administration."
+      },
       "blocks": {
-        "faq_item_MhA9QW": {
-          "type": "faq_item",
+        "row1": {
+          "type": "row",
           "settings": {
-            "question": "How long until I see results?",
-            "answer": "<p>Most customers notice improved energy and reduced brain fog within 1-2 weeks. Significant symptom reduction (hair regrowth, weight loss, stable mood) typically occurs by 2-3 months as your body rebuilds mineral stores and optimizes thyroid conversion.</p>"
+            "label": "Strength",
+            "us": "Equal to 3,000 mg cayenne in one softgel",
+            "them": "Dry powder, potency rarely listed"
           }
         },
-        "faq_item_QKVnRn": {
-          "type": "faq_item",
+        "row2": {
+          "type": "row",
           "settings": {
-            "question": "Can I take Peak Form with my thyroid medication?",
-            "answer": "<p>Yes, Peak Form is designed to work alongside Synthroid, Levothyroxine, or NDT - not replace it. Our formula enhances your body's ability to convert and use thyroid hormone from your prescription. Many customers report better results from their existing medication and some have reduced their dosage with doctor approval.</p><p><strong>Important:</strong> Always share our ingredient list with your doctor, especially if you're on thyroid medication.</p>"
+            "label": "Form",
+            "us": "Sealed in oil, because capsaicin is fat-soluble",
+            "them": "Dry capsule or kitchen spice"
           }
         },
-        "faq_item_Dnc6cV": {
-          "type": "faq_item",
+        "row3": {
+          "type": "row",
           "settings": {
-            "question": "Is it safe for Hashimoto's or other autoimmune conditions?",
-            "answer": "<p>Yes. Our formula uses carefully balanced iodine levels (100mcg) that support thyroid function without triggering autoimmune flare-ups. The selenium and vitamin D actually help reduce thyroid antibodies. However, if you have hyperthyroidism or Graves' disease, consult your doctor before use.</p>"
+            "label": "Nitric oxide",
+            "us": "Beetroot nitrates in the blend*",
+            "them": "Cayenne alone"
           }
         },
-        "faq_item_appL6A": {
-          "type": "faq_item",
+        "row4": {
+          "type": "row",
           "settings": {
-            "question": "Why liquid instead of pills?",
-            "answer": "<p>Liquid delivers 10x better absorption than pills. Thyroid issues often cause digestive problems that prevent pill absorption. Our liquid bypasses your stomach and goes straight to your bloodstream where conversion actually happens - in your liver, kidneys, and tissues.</p>"
+            "label": "Absorption",
+            "us": "Black pepper extract added*",
+            "them": "Nothing to help it absorb"
           }
         },
-        "faq_item_P9EdKC": {
-          "type": "faq_item",
+        "row5": {
+          "type": "row",
           "settings": {
-            "question": "What if I've tried other thyroid supplements that didn't work?",
-            "answer": "<p>We understand - most of our customers tried 5-10 supplements before Peak Form. The difference is our precise 2:1 selenium-to-iodine ratio that forces T4→T3 conversion, plus liquid delivery that actually absorbs. That's why we offer a 60-day money-back guarantee - you risk nothing trying it.</p>"
+            "label": "Coverage",
+            "us": "12-in-1: D3, K2, E, hawthorn, curcumin and more",
+            "them": "One or two ingredients"
           }
         },
-        "faq_item_fMQrU3": {
-          "type": "faq_item",
+        "row6": {
+          "type": "row",
           "settings": {
-            "question": "How do I take it?",
-            "answer": "<p>Take one dropper (1ml) daily, preferably in the morning. You can take it directly under your tongue for fastest absorption, or mix it with water or juice. Take with or without food. If you're on thyroid medication, you can take Peak Form at the same time or separately - both work fine.</p>"
+            "label": "Daily dose",
+            "us": "One softgel a day",
+            "them": "Two to four capsules a day"
+          }
+        },
+        "row7": {
+          "type": "row",
+          "settings": {
+            "label": "Guarantee",
+            "us": "60-day money-back guarantee",
+            "them": "Often none"
           }
         }
       },
       "block_order": [
-        "faq_item_MhA9QW",
-        "faq_item_QKVnRn",
-        "faq_item_Dnc6cV",
-        "faq_item_appL6A",
-        "faq_item_P9EdKC",
-        "faq_item_fMQrU3"
-      ],
-      "settings": {
-        "use_theme_colors": true,
-        "heading": "Frequently Asked Questions",
-        "subtitle": "<p>Find answers to common questions about our products, shipping, returns, and more.</p>",
-        "heading_color": "#1773b0",
-        "section_padding": 60,
-        "container_padding_mobile": 15,
-        "container_padding_desktop": 15,
-        "section_bg_color": "#ffffff",
-        "border_radius": 4,
-        "border_color": "#e4f9ff",
-        "border_style": "full",
-        "question_color": "#1773b0",
-        "question_bg_color": "#ffffff",
-        "answer_color": "#1773b0",
-        "answer_bg_color": "#ffffff",
-        "accordion_mode": true,
-        "image_border_radius": 8,
-        "center_when_no_image": true,
-        "center_max_width": 1000,
-        "two_column_desktop": true,
-        "column_gap": 10,
-        "faq_item_spacing": 0,
-        "individual_item_borders": false,
-        "question_padding_top": 20,
-        "question_padding_bottom": 15,
-        "question_padding_left": 17,
-        "question_padding_right": 14,
-        "answer_padding_top": 15,
-        "answer_padding_bottom": 15,
-        "answer_padding_left": 20,
-        "answer_padding_right": 20,
-        "heading_font_size": 36,
-        "heading_font_size_mobile": 38,
-        "subtitle_font_size": 16,
-        "subtitle_font_size_mobile": 14,
-        "question_font_size": 16,
-        "question_font_size_mobile": 14,
-        "answer_font_size": 14,
-        "answer_font_size_mobile": 13
-      }
+        "row1",
+        "row2",
+        "row3",
+        "row4",
+        "row5",
+        "row6",
+        "row7"
+      ]
     },
-    "17605250755284df40": {
-      "type": "apps",
+    "guarantee": {
+      "type": "pf-bs-guarantee",
       "settings": {
-        "include_margins": true
-      }
+        "bg": "cream",
+        "days": "60",
+        "heading": "Try it for 60 days. Love it or get your money back.",
+        "lead": "If it’s not right for you, email us within 60 days for a full refund. No hoops.",
+        "button": "Start my ritual",
+        "button_url": "#pfm-top"
+      },
+      "blocks": {
+        "photo_1": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-cy-hold-1.webp",
+            "alt": "Customer holding Peak Form Cayenne"
+          }
+        },
+        "photo_2": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-cy-hold-2.webp",
+            "alt": "Customer holding Peak Form Cayenne"
+          }
+        },
+        "photo_3": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-cy-hold-3.webp",
+            "alt": "Customer holding Peak Form Cayenne"
+          }
+        },
+        "photo_4": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-cy-hold-4.webp",
+            "alt": "Customer holding Peak Form Cayenne"
+          }
+        },
+        "photo_5": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-cy-hold-5.webp",
+            "alt": "Customer holding Peak Form Cayenne"
+          }
+        },
+        "photo_6": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-cy-hold-6.webp",
+            "alt": "Customer holding Peak Form Cayenne"
+          }
+        },
+        "tile_7": {
+          "type": "tile",
+          "settings": {
+            "asset": "pf-cy-hold-1.webp",
+            "icon": "shield",
+            "title": "60-day guarantee",
+            "text": "A full refund within 60 days. Just email us."
+          }
+        },
+        "tile_8": {
+          "type": "tile",
+          "settings": {
+            "asset": "pf-cy-ing-cayenne.webp",
+            "icon": "leaf",
+            "title": "3,000 mg equivalent",
+            "text": "300 mg cayenne from 3,000 mg fresh, in every softgel."
+          }
+        },
+        "tile_9": {
+          "type": "tile",
+          "settings": {
+            "asset": "pf-cy-ph-bowl.webp",
+            "icon": "list",
+            "title": "Every dose on the label",
+            "text": "You see exactly what you take."
+          }
+        },
+        "tile_10": {
+          "type": "tile",
+          "settings": {
+            "asset": "pf-cy-ph-palm.webp",
+            "icon": "drop",
+            "title": "Sealed in oil",
+            "text": "Capsaicin is fat-soluble, so we keep it in oil."
+          }
+        },
+        "tile_11": {
+          "type": "tile",
+          "settings": {
+            "asset": "pf-cy-ph-roots.webp",
+            "icon": "capsule",
+            "title": "One softgel a day",
+            "text": "30 softgels per pouch, a 30-day supply."
+          }
+        },
+        "tile_12": {
+          "type": "tile",
+          "settings": {
+            "asset": "pf-cy-ph-ship.webp",
+            "icon": "calendar",
+            "title": "Skip or cancel anytime",
+            "text": "Subscriptions ship on your schedule. No contracts."
+          }
+        }
+      },
+      "block_order": [
+        "photo_1",
+        "photo_2",
+        "photo_3",
+        "photo_4",
+        "photo_5",
+        "photo_6",
+        "tile_7",
+        "tile_8",
+        "tile_9",
+        "tile_10",
+        "tile_11",
+        "tile_12"
+      ]
     },
-    "176052576987c50b11": {
-      "type": "apps",
+    "faq": {
+      "type": "pf-bs-faq",
       "settings": {
-        "include_margins": true
+        "bg": "soft",
+        "heading": "Questions, answered"
+      },
+      "blocks": {
+        "qa1": {
+          "type": "qa",
+          "settings": {
+            "q": "Is this a treatment for diabetic retinopathy?",
+            "a": "<p>No. Peak Form Cayenne is a dietary supplement that supports healthy circulation. It doesn’t diagnose, treat, cure or prevent any disease, and it doesn’t replace eye injections, laser, surgery or anything your doctor prescribes. Keep every appointment and treatment.</p>"
+          }
+        },
+        "qa2": {
+          "type": "qa",
+          "settings": {
+            "q": "Can I take it with diabetes medication?",
+            "a": "<p>Talk to your doctor first. The blend contains berberine, which can lower blood sugar, so your doctor may want to watch your numbers more closely.</p>"
+          }
+        },
+        "qa3": {
+          "type": "qa",
+          "settings": {
+            "q": "Can I take it with blood thinners?",
+            "a": "<p>Ask your doctor before use. Vitamin K2 can interfere with warfarin, and capsaicin, turmeric and hawthorn may affect bleeding or heart medications.</p>"
+          }
+        },
+        "qa4": {
+          "type": "qa",
+          "settings": {
+            "q": "How do I take it?",
+            "a": "<p>One softgel a day with food, ideally with breakfast or your morning coffee. One pouch is 30 softgels, a 30-day supply.</p>"
+          }
+        },
+        "qa5": {
+          "type": "qa",
+          "settings": {
+            "q": "Will it feel spicy?",
+            "a": "<p>It’s sealed in a softgel, so you won’t taste it. Take it with a meal if you have a sensitive stomach or heartburn.</p>"
+          }
+        },
+        "qa6": {
+          "type": "qa",
+          "settings": {
+            "q": "Why does it have to be in oil?",
+            "a": "<p>Capsaicin dissolves in fat, not water. That’s why we seal our cayenne in oil inside a softgel instead of using dry powder.</p>"
+          }
+        },
+        "qa7": {
+          "type": "qa",
+          "settings": {
+            "q": "What does “equal to 3,000 mg” mean?",
+            "a": "<p>Each softgel holds 300 mg of cayenne made from 3,000 mg of fresh cayenne pepper.</p>"
+          }
+        },
+        "qa8": {
+          "type": "qa",
+          "settings": {
+            "q": "Who shouldn’t take it?",
+            "a": "<p>Don’t use it if you’re pregnant, nursing or under 18. Talk to your doctor before use if you have a medical condition, take prescription medication, or have surgery coming up.</p>"
+          }
+        },
+        "qa9": {
+          "type": "qa",
+          "settings": {
+            "q": "When will I notice a difference?",
+            "a": "<p>Everyone is different. Give it the full 60 days, the length of our guarantee.</p>"
+          }
+        },
+        "qa10": {
+          "type": "qa",
+          "settings": {
+            "q": "What if it’s not for me?",
+            "a": "<p>Email us within 60 days and we’ll refund you in full.</p>"
+          }
+        },
+        "qa11": {
+          "type": "qa",
+          "settings": {
+            "q": "How does the subscription work?",
+            "a": "<p>Subscribe for the lower price and we ship on your schedule. Skip, change or cancel anytime.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "qa1",
+        "qa2",
+        "qa3",
+        "qa4",
+        "qa5",
+        "qa6",
+        "qa7",
+        "qa8",
+        "qa9",
+        "qa10",
+        "qa11"
+      ]
+    },
+    "final": {
+      "type": "pf-bs-final",
+      "settings": {
+        "bg": "white",
+        "eyebrow": "Your daily ritual",
+        "heading": "Give your smallest vessels what they’ve been missing.",
+        "text": "<p>Hot cayenne sealed in oil, beetroot, hawthorn and black pepper extract, plus D3, K2 and vitamin E. One softgel a day with your morning coffee.*</p>",
+        "button": "Start my ritual",
+        "button_url": "#pfm-top",
+        "guarantee_line": "60-day money-back guarantee",
+        "image": "pf-cy-gallery-1.webp",
+        "image_alt": "Peak Form Cayenne pouch with fresh cayenne"
       }
     }
   },
   "order": [
-    "shop_product_details_JbqzwH",
-    "scrolling_features_bar_QmiYpj",
-    "customer_reviews_carousel_kLzV4E",
-    "statistics_column_yB6c6V",
-    "product_benefits_LQxdTf",
-    "roadmap_p7J4ze",
-    "product_comparison_yQQHmj",
-    "image_with_text_txrBn7",
-    "testimonials_L4PVcy",
-    "divider_HKqYXP",
-    "satisfaction_guarantee_J4ypTy",
-    "store_faq_Lpd3PW",
-    "17605250755284df40",
-    "176052576987c50b11"
+    "palette",
+    "main",
+    "reviews",
+    "router",
+    "system",
+    "loop",
+    "tried",
+    "reset",
+    "timeline",
+    "compare",
+    "guarantee",
+    "faq",
+    "final"
   ]
 }
