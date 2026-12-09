@@ -204,15 +204,154 @@
         "show_sticky": true
       }
     },
+    "reviews": {
+      "type": "pf-bs-reviews",
+      "settings": {
+        "bg": "soft",
+        "rating_text": "",
+        "rating_stars": 0,
+        "eyebrow": "In their own words",
+        "heading": "You’re not the only one feeling this",
+        "lead": "Real words from people living with diabetes and changing vision.",
+        "speed": 60,
+        "show_count": 6,
+        "more_label": "Read more stories",
+        "less_label": "Show fewer",
+        "chips": "Family\nDriving\nIndependence\nDoctor visits",
+        "all_label": "All"
+      },
+      "blocks": {
+        "review1": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "Missing the Little Things",
+            "text": "I think what hurts the most is not being able to see my grandbabies’ faces when they’re sitting across from me. It’s the little things you never think twice about until they’re slowly taken away from you.",
+            "name": "Patricia M.",
+            "tag": "Family",
+            "verified": false
+          }
+        },
+        "review2": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "Giving Up Driving",
+            "text": "The day I handed my car keys to my wife was the day it really hit me. I’ve been independent my whole life and now I have to ask someone to take me to the grocery store.",
+            "name": "Robert H.",
+            "tag": "Driving",
+            "verified": false
+          }
+        },
+        "review3": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "Doing Everything Right",
+            "text": "I watch what I eat, check my sugar every morning and never miss an eye appointment. It’s just so discouraging when you’re trying your hardest and your eyesight is still getting worse.",
+            "name": "Linda W.",
+            "tag": "Doctor visits",
+            "verified": false
+          }
+        },
+        "review4": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "Scared of What’s Next",
+            "text": "Some nights I just lay there wondering how much longer I’ll be able to see. I want to watch my grandchildren grow up and actually see their faces when they graduate.",
+            "name": "James T.",
+            "tag": "Family",
+            "verified": false
+          }
+        },
+        "review5": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "Dreading Every Appointment",
+            "text": "I get a knot in my stomach every time I have an appointment with my retina specialist. I’m always hoping for good news but preparing myself for the opposite.",
+            "name": "Susan B.",
+            "tag": "Doctor visits",
+            "verified": false
+          }
+        },
+        "review6": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "Missing My Morning Routine",
+            "text": "I used to sit on the porch every morning with my coffee and newspaper. Now reading feels more like a chore than something I look forward to.",
+            "name": "Richard C.",
+            "tag": "Independence",
+            "verified": false
+          }
+        },
+        "review7": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "Feeling Like a Burden",
+            "text": "My daughter never complains about helping me but I hate having to ask her to read things for me. I miss being able to do things on my own.",
+            "name": "Helen R.",
+            "tag": "Independence",
+            "verified": false
+          }
+        },
+        "review8": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "Years of Regret",
+            "text": "I spent years thinking about what I should’ve done differently when I was diagnosed with diabetes. It’s hard not to look back and wish things had gone differently.",
+            "name": "Michael D.",
+            "tag": "Doctor visits",
+            "verified": false
+          }
+        },
+        "review9": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "Missing Nights Out",
+            "text": "I stopped driving after dark because the headlights made me so uncomfortable. Eventually I just started turning down dinner invitations altogether.",
+            "name": "Barbara S.",
+            "tag": "Driving",
+            "verified": false
+          }
+        },
+        "review10": {
+          "type": "review",
+          "settings": {
+            "stars": 0,
+            "title": "Just Want My Independence",
+            "text": "I’m not asking for perfect eyesight. I just want to enjoy my retirement, work in my garage and spend time with my family without constantly worrying about my eyes.",
+            "name": "William P.",
+            "tag": "Independence",
+            "verified": false
+          }
+        }
+      },
+      "block_order": [
+        "review1",
+        "review2",
+        "review3",
+        "review4",
+        "review5",
+        "review6",
+        "review7",
+        "review8",
+        "review9",
+        "review10"
+      ]
+    },
     "router": {
       "type": "pf-bs-router",
       "settings": {
-        "map_image": "pf-cy-map.webp",
-        "map_alt": "Woman in her sixties in a cream sweater",
         "bg": "cream",
         "eyebrow": "Sound familiar?",
         "heading": "“Your sugar looks good.” So why do your eyes keep getting worse?",
-        "lead": "Tap where you feel it. These are the signs people with diabetes keep hearing are “just age.”",
+        "lead": "Tap each one. These are the signs people with diabetes keep hearing are “just age.”",
         "summary": "If two or more of these sound like you, it’s not your fault. It’s your smallest blood vessels.",
         "safety": "This isn’t a diagnosis. Changes in your vision can be serious. If you notice new floaters, dark spots, flashes or blurry patches, see your eye doctor right away, and keep every appointment and treatment you’re on.",
         "link_text": "See how the 4-step formula works",
@@ -222,9 +361,12 @@
         "zone1": {
           "type": "zone",
           "settings": {
+            "scene": "pf-cy-scene-eyes.webp",
+            "scene_alt": "Reading the morning paper through blur and floaters",
+            "scene_caption": "Your morning paper. The print swims and specks drift across it.",
             "key": "eyes",
             "label": "Eyes",
-            "asset": "pf-cy-z-eyes.webp",
+            "asset": "pf-cy-scene-eyes.webp",
             "icon": "sparkle",
             "panel_heading": "The words won’t hold still",
             "x": 50,
@@ -235,9 +377,12 @@
         "zone2": {
           "type": "zone",
           "settings": {
+            "scene": "pf-cy-scene-night.webp",
+            "scene_alt": "Oncoming headlights bursting into glare on a dark road",
+            "scene_caption": "8 pm on a two-lane road. One set of headlights and the lane is gone.",
             "key": "night",
             "label": "Night driving",
-            "asset": "pf-cy-z-night.webp",
+            "asset": "pf-cy-scene-night.webp",
             "icon": "zap",
             "panel_heading": "Headlights like explosions",
             "x": 53,
@@ -248,9 +393,12 @@
         "zone3": {
           "type": "zone",
           "settings": {
+            "scene": "pf-cy-scene-hands.webp",
+            "scene_alt": "Pale cold hands wrapped around a mug of tea",
+            "scene_caption": "Both hands on the mug, and they still won’t warm up.",
             "key": "hands",
             "label": "Hands",
-            "asset": "pf-cy-z-hands.webp",
+            "asset": "pf-cy-scene-hands.webp",
             "icon": "thermo",
             "panel_heading": "Cold, tingling fingers",
             "x": 48,
@@ -261,9 +409,12 @@
         "zone4": {
           "type": "zone",
           "settings": {
+            "scene": "pf-cy-scene-energy.webp",
+            "scene_alt": "Slumped in an armchair at 3 pm next to a glucose meter",
+            "scene_caption": "3 pm. The list is still on the table and you can’t get out of the chair.",
             "key": "energy",
             "label": "Energy",
-            "asset": "pf-cy-z-energy.webp",
+            "asset": "pf-cy-scene-energy.webp",
             "icon": "zap",
             "panel_heading": "Tired by mid-afternoon",
             "x": 62,
@@ -274,9 +425,12 @@
         "zone5": {
           "type": "zone",
           "settings": {
+            "scene": "pf-cy-scene-feet.webp",
+            "scene_alt": "Wool socks and a hot water bottle under the quilt",
+            "scene_caption": "Wool socks, a hot water bottle, and your feet are still cold.",
             "key": "feet",
             "label": "Feet",
-            "asset": "pf-cy-z-feet.webp",
+            "asset": "pf-cy-scene-feet.webp",
             "icon": "thermo",
             "panel_heading": "Feet that never warm up",
             "x": 24,
@@ -368,7 +522,7 @@
         "stat1": {
           "type": "stat",
           "settings": {
-            "asset": "pf-cy-z-eyes.webp",
+            "asset": "pf-cy-stat-exam.webp",
             "icon": "body",
             "number": "1 in 4",
             "text": "adults with diabetes over 40 already show signs of diabetic eye disease",
@@ -378,7 +532,7 @@
         "stat2": {
           "type": "stat",
           "settings": {
-            "asset": "pf-cy-tried-waiting.webp",
+            "asset": "pf-cy-stat-chart.webp",
             "icon": "refresh",
             "number": "#1",
             "text": "cause of new blindness in working-age adults is diabetic eye disease",
@@ -388,7 +542,7 @@
         "stat3": {
           "type": "stat",
           "settings": {
-            "asset": "pf-cy-ing-cayenne.webp",
+            "asset": "pf-cy-stat-3000.webp",
             "icon": "shield",
             "number": "3,000mg",
             "text": "of cayenne equivalent in every single softgel",
@@ -398,7 +552,7 @@
         "stat4": {
           "type": "stat",
           "settings": {
-            "asset": "pf-cy-ph-palm.webp",
+            "asset": "pf-cy-stat-12.webp",
             "icon": "seed",
             "number": "12-in-1",
             "text": "cayenne, beetroot, hawthorn, black pepper, D3, K2 and more",
@@ -759,89 +913,78 @@
       ]
     },
     "compare": {
-      "type": "pf-bs-compare",
+      "type": "pf-cy-vs",
       "settings": {
-        "bg": "cream",
+        "bg_a": "#3a0907",
+        "bg_b": "#8c1714",
+        "red": "#8c1714",
+        "gold": "#e6c77f",
+        "eyebrow": "Peak Form vs. other brands",
+        "heading": "Why Peak Form, not just any cayenne",
+        "lead": "The details other brands skip.",
+        "brand": "peakform",
+        "brand_sub": "Cayenne 12-in-1",
         "us_image": "pf-cy-pouch-cut.webp",
-        "eyebrow": "Compare",
-        "heading": "Not all cayenne is the same",
-        "col_us": "Peak Form Cayenne",
-        "col_a": "Spice-rack cayenne",
-        "col_b": "Eye vitamins",
-        "legend": "“Spice-rack cayenne” and “Eye vitamins” describe common products on the market, not a specific brand. Eye vitamins have their own role; ask your eye doctor what’s right for you."
+        "them": "Other Brands",
+        "button": "Try Peak Form Cayenne",
+        "button_url": "#pfm-top",
+        "note": "“Other brands” means common cayenne capsules and spice-rack cayenne on the market, not one specific brand. *These statements have not been evaluated by the Food and Drug Administration."
       },
       "blocks": {
         "row1": {
           "type": "row",
           "settings": {
-            "row": "Capsaicin for circulation*",
-            "us": "yes",
-            "a": "Varies",
-            "b": "no"
+            "label": "Strength",
+            "us": "Equal to 3,000 mg cayenne in one softgel",
+            "them": "Dry powder, potency rarely listed"
           }
         },
         "row2": {
           "type": "row",
           "settings": {
-            "row": "Equal to 3,000 mg cayenne",
-            "note": "per softgel",
-            "us": "yes",
-            "a": "Rarely listed",
-            "b": "no"
+            "label": "Form",
+            "us": "Sealed in oil, because capsaicin is fat-soluble",
+            "them": "Dry capsule or kitchen spice"
           }
         },
         "row3": {
           "type": "row",
           "settings": {
-            "row": "Sealed in oil",
-            "us": "yes",
-            "a": "no",
-            "b": "mid"
+            "label": "Nitric oxide",
+            "us": "Beetroot nitrates in the blend*",
+            "them": "Cayenne alone"
           }
         },
         "row4": {
           "type": "row",
           "settings": {
-            "row": "Black pepper extract for absorption*",
-            "us": "yes",
-            "a": "no",
-            "b": "no"
+            "label": "Absorption",
+            "us": "Black pepper extract added*",
+            "them": "Nothing to help it absorb"
           }
         },
         "row5": {
           "type": "row",
           "settings": {
-            "row": "Beetroot and hawthorn",
-            "us": "yes",
-            "a": "no",
-            "b": "no"
+            "label": "Coverage",
+            "us": "12-in-1: D3, K2, E, hawthorn, curcumin and more",
+            "them": "One or two ingredients"
           }
         },
         "row6": {
           "type": "row",
           "settings": {
-            "row": "Vitamin D3, K2 and E",
-            "us": "yes",
-            "a": "no",
-            "b": "mid"
+            "label": "Daily dose",
+            "us": "One softgel a day",
+            "them": "Two to four capsules a day"
           }
         },
         "row7": {
           "type": "row",
           "settings": {
-            "row": "One softgel a day",
-            "us": "yes",
-            "a": "no",
-            "b": "mid"
-          }
-        },
-        "row8": {
-          "type": "row",
-          "settings": {
-            "row": "60-day money-back guarantee",
-            "us": "yes",
-            "a": "no",
-            "b": "mid"
+            "label": "Guarantee",
+            "us": "60-day money-back guarantee",
+            "them": "Often none"
           }
         }
       },
@@ -852,8 +995,7 @@
         "row4",
         "row5",
         "row6",
-        "row7",
-        "row8"
+        "row7"
       ]
     },
     "guarantee": {
@@ -1096,6 +1238,7 @@
   "order": [
     "palette",
     "main",
+    "reviews",
     "router",
     "system",
     "loop",
