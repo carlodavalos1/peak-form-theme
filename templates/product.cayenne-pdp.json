@@ -61,12 +61,13 @@
             "bottles": 1,
             "compare_price": "",
             "ship_text": "",
+            "cart_price": "",
+            "plan_match": "4 week",
             "refill_text": "Refills Ship Every 4 Weeks",
             "asset": "pf-cy-bundle-1.webp",
             "badge_1": "",
             "badge_2": "",
-            "selected": false,
-            "plan_match": "4 week"
+            "selected": false
           }
         },
         "tier2": {
@@ -80,13 +81,13 @@
             "bottles": 1,
             "compare_price": "",
             "ship_text": "FREE Shipping",
+            "cart_price": "",
+            "plan_match": "2 month",
             "refill_text": "Refills Ship Every 2 Months",
             "asset": "pf-cy-bundle-3.webp",
             "badge_1": "Most Popular",
             "badge_2": "",
-            "selected": true,
-            "plan_match": "2 month",
-            "cart_price": ""
+            "selected": true
           }
         },
         "tier3": {
@@ -100,13 +101,13 @@
             "bottles": 1,
             "compare_price": "",
             "ship_text": "FREE Shipping",
+            "cart_price": "",
+            "plan_match": "3 month",
             "refill_text": "Refills Ship Every 3 Months",
             "asset": "pf-cy-bundle-5.webp",
             "badge_1": "Best Value",
             "badge_2": "",
-            "selected": false,
-            "plan_match": "3 month",
-            "cart_price": ""
+            "selected": false
           }
         },
         "acc1": {
@@ -206,20 +207,6 @@
     },
     "reviews": {
       "type": "pf-bs-reviews",
-      "settings": {
-        "bg": "soft",
-        "rating_text": "",
-        "rating_stars": 0,
-        "eyebrow": "In their own words",
-        "heading": "You’re not the only one feeling this",
-        "lead": "Real words from people living with diabetes and changing vision.",
-        "speed": 60,
-        "show_count": 6,
-        "more_label": "Read more stories",
-        "less_label": "Show fewer",
-        "chips": "Family\nDriving\nIndependence\nDoctor visits",
-        "all_label": "All"
-      },
       "blocks": {
         "review1": {
           "type": "review",
@@ -343,32 +330,36 @@
         "review8",
         "review9",
         "review10"
-      ]
+      ],
+      "settings": {
+        "bg": "soft",
+        "rating_text": "",
+        "rating_stars": 0,
+        "eyebrow": "In their own words",
+        "heading": "You’re not the only one feeling this",
+        "lead": "Real words from people living with diabetes and changing vision.",
+        "speed": 60,
+        "show_count": 6,
+        "more_label": "Read more stories",
+        "less_label": "Show fewer",
+        "chips": "Family\nDriving\nIndependence\nDoctor visits",
+        "all_label": "All"
+      }
     },
     "router": {
       "type": "pf-bs-router",
-      "settings": {
-        "bg": "cream",
-        "eyebrow": "Sound familiar?",
-        "heading": "“Your sugar looks good.” So why do your eyes keep getting worse?",
-        "lead": "Tap each one. These are the signs people with diabetes keep hearing are “just age.”",
-        "summary": "If two or more of these sound like you, it’s not your fault. It’s your smallest blood vessels.",
-        "safety": "This isn’t a diagnosis. Changes in your vision can be serious. If you notice new floaters, dark spots, flashes or blurry patches, see your eye doctor right away, and keep every appointment and treatment you’re on.",
-        "link_text": "See how the 4-step formula works",
-        "link_url": "#reset"
-      },
       "blocks": {
         "zone1": {
           "type": "zone",
           "settings": {
-            "scene": "pf-cy-scene-eyes.webp",
-            "scene_alt": "Reading the morning paper through blur and floaters",
-            "scene_caption": "Your morning paper. The print swims and specks drift across it.",
             "key": "eyes",
             "label": "Eyes",
             "asset": "pf-cy-scene-eyes.webp",
             "icon": "sparkle",
             "panel_heading": "The words won’t hold still",
+            "scene": "pf-cy-scene-eyes.webp",
+            "scene_alt": "Reading the morning paper through blur and floaters",
+            "scene_caption": "Your morning paper. The print swims and specks drift across it.",
             "x": 50,
             "y": 20,
             "side": "right"
@@ -377,14 +368,14 @@
         "zone2": {
           "type": "zone",
           "settings": {
-            "scene": "pf-cy-scene-night.webp",
-            "scene_alt": "Oncoming headlights bursting into glare on a dark road",
-            "scene_caption": "8 pm on a two-lane road. One set of headlights and the lane is gone.",
             "key": "night",
             "label": "Night driving",
             "asset": "pf-cy-scene-night.webp",
             "icon": "zap",
             "panel_heading": "Headlights like explosions",
+            "scene": "pf-cy-scene-night.webp",
+            "scene_alt": "Oncoming headlights bursting into glare on a dark road",
+            "scene_caption": "8 pm on a two-lane road. One set of headlights and the lane is gone.",
             "x": 53,
             "y": 67,
             "side": "left"
@@ -393,14 +384,14 @@
         "zone3": {
           "type": "zone",
           "settings": {
-            "scene": "pf-cy-scene-hands.webp",
-            "scene_alt": "Pale cold hands wrapped around a mug of tea",
-            "scene_caption": "Both hands on the mug, and they still won’t warm up.",
             "key": "hands",
             "label": "Hands",
             "asset": "pf-cy-scene-hands.webp",
             "icon": "thermo",
             "panel_heading": "Cold, tingling fingers",
+            "scene": "pf-cy-scene-hands.webp",
+            "scene_alt": "Pale cold hands wrapped around a mug of tea",
+            "scene_caption": "Both hands on the mug, and they still won’t warm up.",
             "x": 48,
             "y": 90,
             "side": "left"
@@ -409,14 +400,14 @@
         "zone4": {
           "type": "zone",
           "settings": {
-            "scene": "pf-cy-scene-energy.webp",
-            "scene_alt": "Slumped in an armchair at 3 pm next to a glucose meter",
-            "scene_caption": "3 pm. The list is still on the table and you can’t get out of the chair.",
             "key": "energy",
             "label": "Energy",
             "asset": "pf-cy-scene-energy.webp",
             "icon": "zap",
             "panel_heading": "Tired by mid-afternoon",
+            "scene": "pf-cy-scene-energy.webp",
+            "scene_alt": "Slumped in an armchair at 3 pm next to a glucose meter",
+            "scene_caption": "3 pm. The list is still on the table and you can’t get out of the chair.",
             "x": 62,
             "y": 48,
             "side": "right"
@@ -425,14 +416,14 @@
         "zone5": {
           "type": "zone",
           "settings": {
-            "scene": "pf-cy-scene-feet.webp",
-            "scene_alt": "Wool socks and a hot water bottle under the quilt",
-            "scene_caption": "Wool socks, a hot water bottle, and your feet are still cold.",
             "key": "feet",
             "label": "Feet",
             "asset": "pf-cy-scene-feet.webp",
             "icon": "thermo",
             "panel_heading": "Feet that never warm up",
+            "scene": "pf-cy-scene-feet.webp",
+            "scene_alt": "Wool socks and a hot water bottle under the quilt",
+            "scene_caption": "Wool socks, a hot water bottle, and your feet are still cold.",
             "x": 24,
             "y": 94,
             "side": "right"
@@ -505,20 +496,22 @@
         "symptom9",
         "symptom10",
         "symptom11"
-      ]
+      ],
+      "settings": {
+        "map_image": "",
+        "map_alt": "",
+        "bg": "cream",
+        "eyebrow": "Sound familiar?",
+        "heading": "“Your sugar looks good.” So why do your eyes keep getting worse?",
+        "lead": "Tap each one. These are the signs people with diabetes keep hearing are “just age.”",
+        "summary": "If two or more of these sound like you, it’s not your fault. It’s your smallest blood vessels.",
+        "safety": "This isn’t a diagnosis. Changes in your vision can be serious. If you notice new floaters, dark spots, flashes or blurry patches, see your eye doctor right away, and keep every appointment and treatment you’re on.",
+        "link_text": "See how the 4-step formula works",
+        "link_url": "#reset"
+      }
     },
     "system": {
       "type": "pf-bs-system",
-      "settings": {
-        "bg": "white",
-        "eyebrow": "The part an A1C number doesn’t show",
-        "heading": "Diabetes isn’t just a sugar problem. It’s a <em>blood vessel</em> problem.",
-        "split_heading": "You did everything you were told.",
-        "split_text": "<p>You cut the carbs. You checked your sugar. You heard <strong>“your numbers look good.”</strong> And your eyes still got worse at the next visit.</p><p>Here’s what nobody explains in that office. Your retina is fed by some of the smallest blood vessels in your body, and it uses more oxygen for its size than almost any tissue you have. Years of high blood sugar wear those vessel walls down until less blood gets through. A starved retina sends out an emergency signal to grow new vessels, but those new vessels are weak and leak. Lowering your sugar slows the wear. It doesn’t bring the flow back on its own.</p><p>That’s why we built a formula around one thing: <strong>supporting healthy blood flow to the small vessels.*</strong></p>",
-        "image": "pf-cy-portrait.webp",
-        "image_alt": "Woman in her sixties reading the morning paper on her porch",
-        "lead": ""
-      },
       "blocks": {
         "stat1": {
           "type": "stat",
@@ -606,19 +599,20 @@
         "pill6",
         "pill7",
         "pill8"
-      ]
+      ],
+      "settings": {
+        "bg": "white",
+        "eyebrow": "The part an A1C number doesn’t show",
+        "heading": "Diabetes isn’t just a sugar problem. It’s a <em>blood vessel</em> problem.",
+        "lead": "",
+        "split_heading": "You did everything you were told.",
+        "split_text": "<p>You cut the carbs. You checked your sugar. You heard <strong>“your numbers look good.”</strong> And your eyes still got worse at the next visit.</p><p>Here’s what nobody explains in that office. Your retina is fed by some of the smallest blood vessels in your body, and it uses more oxygen for its size than almost any tissue you have. Years of high blood sugar wear those vessel walls down until less blood gets through. A starved retina sends out an emergency signal to grow new vessels, but those new vessels are weak and leak. Lowering your sugar slows the wear. It doesn’t bring the flow back on its own.</p><p>That’s why we built a formula around one thing: <strong>supporting healthy blood flow to the small vessels.*</strong></p>",
+        "image": "pf-cy-portrait.webp",
+        "image_alt": "Woman in her sixties reading the morning paper on her porch"
+      }
     },
     "loop": {
       "type": "pf-bs-loop",
-      "settings": {
-        "bg": "cream",
-        "eyebrow": "Why it keeps getting worse",
-        "heading": "Every day adds a little more wear",
-        "lead": "None of this is your fault. Even small sugar spikes, every single day, keep grinding on the same tiny vessels.",
-        "ring_center": "The starvation loop",
-        "copy_heading": "Break the loop at the vessels",
-        "copy": "<p>Eye vitamins send nutrients through your blood, but they still need a way in. Lowering your sugar slows the damage, but it doesn’t reopen the flow by itself.</p><p>That’s the gap Peak Form Cayenne was made for: daily support for the circulation that carries everything else where it needs to go.*</p>"
-      },
       "blocks": {
         "trigger1": {
           "type": "trigger",
@@ -690,19 +684,19 @@
         "node6",
         "node7",
         "node8"
-      ]
+      ],
+      "settings": {
+        "bg": "cream",
+        "eyebrow": "Why it keeps getting worse",
+        "heading": "Every day adds a little more wear",
+        "lead": "None of this is your fault. Even small sugar spikes, every single day, keep grinding on the same tiny vessels.",
+        "ring_center": "The starvation loop",
+        "copy_heading": "Break the loop at the vessels",
+        "copy": "<p>Eye vitamins send nutrients through your blood, but they still need a way in. Lowering your sugar slows the damage, but it doesn’t reopen the flow by itself.</p><p>That’s the gap Peak Form Cayenne was made for: daily support for the circulation that carries everything else where it needs to go.*</p>"
+      }
     },
     "tried": {
       "type": "pf-bs-tried",
-      "settings": {
-        "bg": "white",
-        "eyebrow": "If you’re here, you’ve probably already tried...",
-        "heading": "Everything except the blood flow",
-        "closing": "It was never about willpower. Your smallest vessels need support, every single day.",
-        "button": "Try Peak Form Cayenne",
-        "button_url": "#pfm-top",
-        "guarantee_line": "60-day money-back guarantee"
-      },
       "blocks": {
         "card1": {
           "type": "card",
@@ -760,23 +754,20 @@
         "card4",
         "card5",
         "card6"
-      ]
+      ],
+      "settings": {
+        "bg": "white",
+        "eyebrow": "If you’re here, you’ve probably already tried...",
+        "heading": "Everything except the blood flow",
+        "lead": "",
+        "closing": "It was never about willpower. Your smallest vessels need support, every single day.",
+        "button": "Try Peak Form Cayenne",
+        "button_url": "#pfm-top",
+        "guarantee_line": "60-day money-back guarantee"
+      }
     },
     "reset": {
       "type": "pf-bs-reset",
-      "settings": {
-        "anchor": "reset",
-        "bg": "soft",
-        "eyebrow": "The 4-step circulation formula",
-        "heading": "Four steps. <em>One softgel.</em>",
-        "lead": "Hot cayenne sealed in oil, with the botanicals that help it work. Every dose on the label.",
-        "study_label": "See the research",
-        "promo_heading": "Why it has to be in oil",
-        "promo_text": "Capsaicin is fat-soluble. Dry spice-rack powder has no stated potency and nothing to carry it. Ours is sealed in a softgel with black pepper extract.",
-        "button": "Start my daily ritual",
-        "button_url": "#pfm-top",
-        "guarantee_line": "60-day money-back guarantee"
-      },
       "blocks": {
         "step1": {
           "type": "step",
@@ -860,48 +851,57 @@
         "promo_point6",
         "promo_point7",
         "promo_point8"
-      ]
+      ],
+      "settings": {
+        "anchor": "reset",
+        "bg": "soft",
+        "eyebrow": "The 4-step circulation formula",
+        "heading": "Four steps. <em>One softgel.</em>",
+        "lead": "Hot cayenne sealed in oil, with the botanicals that help it work. Every dose on the label.",
+        "study_label": "See the research",
+        "promo_heading": "Why it has to be in oil",
+        "promo_text": "Capsaicin is fat-soluble. Dry spice-rack powder has no stated potency and nothing to carry it. Ours is sealed in a softgel with black pepper extract.",
+        "button": "Start my daily ritual",
+        "button_url": "#pfm-top",
+        "guarantee_line": "60-day money-back guarantee"
+      }
     },
     "timeline": {
       "type": "pf-bs-timeline",
-      "settings": {
-        "bg": "white",
-        "eyebrow": "What to expect",
-        "heading": "An honest timeline",
-        "lead": "Circulation support builds with daily use. Here’s how the ritual goes.*",
-        "footnote": "*Individual results vary. Keep every appointment with your eye doctor and track your own changes with them."
-      },
       "blocks": {
         "milestone1": {
           "type": "milestone",
           "settings": {
             "when": "Day 1",
             "title": "Start the ritual",
-            "text": "One softgel with your morning coffee. That’s it."
+            "text": "One softgel with your morning coffee. That’s it.",
+            "highlight": false
           }
         },
         "milestone2": {
           "type": "milestone",
           "settings": {
             "when": "Weeks 1 to 3",
-            "title": "Build the habit",
-            "text": "Take it every day with food. Consistency is what counts.*"
+            "title": "Daily circulation support",
+            "text": "Cayenne, beetroot and hawthorn provide daily circulatory support. Healthy circulation is important for delivering oxygen and nutrients throughout the body, including the eyes.",
+            "highlight": false
           }
         },
         "milestone3": {
           "type": "milestone",
           "settings": {
             "when": "Weeks 4 to 8",
-            "title": "Circulation support",
-            "text": "Cayenne, beetroot and hawthorn support healthy blood flow, every day.* Notice your hands, your feet, your energy."
+            "title": "Make your eye health a priority",
+            "text": "Stay consistent with your routine, keep track of any changes in your vision and continue your regular eye care appointments.",
+            "highlight": false
           }
         },
         "milestone4": {
           "type": "milestone",
           "settings": {
             "when": "Day 60",
-            "title": "Your call",
-            "text": "Keep going, or get your money back. That’s the 60-day guarantee.",
+            "title": "Your eyes. Your choice.",
+            "text": "Continue your daily routine or request your money back. You're covered by our 90-day money-back guarantee.",
             "highlight": true
           }
         }
@@ -911,26 +911,19 @@
         "milestone2",
         "milestone3",
         "milestone4"
-      ]
+      ],
+      "settings": {
+        "bg": "white",
+        "eyebrow": "What to expect",
+        "heading": "An honest timeline",
+        "lead": "Circulation support builds with daily use. Here’s how the ritual goes.*",
+        "footnote": "*Individual results vary. Keep every appointment with your eye doctor and track your own changes with them.",
+        "donut_heading": "What customers reported after 60 days",
+        "donut_source": ""
+      }
     },
     "compare": {
       "type": "pf-cy-vs",
-      "settings": {
-        "bg_a": "#3a0907",
-        "bg_b": "#8c1714",
-        "red": "#8c1714",
-        "gold": "#e6c77f",
-        "eyebrow": "Peak Form vs. other brands",
-        "heading": "Why Peak Form, not just any cayenne",
-        "lead": "The details other brands skip.",
-        "brand": "peakform",
-        "brand_sub": "Cayenne 12-in-1",
-        "us_image": "pf-cy-pouch-cut.webp",
-        "them": "Other Brands",
-        "button": "Try Peak Form Cayenne",
-        "button_url": "#pfm-top",
-        "note": "“Other brands” means common cayenne capsules and spice-rack cayenne on the market, not one specific brand. *These statements have not been evaluated by the Food and Drug Administration."
-      },
       "blocks": {
         "row1": {
           "type": "row",
@@ -997,18 +990,26 @@
         "row5",
         "row6",
         "row7"
-      ]
+      ],
+      "settings": {
+        "bg_a": "#3a0907",
+        "bg_b": "#8c1714",
+        "red": "#8c1714",
+        "gold": "#e6c77f",
+        "eyebrow": "Peak Form vs. other brands",
+        "heading": "Why Peak Form, not just any cayenne",
+        "lead": "The details other brands skip.",
+        "brand": "peakform",
+        "brand_sub": "Cayenne 12-in-1",
+        "us_image": "pf-cy-pouch-cut.webp",
+        "them": "Other Brands",
+        "button": "Try Peak Form Cayenne",
+        "button_url": "#pfm-top",
+        "note": "“Other brands” means common cayenne capsules and spice-rack cayenne on the market, not one specific brand. *These statements have not been evaluated by the Food and Drug Administration."
+      }
     },
     "guarantee": {
       "type": "pf-bs-guarantee",
-      "settings": {
-        "bg": "cream",
-        "days": "60",
-        "heading": "Try it for 60 days. Love it or get your money back.",
-        "lead": "If it’s not right for you, email us within 60 days for a full refund. No hoops.",
-        "button": "Start my ritual",
-        "button_url": "#pfm-top"
-      },
       "blocks": {
         "photo_1": {
           "type": "photo",
@@ -1120,14 +1121,19 @@
         "tile_10",
         "tile_11",
         "tile_12"
-      ]
+      ],
+      "settings": {
+        "bg": "cream",
+        "days": "60",
+        "heading": "Try it for 60 days. Love it or get your money back.",
+        "lead": "If it’s not right for you, email us within 60 days for a full refund. No hoops.",
+        "quality": "",
+        "button": "Start my ritual",
+        "button_url": "#pfm-top"
+      }
     },
     "faq": {
       "type": "pf-bs-faq",
-      "settings": {
-        "bg": "soft",
-        "heading": "Questions, answered"
-      },
       "blocks": {
         "qa1": {
           "type": "qa",
@@ -1219,7 +1225,12 @@
         "qa9",
         "qa10",
         "qa11"
-      ]
+      ],
+      "settings": {
+        "bg": "soft",
+        "heading": "Questions, answered",
+        "lead": ""
+      }
     },
     "final": {
       "type": "pf-bs-final",
@@ -1232,7 +1243,8 @@
         "button_url": "#pfm-top",
         "guarantee_line": "60-day money-back guarantee",
         "image": "pf-cy-gallery-1.webp",
-        "image_alt": "Peak Form Cayenne pouch with fresh cayenne"
+        "image_alt": "Peak Form Cayenne pouch with fresh cayenne",
+        "disclaimer": ""
       }
     }
   },
