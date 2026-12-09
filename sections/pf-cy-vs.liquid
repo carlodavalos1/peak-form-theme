@@ -1,0 +1,119 @@
+{%- comment -%} Peak Form: "Us vs. other brands" comparison on a dark gradient band (row labels, white brand card with checks and overlapping pouch, translucent other-brands card with x's). {%- endcomment -%}
+{% render 'pf-bs-assets' %}
+{%- assign s = section.settings -%}
+{%- assign sid = '#shopify-section-' | append: section.id -%}
+<style>
+  {{ sid }} .pfv { background: linear-gradient(160deg, {{ s.bg_a }} 0%, {{ s.bg_b }} 100%); color: #fff; padding: 88px 20px 96px; font-family: 'Rubik', system-ui, -apple-system, sans-serif; }
+  {{ sid }} .pfv-in { max-width: 1080px; margin: 0 auto; }
+  {{ sid }} .pfv-head { text-align: center; margin-bottom: 104px; }
+  html body {{ sid }} .pfv-eyebrow { display: inline-block; font-size: 14px; letter-spacing: .16em; text-transform: uppercase; font-weight: 600; color: {{ s.gold }}; margin-bottom: 14px; }
+  html body {{ sid }} .pfv-h2 { font-family: 'Lora', Georgia, serif !important; font-weight: 500 !important; font-size: 48px; line-height: 1.12; color: #fff !important; margin: 0 0 12px !important; }
+  html body {{ sid }} .pfv-lead { font-size: 20px; line-height: 1.5; color: rgba(255,255,255,.82); margin: 0; }
+  {{ sid }} .pfv-grid { display: grid; grid-template-columns: 1fr 1.25fr 1fr; column-gap: 20px; position: relative; }
+  {{ sid }} .pfv-card { grid-row: 1 / -1; border-radius: 22px; }
+  {{ sid }} .pfv-card--us { grid-column: 2; background: #fff; box-shadow: 0 24px 60px rgba(0,0,0,.28); }
+  {{ sid }} .pfv-card--them { grid-column: 3; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); }
+  {{ sid }} .pfv-top { grid-row: 1; position: relative; z-index: 1; display: flex; align-items: center; padding: 28px 26px 18px; min-height: 104px; }
+  {{ sid }} .pfv-top--us { grid-column: 2; }
+  {{ sid }} .pfv-top--them { grid-column: 3; justify-content: center; }
+  html body {{ sid }} .pfv-brand { font-family: 'Lora', Georgia, serif; font-size: 30px; font-weight: 600; color: {{ s.red }} !important; letter-spacing: -.01em; line-height: 1; }
+  html body {{ sid }} .pfv-brand small { display: block; font-family: 'Rubik', sans-serif; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: #8a6f68; font-weight: 500; margin-top: 6px; }
+  html body {{ sid }} .pfv-them { font-size: 22px; font-weight: 600; color: rgba(255,255,255,.9); }
+  {{ sid }} .pfv-pouch { position: absolute; right: -34px; top: -78px; width: 150px; height: auto; filter: drop-shadow(0 18px 24px rgba(0,0,0,.35)); transform: rotate(6deg); }
+  {{ sid }} .pfv-lbl, {{ sid }} .pfv-c { position: relative; z-index: 1; display: flex; align-items: center; min-height: 72px; padding: 14px 26px; font-size: 17px; line-height: 1.35; }
+  {{ sid }} .pfv-lbl { grid-column: 1; justify-content: flex-end; text-align: right; font-weight: 600; font-size: 18px; color: rgba(255,255,255,.92); padding-left: 0; }
+  {{ sid }} .pfv-c { gap: 12px; }
+  {{ sid }} .pfv-c--us { grid-column: 2; color: #2a1210; border-top: 1px solid #f0e2dc; }
+  {{ sid }} .pfv-c--them { grid-column: 3; color: rgba(255,255,255,.72); border-top: 1px solid rgba(255,255,255,.12); }
+  {{ sid }} .pfv-lbl { border-top: 1px solid rgba(255,255,255,.12); }
+  {{ sid }} .pfv-ic { flex: 0 0 26px; width: 26px; height: 26px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; }
+  {{ sid }} .pfv-ic svg { width: 15px; height: 15px; stroke-width: 3; }
+  {{ sid }} .pfv-c--us .pfv-ic { background: {{ s.red }}; color: #fff; }
+  {{ sid }} .pfv-c--them .pfv-ic { background: rgba(255,255,255,.14); color: rgba(255,255,255,.7); }
+  {{ sid }} .pfv-c b { font-weight: 600; }
+  {{ sid }} .pfv-c small { display: none; }
+  {{ sid }} .pfv-end { grid-column: 2 / 4; }
+  {{ sid }} .pfv-pad { height: 18px; }
+  {{ sid }} .pfv-cta { text-align: center; margin-top: 44px; }
+  html body {{ sid }} .pfv-btn { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; min-width: 320px; padding: 20px 36px; border-radius: 999px; background: #fff; color: {{ s.red }} !important; font-weight: 600; font-size: 19px; text-decoration: none; box-shadow: 0 12px 30px rgba(0,0,0,.25); }
+  html body {{ sid }} .pfv-note { font-size: 13px; line-height: 1.5; color: rgba(255,255,255,.6); margin: 22px auto 0; max-width: 760px; text-align: center; }
+  @media (max-width: 900px) {
+    {{ sid }} .pfv { padding: 64px 14px 72px; }
+    html body {{ sid }} .pfv-h2 { font-size: 34px; }
+    html body {{ sid }} .pfv-lead { font-size: 17px; }
+    {{ sid }} .pfv-head { margin-bottom: 84px; }
+    {{ sid }} .pfv-grid { grid-template-columns: 1.15fr 1fr; column-gap: 10px; }
+    {{ sid }} .pfv-lbl { display: none; }
+    {{ sid }} .pfv-card--us, {{ sid }} .pfv-top--us, {{ sid }} .pfv-c--us { grid-column: 1; }
+    {{ sid }} .pfv-card--them, {{ sid }} .pfv-top--them, {{ sid }} .pfv-c--them { grid-column: 2; }
+    {{ sid }} .pfv-end { grid-column: 1 / 3; }
+    {{ sid }} .pfv-top { padding: 20px 14px 12px; min-height: 84px; }
+    html body {{ sid }} .pfv-brand { font-size: 21px; }
+    html body {{ sid }} .pfv-brand small { font-size: 10px; }
+    html body {{ sid }} .pfv-them { font-size: 16px; }
+    {{ sid }} .pfv-pouch { width: 92px; right: -12px; top: -66px; }
+    {{ sid }} .pfv-c { flex-direction: column; align-items: flex-start; justify-content: center; gap: 6px; padding: 12px 14px; font-size: 14px; min-height: 96px; }
+    {{ sid }} .pfv-c small { display: block; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; opacity: .7; }
+    {{ sid }} .pfv-ic { flex-basis: 22px; width: 22px; height: 22px; }
+    html body {{ sid }} .pfv-btn { min-width: 0; width: 100%; }
+  }
+</style>
+<div class="pfv">
+  <div class="pfv-in">
+    <div class="pfv-head">
+      {%- if s.eyebrow != blank -%}<span class="pfv-eyebrow">{{ s.eyebrow }}</span>{%- endif -%}
+      <h2 class="pfv-h2">{{ s.heading }}</h2>
+      {%- if s.lead != blank -%}<p class="pfv-lead">{{ s.lead }}</p>{%- endif -%}
+    </div>
+    <div class="pfv-grid" style="grid-template-rows: auto repeat({{ section.blocks.size }}, auto) auto;">
+      <div class="pfv-card pfv-card--us"></div>
+      <div class="pfv-card pfv-card--them"></div>
+      <div class="pfv-top pfv-top--us">
+        <span class="pfv-brand">{{ s.brand }}{%- if s.brand_sub != blank -%}<small>{{ s.brand_sub }}</small>{%- endif -%}</span>
+        {%- if s.us_image != blank -%}<img class="pfv-pouch" src="{{ s.us_image | asset_url }}" alt="" width="300" height="300" loading="lazy">{%- endif -%}
+      </div>
+      <div class="pfv-top pfv-top--them"><span class="pfv-them">{{ s.them }}</span></div>
+      {%- for b in section.blocks -%}
+        {%- assign r = forloop.index | plus: 1 -%}
+        <div class="pfv-lbl" style="grid-row:{{ r }}" {{ b.shopify_attributes }}>{{ b.settings.label }}</div>
+        <div class="pfv-c pfv-c--us" style="grid-row:{{ r }}"><small>{{ b.settings.label }}</small><span style="display:flex;gap:12px;align-items:center"><span class="pfv-ic">{% render 'pf-bs-icon', name: 'check' %}</span><span>{{ b.settings.us }}</span></span></div>
+        <div class="pfv-c pfv-c--them" style="grid-row:{{ r }}"><small>{{ b.settings.label }}</small><span style="display:flex;gap:12px;align-items:center"><span class="pfv-ic">{% render 'pf-bs-icon', name: 'x' %}</span><span>{{ b.settings.them }}</span></span></div>
+      {%- endfor -%}
+      <div class="pfv-end pfv-pad" style="grid-row:{{ section.blocks.size | plus: 2 }}"></div>
+    </div>
+    {%- if s.button != blank -%}<div class="pfv-cta"><a class="pfv-btn" href="{{ s.button_url | default: '#pfm-top' }}">{{ s.button }}</a></div>{%- endif -%}
+    {%- if s.note != blank -%}<p class="pfv-note">{{ s.note }}</p>{%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "PF brand vs. others",
+  "tag": "section",
+  "class": "pf-cy-section",
+  "settings": [
+    { "type": "color", "id": "bg_a", "label": "Gradient start", "default": "#3a0907" },
+    { "type": "color", "id": "bg_b", "label": "Gradient end", "default": "#8c1714" },
+    { "type": "color", "id": "red", "label": "Brand red", "default": "#8c1714" },
+    { "type": "color", "id": "gold", "label": "Eyebrow color", "default": "#e6c77f" },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Peak Form vs. other brands" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Why Peak Form, not just any cayenne" },
+    { "type": "text", "id": "lead", "label": "Subhead", "default": "The details other brands skip." },
+    { "type": "text", "id": "brand", "label": "Brand name", "default": "peakform" },
+    { "type": "text", "id": "brand_sub", "label": "Brand small line", "default": "Cayenne 12-in-1" },
+    { "type": "text", "id": "us_image", "label": "Product image (theme file name)", "default": "pf-cy-pouch-cut.webp" },
+    { "type": "text", "id": "them", "label": "Other column title", "default": "Other Brands" },
+    { "type": "text", "id": "button", "label": "Button" },
+    { "type": "text", "id": "button_url", "label": "Button link", "default": "#pfm-top" },
+    { "type": "textarea", "id": "note", "label": "Small note" }
+  ],
+  "blocks": [
+    { "type": "row", "name": "Row", "settings": [
+      { "type": "text", "id": "label", "label": "Row label" },
+      { "type": "text", "id": "us", "label": "Ours" },
+      { "type": "text", "id": "them", "label": "Others" }
+    ] }
+  ],
+  "presets": [ { "name": "PF brand vs. others" } ]
+}
+{% endschema %}

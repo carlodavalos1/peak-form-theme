@@ -4,6 +4,12 @@
   assign s = section.settings
   assign zones = section.blocks | where: 'type', 'zone'
   assign syms = section.blocks | where: 'type', 'symptom'
+  assign has_scene = false
+  for z in zones
+    if z.settings.scene != blank
+      assign has_scene = true
+    endif
+  endfor
 -%}
 <div class="pfb pfb-band pfb-band--{{ s.bg }}">
   <div class="pfb-in" data-pfb-router>
@@ -20,6 +26,16 @@
     </div>
 
     <div class="pfb-router">
+      {%- if has_scene -%}
+      <div class="pfb-map pfb-map--photo pfb-map--scenes">
+        {%- for z in zones -%}
+          <figure class="pfb-scene{% if forloop.first %} is-on{% endif %}" data-pfb-panel="{{ z.settings.key }}">
+            <img src="{{ z.settings.scene | asset_url }}" alt="{{ z.settings.scene_alt | escape }}" width="896" height="1120" loading="lazy">
+            {%- if z.settings.scene_caption != blank -%}<figcaption>{{ z.settings.scene_caption }}</figcaption>{%- endif -%}
+          </figure>
+        {%- endfor -%}
+      </div>
+      {%- else -%}
       <div class="pfb-map{% if s.map_image != blank %} pfb-map--photo{% endif %}">
         {%- if s.map_image != blank -%}
         <img class="pfb-map__img" src="{{ s.map_image | asset_url }}" alt="{{ s.map_alt | escape }}" width="1000" height="1250" loading="lazy">
@@ -38,6 +54,7 @@
           <button type="button" class="pfb-hot{% if z.settings.side == 'left' %} pfb-hot--l{% endif %}{% if forloop.first %} is-on{% endif %}" style="left:{{ z.settings.x }}%;top:{{ z.settings.y }}%" data-pfb-hot="{{ z.settings.key }}" aria-label="{{ z.settings.label | escape }}"><span class="pfb-hot__dot"></span><span class="pfb-hot__lbl">{{ z.settings.label }}</span></button>
         {%- endfor -%}
       </div>
+      {%- endif -%}
 
       <div>
         {%- for z in zones -%}
@@ -93,6 +110,9 @@
       { "type": "text", "id": "asset", "label": "Photo (theme asset, replaces the icon)" },
       { "type": "text", "id": "icon", "label": "Icon", "default": "zap" },
       { "type": "text", "id": "panel_heading", "label": "Panel heading" },
+      { "type": "text", "id": "scene", "label": "Scene photo (theme asset)", "info": "When any zone has a scene photo, the body map is replaced by one scene per tab." },
+      { "type": "text", "id": "scene_alt", "label": "Scene alt text" },
+      { "type": "text", "id": "scene_caption", "label": "Scene caption" },
       { "type": "number", "id": "x", "label": "Dot left (%)", "default": 50 },
       { "type": "number", "id": "y", "label": "Dot top (%)", "default": 50 },
       { "type": "select", "id": "side", "label": "Label side", "default": "right", "options": [ { "value": "right", "label": "Right" }, { "value": "left", "label": "Left" } ] }
