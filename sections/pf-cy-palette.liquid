@@ -1,0 +1,26 @@
+{%- comment -%} Peak Form / Cayenne: recolors the shared pf-bs-* sections from Black Seed brown to cayenne red. Put it first in the template. {%- endcomment -%}
+<style>
+  html body .pfb {
+    --bs-cream: {{ section.settings.cream }}; --bs-soft: {{ section.settings.soft }}; --bs-wash: {{ section.settings.wash }};
+    --bs-line: {{ section.settings.line }}; --bs-accent: {{ section.settings.accent }}; --bs-accent-2: {{ section.settings.accent_2 }};
+    --bs-dark: {{ section.settings.dark }}; --bs-tan: {{ section.settings.gold }}; --bs-ink: {{ section.settings.ink }};
+  }
+</style>
+
+{% schema %}
+{
+  "name": "PF Cayenne colors",
+  "settings": [
+    { "type": "color", "id": "accent", "label": "Accent", "default": "#8C1714" },
+    { "type": "color", "id": "accent_2", "label": "Accent hover", "default": "#A82820" },
+    { "type": "color", "id": "dark", "label": "Dark band", "default": "#4A0F0C" },
+    { "type": "color", "id": "gold", "label": "Gold", "default": "#C9A24A" },
+    { "type": "color", "id": "ink", "label": "Heading ink", "default": "#2A1210" },
+    { "type": "color", "id": "cream", "label": "Cream band", "default": "#F7EFE8" },
+    { "type": "color", "id": "soft", "label": "Soft band", "default": "#FBF7F3" },
+    { "type": "color", "id": "wash", "label": "Wash", "default": "#F8E7E3" },
+    { "type": "color", "id": "line", "label": "Lines", "default": "#EBD7CF" }
+  ],
+  "presets": [ { "name": "PF Cayenne colors" } ]
+}
+{% endschema %}

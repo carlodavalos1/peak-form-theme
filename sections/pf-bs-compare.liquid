@@ -10,7 +10,7 @@
     </div>
     <div class="pfb-cmp">
       <table>
-        <thead><tr><th></th><th class="is-us"><img src="{{ 'pf-bs-pouch-cut.webp' | asset_url }}" alt="" width="64" height="64" loading="lazy">{{ s.col_us }}</th><th>{{ s.col_a }}</th><th>{{ s.col_b }}</th></tr></thead>
+        <thead><tr><th></th><th class="is-us"><img src="{{ s.us_image | default: 'pf-bs-pouch-cut.webp' | asset_url }}" alt="" width="64" height="64" loading="lazy">{{ s.col_us }}</th><th>{{ s.col_a }}</th><th>{{ s.col_b }}</th></tr></thead>
         <tbody>
           {%- for b in section.blocks -%}
             <tr {{ b.shopify_attributes }}>
@@ -41,6 +41,7 @@
   "tag": "section",
   "class": "pf-bs-section",
   "settings": [
+    { "type": "text", "id": "us_image", "label": "Our product image (theme file name)", "default": "pf-bs-pouch-cut.webp" },
     { "type": "select", "id": "bg", "label": "Background", "default": "cream", "options": [ { "value": "cream", "label": "Cream" }, { "value": "soft", "label": "Soft" }, { "value": "white", "label": "White" } ] },
     { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
     { "type": "text", "id": "heading", "label": "Heading" },
