@@ -83,6 +83,7 @@
         "refill_sub_only": true,
         "badge_text": "Black Friday - Save [x]%",
         "subscription_default": true,
+        "sub_mode": "always",
         "show_stock": false
       },
       "blocks": {
