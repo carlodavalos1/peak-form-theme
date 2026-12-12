@@ -38,6 +38,9 @@
   if sub_mode == 'always'
     assign sub_start = true
   endif
+  if sub_mode == 'off'
+    assign sub_start = false
+  endif
   assign first_refill = first_tier.settings.refill_text
   assign keep = 100 | minus: sel_off
   assign now = cv.price | times: sel_qty | times: keep | divided_by: 100

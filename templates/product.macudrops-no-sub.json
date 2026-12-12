@@ -1,0 +1,1042 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "pf_ticker": {
+      "type": "pf-md-ticker",
+      "settings": {
+        "speed": 40
+      },
+      "blocks": {
+        "t0": {
+          "type": "item",
+          "settings": {
+            "icon": "eye",
+            "text": "All 3 macular pigments"
+          }
+        },
+        "t1": {
+          "type": "item",
+          "settings": {
+            "icon": "drop",
+            "text": "60-second sublingual drops"
+          }
+        },
+        "t2": {
+          "type": "item",
+          "settings": {
+            "icon": "japan",
+            "text": "Made in Japan"
+          }
+        },
+        "t3": {
+          "type": "item",
+          "settings": {
+            "icon": "flask",
+            "text": "Third-party tested every batch"
+          }
+        },
+        "t4": {
+          "type": "item",
+          "settings": {
+            "icon": "gmp",
+            "text": "GMP-certified facility"
+          }
+        },
+        "t5": {
+          "type": "item",
+          "settings": {
+            "icon": "shield",
+            "text": "60-day money-back guarantee"
+          }
+        }
+      },
+      "block_order": [
+        "t0",
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5"
+      ]
+    },
+    "pf_buybox": {
+      "type": "pf-md-buybox",
+      "settings": {
+        "subtitle": "<p>All 3 macular pigments plus 4 supporting nutrients, <strong>absorbed under the tongue in 60 seconds a day</strong>.</p>",
+        "notice_text": "<p>MacuDrops is made in small batches in Japan, and every batch is third-party tested before it ships. Bundles give you the lowest price per bottle.</p><p>PS: Only sold here. We don’t sell on Amazon or eBay.</p>",
+        "gallery_assets": "pf-md-gallery-1.webp, pf-md-gallery-2.webp, pf-md-gallery-3.webp, pf-md-gallery-4.webp, pf-md-gallery-5.webp, pf-md-gallery-6.webp, pf-md-gallery-7.webp, pf-md-gallery-8.webp, pf-md-gallery-9.webp",
+        "tiers_heading": "Choose Your Bundle",
+        "sub_heading": "Save 25% Extra with Automatic Refills",
+        "sub_text": "Zero Commitment | Cancel Anytime",
+        "refill_1": "Refills Ship Every 30 Days",
+        "refill_1_icon": "truck",
+        "refill_2": "Stop or Cancel Anytime",
+        "refill_2_icon": "clock",
+        "refill_sub_only": true,
+        "badge_text": "Black Friday - Save [x]%",
+        "subscription_default": false,
+        "sub_mode": "off",
+        "show_stock": false
+      },
+      "blocks": {
+        "bul1": {
+          "type": "bullet",
+          "settings": {
+            "text": "All 3 macular pigments: lutein, zeaxanthin and meso-zeaxanthin"
+          }
+        },
+        "bul2": {
+          "type": "bullet",
+          "settings": {
+            "text": "Helps filter harsh blue light*"
+          }
+        },
+        "bul3": {
+          "type": "bullet",
+          "settings": {
+            "text": "Supports contrast and night vision*"
+          }
+        },
+        "bul4": {
+          "type": "bullet",
+          "settings": {
+            "text": "60 seconds under the tongue. No pills to swallow"
+          }
+        },
+        "tier1": {
+          "type": "tier",
+          "settings": {
+            "name": "Buy 1 Bottle",
+            "qty": 1,
+            "discount": 0,
+            "variant_position": 1,
+            "bottles": 1,
+            "asset": "pf-md-bundle-1.webp",
+            "compare_price": "59.99"
+          }
+        },
+        "tier2": {
+          "type": "tier",
+          "settings": {
+            "name": "Buy 2 Get 1 FREE",
+            "qty": 1,
+            "discount": 0,
+            "variant_position": 2,
+            "bottles": 3,
+            "ship_text": "FREE Shipping",
+            "asset": "pf-md-bundle-3.webp",
+            "badge_1": "Most Popular",
+            "selected": true
+          }
+        },
+        "tier3": {
+          "type": "tier",
+          "settings": {
+            "name": "Buy 3 Get 2 FREE",
+            "qty": 1,
+            "discount": 0,
+            "variant_position": 3,
+            "bottles": 5,
+            "ship_text": "FREE Shipping",
+            "asset": "pf-md-bundle-5.webp",
+            "badge_1": "Best Value"
+          }
+        },
+        "acc1": {
+          "type": "accordion",
+          "settings": {
+            "icon": "leaf",
+            "heading": "What's Inside",
+            "body": "<p><strong>Lutein 20mg</strong>, <strong>zeaxanthin 2mg</strong>, <strong>meso-zeaxanthin 2mg</strong>, <strong>astaxanthin 4mg</strong>, <strong>saffron extract 10mg</strong>, <strong>zinc 10mg</strong> and <strong>ginkgo biloba 40mg</strong> (standardized 24%).</p><p>Base: MCT oil, sunflower lecithin, natural flavoring.</p>",
+            "open": false
+          }
+        },
+        "acc2": {
+          "type": "accordion",
+          "settings": {
+            "icon": "dropper",
+            "heading": "How to Take",
+            "body": "<p>Fill the dropper to the line and release it under your tongue. Hold it there for 60 seconds, then swallow. Once a day, ideally with your morning routine. One bottle is 30 servings.</p>"
+          }
+        },
+        "acc3": {
+          "type": "accordion",
+          "settings": {
+            "icon": "mouth",
+            "heading": "Why Under the Tongue?",
+            "body": "<p>The pigments in MacuDrops are micellized in MCT oil and sunflower lecithin, so they’re already dispersed when they reach the thin tissue under your tongue. A capsule has to break down in your stomach first, and fat-soluble carotenoids like lutein are known to absorb poorly that way.</p>"
+          }
+        },
+        "acc4": {
+          "type": "accordion",
+          "settings": {
+            "icon": "stethoscope",
+            "heading": "Taking Other Treatments?",
+            "body": "<p><strong>MacuDrops is a dietary supplement. It does not replace injections, laser or any treatment your eye doctor prescribes.</strong> Keep every appointment. Show your ophthalmologist the ingredient list, especially if you take blood thinners, because ginkgo biloba can affect bleeding.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "bul1",
+        "bul2",
+        "bul3",
+        "bul4",
+        "tier1",
+        "tier2",
+        "tier3",
+        "acc1",
+        "acc2",
+        "acc3",
+        "acc4"
+      ]
+    },
+    "pf_stats": {
+      "type": "pf-md-stats",
+      "settings": {
+        "heading": "Give Your Eyes <em>What They’re Built From</em>",
+        "footnote": "*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.",
+        "image_asset": "pf-md-botanicals.webp",
+        "overlay_opacity": 80
+      },
+      "blocks": {
+        "s1": {
+          "type": "stat",
+          "settings": {
+            "number": "3",
+            "text": "Macular pigments in every dropper: lutein, zeaxanthin and meso-zeaxanthin"
+          }
+        },
+        "s2": {
+          "type": "stat",
+          "settings": {
+            "number": "20mg",
+            "text": "Lutein per serving, the amount used in major eye-nutrition research"
+          }
+        },
+        "s3": {
+          "type": "stat",
+          "settings": {
+            "number": "60s",
+            "text": "Under the tongue once a day. Nothing to swallow, no water needed"
+          }
+        },
+        "s4": {
+          "type": "stat",
+          "settings": {
+            "number": "7",
+            "text": "Ingredients, each at a studied dose, made in small batches in Japan"
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ]
+    },
+    "pf_reasons": {
+      "type": "pf-md-reasons",
+      "settings": {
+        "sub": "Most eye supplements stop at lutein in a capsule. MacuDrops pairs all three macular pigments with four supporting nutrients and delivers them under the tongue."
+      },
+      "blocks": {
+        "c0": {
+          "type": "card",
+          "settings": {
+            "icon": "eye",
+            "heading": "All 3 Macular Pigments",
+            "text": "Lutein for the outer macula, zeaxanthin for the middle layer and meso-zeaxanthin for the center (fovea). Many formulas skip meso-zeaxanthin.",
+            "asset": "pf-md-eye.webp"
+          }
+        },
+        "c1": {
+          "type": "card",
+          "settings": {
+            "icon": "drop",
+            "heading": "Micellized for Absorption",
+            "text": "The pigments are pre-dispersed in MCT oil and sunflower lecithin so they’re ready to absorb, instead of waiting on stomach acid to break down a capsule.",
+            "asset": "pf-md-dropper.webp"
+          }
+        },
+        "c2": {
+          "type": "card",
+          "settings": {
+            "icon": "sparkle",
+            "heading": "Astaxanthin + Saffron",
+            "text": "4mg astaxanthin, an antioxidant that reaches the retina, and 10mg saffron extract, studied for supporting photoreceptor health.*",
+            "asset": "pf-md-ing-saffron.webp"
+          }
+        },
+        "c3": {
+          "type": "card",
+          "settings": {
+            "icon": "japan",
+            "heading": "Made in Japan, Tested Every Batch",
+            "text": "Produced in small batches in a GMP-certified facility. Every batch is third-party tested.",
+            "asset": "pf-md-lab.webp"
+          }
+        }
+      },
+      "block_order": [
+        "c0",
+        "c1",
+        "c2",
+        "c3"
+      ]
+    },
+    "pf_photos": {
+      "type": "pf-md-photo-strip",
+      "settings": {
+        "heading_a": "Part of Their",
+        "heading_b": "Morning Routine",
+        "sub": "One dropper, 60 seconds, every morning."
+      },
+      "blocks": {
+        "p1": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-md-selfie-1.webp",
+            "alt": "Woman holding MacuDrops"
+          }
+        },
+        "p2": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-md-selfie-2.webp",
+            "alt": "Woman holding MacuDrops"
+          }
+        },
+        "p3": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-md-selfie-3.webp",
+            "alt": "Woman holding MacuDrops"
+          }
+        },
+        "p4": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-md-selfie-4.webp",
+            "alt": "Woman holding MacuDrops"
+          }
+        },
+        "p5": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-md-selfie-5.webp",
+            "alt": "Woman holding MacuDrops"
+          }
+        },
+        "p6": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-md-selfie-6.webp",
+            "alt": "Woman holding MacuDrops"
+          }
+        },
+        "p7": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-md-selfie-7.webp",
+            "alt": "Woman holding MacuDrops"
+          }
+        },
+        "p8": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-md-selfie-8.webp",
+            "alt": "Woman holding MacuDrops"
+          }
+        },
+        "p9": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-md-selfie-9.webp",
+            "alt": "Man holding MacuDrops in his garden"
+          }
+        },
+        "p10": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-md-selfie-10.webp",
+            "alt": "Man holding MacuDrops at breakfast"
+          }
+        },
+        "p11": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-md-selfie-11.webp",
+            "alt": "Man holding MacuDrops in a mirror selfie"
+          }
+        },
+        "p12": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-md-selfie-12.webp",
+            "alt": "Man holding MacuDrops on a lakeside walk"
+          }
+        },
+        "p13": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-md-selfie-13.webp",
+            "alt": "Man holding MacuDrops in his living room"
+          }
+        }
+      },
+      "block_order": [
+        "p1",
+        "p9",
+        "p2",
+        "p3",
+        "p10",
+        "p4",
+        "p5",
+        "p11",
+        "p6",
+        "p7",
+        "p12",
+        "p8",
+        "p13"
+      ]
+    },
+    "pf_reviewcards": {
+      "type": "pf-md-review-cards",
+      "settings": {
+        "autoplay": 6
+      },
+      "blocks": {
+        "r1": {
+          "type": "review",
+          "settings": {}
+        },
+        "r2": {
+          "type": "review",
+          "settings": {}
+        },
+        "r3": {
+          "type": "review",
+          "settings": {}
+        },
+        "r4": {
+          "type": "review",
+          "settings": {}
+        },
+        "r5": {
+          "type": "review",
+          "settings": {}
+        },
+        "r6": {
+          "type": "review",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6"
+      ]
+    },
+    "pf_feel": {
+      "type": "pf-md-feel",
+      "settings": {
+        "sub": "From the pigments your macula is built from to a 60-second routine, here’s what MacuDrops is designed to support.*",
+        "bg_asset": "pf-md-feel-bg-1.webp",
+        "image_style": "none",
+        "overlay_opacity": 80,
+        "heading": "Feed Your Eyes. <em>Every Day.</em>"
+      },
+      "blocks": {
+        "f1": {
+          "type": "item",
+          "settings": {
+            "icon": "eye",
+            "heading": "Macular Pigment",
+            "text": "All three carotenoids your macula concentrates.*",
+            "asset": "pf-md-eye.webp"
+          }
+        },
+        "f2": {
+          "type": "item",
+          "settings": {
+            "icon": "monitor",
+            "heading": "Blue Light Filtering",
+            "text": "Lutein and zeaxanthin help filter high-energy blue light.*",
+            "asset": "pf-md-tablet.webp"
+          }
+        },
+        "f3": {
+          "type": "item",
+          "settings": {
+            "icon": "moon",
+            "heading": "Contrast & Night Vision",
+            "text": "Supports contrast sensitivity and glare recovery.*",
+            "asset": "pf-md-night.webp"
+          }
+        },
+        "f4": {
+          "type": "item",
+          "settings": {
+            "icon": "sparkle",
+            "heading": "Antioxidant Defense",
+            "text": "Astaxanthin and saffron support retinal cells.*",
+            "asset": "pf-md-ing-asta.webp"
+          }
+        }
+      },
+      "block_order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+      ]
+    },
+    "pf_proven": {
+      "type": "pf-md-proven",
+      "settings": {
+        "intro": "Your macula is built from three pigments your body can’t make. MacuDrops delivers all three, plus four nutrients that support the rest of the retina. Tap any card to read more.",
+        "footnote": "*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease."
+      },
+      "blocks": {
+        "p0": {
+          "type": "card",
+          "settings": {
+            "heading": "Lutein 20mg",
+            "short": "Main pigment of the outer macula",
+            "icon": "leaf",
+            "long": "<p>The main pigment of the outer macula. Helps filter blue light and is the most-studied eye carotenoid. Micellized for absorption.</p>",
+            "asset": "pf-md-ing-lutein.webp"
+          }
+        },
+        "p1": {
+          "type": "card",
+          "settings": {
+            "heading": "Zeaxanthin 2mg",
+            "short": "Works alongside lutein",
+            "icon": "sun",
+            "long": "<p>Concentrated in the middle layers of the macula, working alongside lutein as a light filter and antioxidant.</p>",
+            "asset": "pf-md-ing-zea.webp"
+          }
+        },
+        "p2": {
+          "type": "card",
+          "settings": {
+            "heading": "Meso-Zeaxanthin 2mg",
+            "short": "The pigment at the center",
+            "icon": "eye",
+            "long": "<p>Found at the very center of the macula (the fovea). Most formulas leave it out.</p>",
+            "asset": "pf-md-ing-meso.webp"
+          }
+        },
+        "p3": {
+          "type": "card",
+          "settings": {
+            "heading": "Astaxanthin 4mg",
+            "short": "Antioxidant that reaches the retina",
+            "icon": "sparkle",
+            "long": "<p>A carotenoid antioxidant that crosses into the retina. Supports eye comfort and focus during screen time.*</p>",
+            "asset": "pf-md-ing-asta.webp"
+          }
+        },
+        "p4": {
+          "type": "card",
+          "settings": {
+            "heading": "Saffron Extract 10mg",
+            "short": "Photoreceptor support*",
+            "icon": "flask",
+            "long": "<p>Crocus sativus extract, studied for supporting photoreceptor health and visual function.*</p>",
+            "asset": "pf-md-ing-saffron.webp"
+          }
+        },
+        "p5": {
+          "type": "card",
+          "settings": {
+            "heading": "Zinc 10mg",
+            "short": "Concentrated in the retina",
+            "icon": "zap",
+            "long": "<p>Zinc gluconate. Zinc is highly concentrated in the retina and supports normal retinal metabolism.*</p>",
+            "asset": "pf-md-ing-zinc.webp"
+          }
+        },
+        "p6": {
+          "type": "card",
+          "settings": {
+            "heading": "Ginkgo Biloba 40mg",
+            "short": "Healthy microcirculation*",
+            "icon": "heart",
+            "long": "<p>Standardized to 24% flavone glycosides. Supports healthy microcirculation, including to the eye.* Ask your doctor first if you take blood thinners.</p>",
+            "asset": "pf-md-ing-ginkgo.webp"
+          }
+        },
+        "p7": {
+          "type": "card",
+          "settings": {
+            "heading": "Sublingual Delivery",
+            "short": "No capsule to break down",
+            "icon": "drop",
+            "long": "<p>Every ingredient is micellized in MCT oil and sunflower lecithin. Held under the tongue for 60 seconds, the drops meet thin, blood-rich tissue instead of starting in the stomach. That’s why there’s no capsule and no pill to swallow.</p>",
+            "asset": "pf-md-dropper.webp"
+          }
+        }
+      },
+      "block_order": [
+        "p0",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6",
+        "p7"
+      ]
+    },
+    "pf_marquee": {
+      "type": "pf-md-marquee",
+      "settings": {},
+      "blocks": {
+        "m0": {
+          "type": "item",
+          "settings": {
+            "icon": "leaf",
+            "text": "Lutein",
+            "asset": "pf-md-ing-lutein.webp"
+          }
+        },
+        "m1": {
+          "type": "item",
+          "settings": {
+            "icon": "sun",
+            "text": "Zeaxanthin",
+            "asset": "pf-md-ing-zea.webp"
+          }
+        },
+        "m2": {
+          "type": "item",
+          "settings": {
+            "icon": "eye",
+            "text": "Meso-Zeaxanthin",
+            "asset": "pf-md-ing-meso.webp"
+          }
+        },
+        "m3": {
+          "type": "item",
+          "settings": {
+            "icon": "sparkle",
+            "text": "Astaxanthin",
+            "asset": "pf-md-ing-asta.webp"
+          }
+        },
+        "m4": {
+          "type": "item",
+          "settings": {
+            "icon": "flask",
+            "text": "Saffron",
+            "asset": "pf-md-ing-saffron.webp"
+          }
+        },
+        "m5": {
+          "type": "item",
+          "settings": {
+            "icon": "zap",
+            "text": "Zinc",
+            "asset": "pf-md-ing-zinc.webp"
+          }
+        },
+        "m6": {
+          "type": "item",
+          "settings": {
+            "icon": "heart",
+            "text": "Ginkgo Biloba",
+            "asset": "pf-md-ing-ginkgo.webp"
+          }
+        },
+        "m7": {
+          "type": "item",
+          "settings": {
+            "icon": "drop",
+            "text": "Sublingual",
+            "asset": "pf-md-dropper.webp"
+          }
+        }
+      },
+      "block_order": [
+        "m0",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m6",
+        "m7"
+      ]
+    },
+    "pf_journey": {
+      "type": "pf-md-journey",
+      "settings": {
+        "text": "<p>Macular pigment builds slowly, so consistency matters more than anything. Here’s an honest timeline of what daily use looks like.</p>",
+        "image_asset": "pf-md-journey.webp"
+      },
+      "blocks": {
+        "w1": {
+          "type": "step",
+          "settings": {
+            "label": "Day 1",
+            "heading": "Start the routine",
+            "points": "One dropper under the tongue for 60 seconds every morning\nNothing to swallow, no water needed\nTakes less time than your coffee"
+          }
+        },
+        "w2": {
+          "type": "step",
+          "settings": {
+            "label": "Weeks 1–4",
+            "heading": "Levels start to rise",
+            "points": "Lutein and zeaxanthin levels in your blood start to rise*\nConsistency matters more than anything here\nKeep every eye appointment and treatment"
+          }
+        },
+        "w3": {
+          "type": "step",
+          "settings": {
+            "label": "Months 2–3",
+            "heading": "Pigment builds",
+            "points": "Studies on lutein and zeaxanthin typically measure macular pigment gains over this window*\nMany people notice more comfortable eyes in bright light and on screens*"
+          }
+        },
+        "w4": {
+          "type": "step",
+          "settings": {
+            "label": "Month 3+",
+            "heading": "Track your numbers",
+            "points": "Ask your eye doctor about a macular pigment optical density (MPOD) reading\nKeep going daily to maintain your levels*"
+          }
+        }
+      },
+      "block_order": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    "pf_five": {
+      "type": "pf-md-five-reasons",
+      "settings": {
+        "heading": "5 Reasons MacuDrops Is Different From Every Eye Supplement You’ve Tried"
+      },
+      "blocks": {
+        "r1": {
+          "type": "reason",
+          "settings": {
+            "heading": "It Has All Three Macular Pigments",
+            "text": "<p>Your macula is built from lutein, zeaxanthin and meso-zeaxanthin. Many eye supplements include only the first two. MacuDrops includes all three, at 20mg, 2mg and 2mg.</p>",
+            "asset": "pf-md-ing-meso.webp"
+          }
+        },
+        "r2": {
+          "type": "reason",
+          "settings": {
+            "heading": "It Skips the Capsule",
+            "text": "<p>Carotenoids are fat-soluble and absorb poorly from a dry capsule. MacuDrops are micellized in MCT oil and taken under the tongue, so there’s no capsule to break down first.</p>",
+            "asset": "pf-md-tongue.webp"
+          }
+        },
+        "r3": {
+          "type": "reason",
+          "settings": {
+            "heading": "It Goes Beyond Pigments",
+            "text": "<p>Astaxanthin, saffron, zinc and ginkgo support the retina’s antioxidant defenses, its metabolism and its circulation.*</p>",
+            "asset": "pf-md-ing-asta.webp"
+          }
+        },
+        "r4": {
+          "type": "reason",
+          "settings": {
+            "heading": "60 Seconds, Once a Day",
+            "text": "<p>No handful of pills, no timing around meals. One dropper under the tongue while you make your coffee.</p>",
+            "asset": "pf-md-selfie-1.webp"
+          }
+        },
+        "r5": {
+          "type": "reason",
+          "settings": {
+            "heading": "Made in Japan, Tested Every Batch",
+            "text": "<p>Small-batch production in a GMP-certified facility, with third-party testing on every batch. And a 60-day money-back guarantee.</p>",
+            "asset": "pf-md-lab.webp"
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5"
+      ]
+    },
+    "pf_compare": {
+      "type": "pf-md-comparison",
+      "settings": {
+        "heading": "How MacuDrops <em>Compares</em> to Popular Eye Supplements",
+        "points": "All 3 macular pigments | lutein, zeaxanthin and meso-zeaxanthin. Many formulas skip the third.\nMicellized drops | pre-dispersed in MCT oil and sunflower lecithin, no capsule to break down.\nMore than pigments | astaxanthin, saffron, zinc and ginkgo for the rest of the retina.*\nTested every batch | made in small batches in Japan in a GMP-certified facility.",
+        "footnote": "PreserVision details are from Bausch + Lomb's published label as of November 2026. PreserVision and AREDS 2 are trademarks of Bausch + Lomb, not affiliated with Peak Form. \"Typical lutein softgel\" describes a common single-softgel lutein + zeaxanthin supplement, not a specific brand."
+      },
+      "blocks": {
+        "col1": {
+          "type": "column",
+          "settings": {
+            "name": "PreserVision AREDS 2"
+          }
+        },
+        "col2": {
+          "type": "column",
+          "settings": {
+            "name": "Typical lutein softgel"
+          }
+        },
+        "r1": {
+          "type": "row",
+          "settings": {
+            "label": "Format",
+            "us": "Drops",
+            "c1": "Softgels",
+            "c2": "Softgels"
+          }
+        },
+        "r2": {
+          "type": "row",
+          "settings": {
+            "label": "Doses per day",
+            "us": "1 dropper",
+            "c1": "2 softgels",
+            "c2": "1 softgel"
+          }
+        },
+        "r3": {
+          "type": "row",
+          "settings": {
+            "label": "No pills to swallow",
+            "us": "yes",
+            "c1": "no",
+            "c2": "no"
+          }
+        },
+        "r4": {
+          "type": "row",
+          "settings": {
+            "label": "Taken under the tongue",
+            "us": "yes",
+            "c1": "no",
+            "c2": "no"
+          }
+        },
+        "r5": {
+          "type": "row",
+          "settings": {
+            "label": "Meso-zeaxanthin (3rd macular pigment)",
+            "us": "yes",
+            "c1": "no",
+            "c2": "no"
+          }
+        },
+        "r7": {
+          "type": "row",
+          "settings": {
+            "label": "Made in small batches in Japan",
+            "us": "yes",
+            "c1": "no",
+            "c2": "no"
+          }
+        }
+      },
+      "block_order": [
+        "col1",
+        "col2",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r7"
+      ]
+    },
+    "pf_guarantee": {
+      "type": "pf-md-guarantee",
+      "settings": {
+        "button_label": "Try MacuDrops Risk-Free",
+        "heading": "Try It for 60 Days, Risk‑Free"
+      },
+      "blocks": {
+        "g1": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-md-selfie-2.webp",
+            "alt": "Woman holding MacuDrops"
+          }
+        },
+        "g2": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-md-selfie-4.webp",
+            "alt": "Woman holding MacuDrops"
+          }
+        },
+        "g3": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-md-selfie-9.webp",
+            "alt": "Man holding MacuDrops in his garden"
+          }
+        },
+        "g4": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-md-selfie-3.webp",
+            "alt": "Woman holding MacuDrops"
+          }
+        },
+        "g5": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-md-selfie-5.webp",
+            "alt": "Woman holding MacuDrops"
+          }
+        },
+        "g6": {
+          "type": "photo",
+          "settings": {
+            "asset": "pf-md-selfie-12.webp",
+            "alt": "Man holding MacuDrops on a lakeside walk"
+          }
+        }
+      },
+      "block_order": [
+        "g1",
+        "g2",
+        "g3",
+        "g4",
+        "g5",
+        "g6"
+      ]
+    },
+    "pf_reviews": {
+      "type": "pf-md-reviews-list",
+      "settings": {
+        "heading": "Their Eyes. Their Words.",
+        "per_page": 3
+      },
+      "blocks": {
+        "rv1": {
+          "type": "review",
+          "settings": {}
+        },
+        "rv2": {
+          "type": "review",
+          "settings": {}
+        },
+        "rv3": {
+          "type": "review",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "rv1",
+        "rv2",
+        "rv3"
+      ]
+    },
+    "pf_faq": {
+      "type": "pf-md-faq",
+      "settings": {
+        "disclaimer": "*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease."
+      },
+      "blocks": {
+        "q0": {
+          "type": "q",
+          "settings": {
+            "q": "How long until I notice anything?",
+            "a": "<p>Macular pigment builds gradually. Research on lutein and zeaxanthin usually measures changes over 3 to 6 months of daily use, so we recommend giving MacuDrops at least 3 months.*</p>"
+          }
+        },
+        "q1": {
+          "type": "q",
+          "settings": {
+            "q": "Does MacuDrops replace my eye injections or laser treatment?",
+            "a": "<p><strong>No.</strong> MacuDrops is a dietary supplement, not a treatment for any eye disease. If you have diabetic retinopathy, macular degeneration or any other eye condition, keep every appointment and follow your eye doctor’s treatment plan.</p>"
+          }
+        },
+        "q2": {
+          "type": "q",
+          "settings": {
+            "q": "Is it safe with my medications?",
+            "a": "<p>Show the ingredient list to your doctor before starting, especially if you take blood thinners (warfarin, aspirin, clopidogrel), because ginkgo biloba can affect bleeding. Ask your doctor if you are pregnant or nursing.</p>"
+          }
+        },
+        "q3": {
+          "type": "q",
+          "settings": {
+            "q": "Why drops instead of capsules?",
+            "a": "<p>Lutein and the other carotenoids are fat-soluble. In MacuDrops they’re micellized in MCT oil and sunflower lecithin and taken under the tongue, so there’s no capsule to dissolve first.</p>"
+          }
+        },
+        "q4": {
+          "type": "q",
+          "settings": {
+            "q": "How do I take it?",
+            "a": "<p>One dropper under the tongue, hold for 60 seconds, then swallow. Once a day. Each bottle has 30 servings.</p>"
+          }
+        },
+        "q5": {
+          "type": "q",
+          "settings": {
+            "q": "Where is it made?",
+            "a": "<p>In small batches in Japan, in a GMP-certified facility. Every batch is third-party tested.</p>"
+          }
+        },
+        "q6": {
+          "type": "q",
+          "settings": {
+            "q": "What if it isn’t for me?",
+            "a": "<p>You’re covered by our 60-day money-back guarantee. Contact our team for a full refund.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "q0",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    }
+  },
+  "order": [
+    "pf_ticker",
+    "pf_buybox",
+    "pf_stats",
+    "pf_reasons",
+    "pf_photos",
+    "pf_reviewcards",
+    "pf_feel",
+    "pf_proven",
+    "pf_marquee",
+    "pf_journey",
+    "pf_five",
+    "pf_compare",
+    "pf_guarantee",
+    "pf_reviews",
+    "pf_faq"
+  ]
+}
