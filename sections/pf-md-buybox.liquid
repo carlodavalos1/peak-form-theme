@@ -335,6 +335,7 @@
                 assign tplan_price = ''
                 if tv and b.settings.plan_match != blank
                   assign pm = b.settings.plan_match | downcase
+                  assign pexs = b.settings.plan_exclude | downcase | split: ','
                   for al in tv.selling_plan_allocations
                     assign aln = al.selling_plan.name | downcase
                     for g in product.selling_plan_groups
@@ -343,7 +344,14 @@
                         assign aln = aln | append: ' ' | append: gname
                       endif
                     endfor
-                    if aln contains pm
+                    assign pex_hit = false
+                    for px in pexs
+                      assign pxs = px | strip
+                      if pxs != blank and aln contains pxs
+                        assign pex_hit = true
+                      endif
+                    endfor
+                    if aln contains pm and pex_hit == false
                       assign tplan = al.selling_plan.id
                       assign tplan_price = al.price
                       break
@@ -362,7 +370,14 @@
                         assign aln = aln | append: ' ' | append: gname
                       endif
                     endfor
-                      if aln contains pm
+                      assign pex_hit = false
+                      for px in pexs
+                        assign pxs = px | strip
+                        if pxs != blank and aln contains pxs
+                          assign pex_hit = true
+                        endif
+                      endfor
+                      if aln contains pm and pex_hit == false
                         assign tplan = al.selling_plan.id
                         assign tplan_price = al.price
                         assign tb = q
@@ -599,6 +614,7 @@
         { "type": "text", "id": "ship_text", "label": "Shipping text", "info": "e.g. FREE Shipping or + $4.95 Shipping. Set the matching shipping rates in Shopify." },
         { "type": "text", "id": "cart_price", "label": "Bundle price after automatic discount", "info": "Optional. e.g. 64.99. The price shown for this bundle. Needs a matching Shopify automatic discount so the cart lands on the same total. Ignored while the tier is falling back to a bundle variant." },
         { "type": "text", "id": "plan_match", "label": "Loop plan for this bundle (name contains)", "info": "Optional. e.g. 2 month. Picks the Loop plan on this variant whose name (or plan group name) contains this text, so one variant can have a different refill plan per quantity. Empty = the variant's first plan." },
+        { "type": "text", "id": "plan_exclude", "label": "Skip Loop plans containing", "info": "Optional, comma separated. e.g. 2 month, 3 month. Skips any plan whose name or plan group name contains one of these, so bundles with the same refill interval don't grab each other's plan." },
         { "type": "text", "id": "refill_text", "label": "Refill line for this bundle", "info": "e.g. Refills Ship Every 3 Months. Replaces refill line 1 when this bundle is picked. Match the Loop plan interval on this variant." },
         { "type": "text", "id": "asset", "label": "Image (theme file name)", "info": "Used when no image is picked, e.g. pf-md-bundle-3.webp" },
         { "type": "text", "id": "badge_1", "label": "Badge 1" },

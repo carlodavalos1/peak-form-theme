@@ -122,6 +122,7 @@
             "asset": "pf-md-bundle-1.webp",
             "compare_price": "59.99",
             "plan_match": "4 week",
+            "plan_exclude": "2 month, 3 month",
             "refill_text": "Refills ship every 4 weeks"
           }
         },
