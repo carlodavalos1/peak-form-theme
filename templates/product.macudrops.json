@@ -138,7 +138,7 @@
             "badge_1": "Most Popular",
             "selected": true,
             "plan_match": "2 month",
-            "refill_text": "Refills ship every 2 months"
+            "refill_text": "Refills ship every 4 weeks"
           }
         },
         "tier3": {
@@ -153,7 +153,7 @@
             "asset": "pf-md-bundle-5.webp",
             "badge_1": "Best Value",
             "plan_match": "3 month",
-            "refill_text": "Refills ship every 3 months"
+            "refill_text": "Refills ship every 4 weeks"
           }
         },
         "acc1": {
